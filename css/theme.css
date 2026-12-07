@@ -1,2 +1,9 @@
-/* 临时中性主题，非视觉定稿。 */
-:root{--bg:#f6f7f8;--surface:#fff;--primary:#334155;--primary-hover:#1e293b;--accent:#64748b;--text:#20252b;--muted:#606a75;--line:#dce1e6;--tint:#edf0f3;--subtle:#f5f6f7;--placeholder:#e8ebee;--backdrop:#20252b66;--danger:#a32c25;--max:1200px;--radius:8px;--gap:24px;--font:"Microsoft YaHei",sans-serif}
+/* 实验主题：暖白、深绿、低饱和金色。 */
+:root{
+  --bg:#f4f3ed;--surface:#fffdfa;--primary:#304b3e;--primary-hover:#203a2d;
+  --accent:#927246;--text:#26372e;--muted:#626f66;--line:#d9ded4;
+  --tint:#e5ebe1;--subtle:#f6f6f0;--placeholder:#e9e9e0;--backdrop:#1c302b80;--danger:#a32c25;
+  --max:1280px;--radius:14px;--gap:24px;--font:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;
+  --display:"Songti SC","Noto Serif CJK SC","SimSun",serif;
+  --shadow:0 8px 30px #304b3e09;--ease:cubic-bezier(.2,.75,.25,1);
+}
