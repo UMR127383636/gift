@@ -306,3 +306,6 @@
 @media(max-width:1000px){.ix-page .ix-layout{gap:18px}.ix-page .ix-collection-items .ix-gift-row{gap:10px}.ix-page .ix-collection-items .ix-thumb{max-width:76px}}
 @media(max-width:760px){.ix-page{gap:20px}.ix-page .ix-layout{gap:16px}.ix-page .ix-post-grid{gap:14px}.ix-page .ix-post-body{padding:14px}.ix-page .ix-post-foot{padding:12px 14px}.ix-page .ix-collection-items .ix-thumb{max-width:64px}.ix-page .ix-collection-items .ix-gift-row{padding:10px;gap:10px}.ix-page .ix-table .ix-project-col{width:100px}.ix-page .ix-table thead .ix-project-head,.ix-page .ix-table tbody td{padding:12px 9px}.ix-page .ix-table thead .ix-compare-photos td{padding:12px 9px 4px}.ix-page .ix-table thead .ix-compare-names th{padding:6px 9px 3px}.ix-page .ix-table thead .ix-compare-prices td{padding:6px 9px 12px}}
 @media(max-width:480px){.ix-page .ix-post-grid{grid-template-columns:1fr}.ix-page .ix-feedback-form-panel .ix-ratings{gap:5px}.ix-page .ix-feedback-form-panel .ix-ratings label{height:52px}.ix-page .ix-compare-action .btn{width:100%}}
+
+/* 多行表头：避免旧版首列规则影响首个礼物名称。 */
+.ix-page .ix-table thead .ix-compare-names th:first-child{width:auto;position:static;left:auto;z-index:auto;background:#fffdfa;vertical-align:top;text-align:center;border-right:0}
