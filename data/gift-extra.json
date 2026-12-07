@@ -147,7 +147,9 @@
     "imagePath": "assets/images/G049.webp"
   },
   "G050": {
-    "imagePath": "assets/images/G050.webp"
+    "imagePath": "assets/images/G050.webp",
+    "reason": "用照片串联共同经历，适合重视纪念意义的收礼人。",
+    "caution": "定制前确认图片清晰度、隐私授权和制作周期；参考价可能变化。"
   },
   "G051": {
     "imagePath": "assets/images/G051.webp"
