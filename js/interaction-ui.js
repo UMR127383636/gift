@@ -7,6 +7,11 @@ export function tagPicker(key,label,options){return '<div class="ix-field"><span
 export function selectedTags(root){return Object.fromEntries(facets.map(([k])=>[k,[...root.querySelectorAll('input[name="'+k+'"]:checked')].map(x=>x.value)]));}
 export function updatePicker(el){const n=el.querySelectorAll('input:checked').length;el.querySelector('summary').textContent=n?'已选 '+n+' 项':'选择标签';}
 export function tagsHtml(values){return '<div class="ix-tags">'+[...new Set(values.filter(Boolean))].map(x=>'<span>'+esc(x)+'</span>').join('')+'</div>';}
+export function listTitle(list){
+    if(!list)return '';
+    const name=list.name.trim(),recipient=list.recipient.trim();
+    return name.startsWith(recipient+' · ')||name.startsWith(recipient+'·')||name===recipient?name:recipient+' · '+name;
+}
 export function giftTags(g){return [...(g.tags??[]),...(g.custom==='是'?['可定制']:g.custom==='部分款式'?['部分款式可定制']:[])];}
 export function priceLabel(g){return g.id==='G050'?'参考价129元（示例款式）；区间 '+(g.price_note??'10–250元'):(g.price_note??'暂无参考价格');}
 export function thumb(g){const p=g?.imagePath;return '<div class="ix-thumb">'+(typeof p==='string'&&/^assets\/images\/[\w.-]+$/.test(p)?'<img src="'+esc(p)+'" alt="'+esc(g.name)+'">':'<span>暂无图片</span>')+'</div>';}

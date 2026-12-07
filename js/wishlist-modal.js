@@ -2,7 +2,7 @@ import {$,esc,showToast} from './common.js';
 import {getGiftById} from './data.js';
 import {getLists,createList,renameList,addToWishlist,LIMIT,wishlistMessage} from './wishlist.js';
 import {url} from './routes.js';
-import {dialog,setError} from './interaction-ui.js';
+import {dialog,setError,listTitle} from './interaction-ui.js';
 
 export function editListDialog({list=null,onSave}={}){
     const d=dialog(list?'重命名清单':'新建收礼人清单','<form class="ix-stack" novalidate><div class="ix-field"><label>收礼人 *</label><input class="input" name="recipient" aria-label="收礼人" required value="'+esc(list?.recipient??'')+'"></div><div class="ix-field"><label>清单名称 *</label><input class="input" name="name" aria-label="清单名称" required value="'+esc(list?.name??'')+'"></div><p class="ix-sub">同一收礼人下的清单名称不能重复。</p><p class="ix-error" role="alert"></p><div class="ix-actions"><button type="button" class="btn btn-secondary" data-close>取消</button><button class="btn btn-primary" type="submit">保存清单</button></div></form>');
@@ -17,7 +17,7 @@ export async function openWishlistModal(id){
     d.id='wishlist-modal';const f=$('form',d),confirm=$('#ix-confirm',d),error=$('.ix-error',d);let first=true;
     $('#ix-list-options',d).innerHTML=getLists().map(l=>{
         const duplicate=l.giftIds.includes(id),full=l.giftIds.length>=LIMIT,checked=!duplicate&&first;if(checked)first=false;
-        return '<label class="ix-list-option"><input type="radio" name="list" value="'+esc(l.id)+'" '+(duplicate?'disabled':checked?'checked':'')+'><span><strong>'+esc(l.name)+'</strong><br><span class="ix-sub">'+esc(l.recipient)+' · '+l.giftIds.length+'/4 件 · '+(duplicate?'已在清单中':full?'已满，可进入清单调整':'加入后 '+(l.giftIds.length+1)+' 件')+'</span></span></label>';
+        return '<label class="ix-list-option"><input type="radio" name="list" value="'+esc(l.id)+'" '+(duplicate?'disabled':checked?'checked':'')+'><span><strong>'+esc(listTitle(l))+'</strong><br><span class="ix-sub">'+l.giftIds.length+'/4 件 · '+(duplicate?'已在清单中':full?'已满，可进入清单调整':'加入后 '+(l.giftIds.length+1)+' 件')+'</span></span></label>';
     }).join('')||'<p class="ix-sub">尚无清单，请先新建。</p>';
     confirm.disabled=!f.querySelector('input[name="list"]:checked');
     f.onchange=()=>{confirm.disabled=!f.querySelector('input[name="list"]:checked');setError(error,'');};

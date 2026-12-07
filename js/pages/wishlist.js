@@ -3,7 +3,7 @@ import {getLists,getList,removeGift,restoreGift,setSelected,canCompare,addToWish
 import {editListDialog,openWishlistModal} from '../wishlist-modal.js';
 import {getGiftView} from '../data.js';
 import {params,url} from '../routes.js';
-import {breadcrumb,emptyState,thumb,giftTags,tagsHtml,priceLabel} from '../interaction-ui.js';
+import {breadcrumb,emptyState,thumb,giftTags,tagsHtml,priceLabel,listTitle} from '../interaction-ui.js';
 export async function init(){
     const p=params(),root=$('#page-content');
     let id=getList(p.get('list'))?.id??getLists()[0]?.id??null,pending=p.get('pending'),undo=null,notice=p.get('added')?'已加入候选清单。':'',busy=false;
@@ -13,8 +13,8 @@ export async function init(){
     async function render(){
         const lists=getLists(),l=getList(id),gs=l?await Promise.all(l.giftIds.map(getGiftView)):[],count=l?.giftIds.length??0,n=l?.selectedIds.length??0,full=count>=LIMIT,duplicate=l?.giftIds.includes(pending),pg=pending?await getGiftView(pending):null;
         root.className='ix-page';
-        root.innerHTML=breadcrumb([['候选清单']])+'<div><div class="ix-kicker">Wishlist</div><h1 class="ix-title">候选清单</h1><p class="ix-sub">按收礼人整理礼物，再挑选最合适的心意。</p></div><div class="ix-layout"><aside class="ix-side"><h2 class="ix-section-title">清单分组</h2><div class="ix-nav">'+lists.map(x=>'<button class="ix-nav-item '+(x.id===id?'active':'')+'" data-list="'+esc(x.id)+'" aria-pressed="'+(x.id===id)+'"><span><strong>'+esc(x.name)+'</strong><br><span class="ix-sub">'+esc(x.recipient)+'</span></span><span>'+x.giftIds.length+'/4</span></button>').join('')+'</div><button class="btn btn-secondary" id="new-list">＋ 新建收礼人清单</button><p class="ix-sub">为不同收礼人分别整理礼物，每份清单最多保存4件。</p></aside><div class="ix-stack">'+
-        (l?'<section class="ix-panel ix-heading"><div class="ix-stack"><h2 class="ix-section-title">'+esc(l.name)+'</h2><p class="ix-sub">已加入 '+count+' / 4 件'+(full?' · 已达到清单上限':'')+'</p><div class="ix-meter" aria-hidden="true"><span style="width:'+count/4*100+'%"></span></div></div><button class="btn btn-secondary" id="rename-list">重命名</button></section>':'<section class="ix-panel"><h2 class="ix-section-title">我的清单</h2><p class="ix-sub">先创建一份收礼人清单。</p></section>')+
+        root.innerHTML=breadcrumb([['候选清单',l?'wishlist.html':null],...(l?[[listTitle(l)]]:[])])+'<div><div class="ix-kicker">Wishlist</div><h1 class="ix-title">候选清单</h1><p class="ix-sub">按收礼人整理礼物，再挑选最合适的心意。</p></div><div class="ix-layout"><aside class="ix-side"><h2 class="ix-section-title">清单分组</h2><div class="ix-nav">'+lists.map(x=>'<button class="ix-nav-item '+(x.id===id?'active':'')+'" data-list="'+esc(x.id)+'" aria-pressed="'+(x.id===id)+'"><span><strong>'+esc(listTitle(x))+'</strong></span><span>'+x.giftIds.length+'/4</span></button>').join('')+'</div><button class="btn btn-secondary" id="new-list">＋ 新建收礼人清单</button><p class="ix-sub">为不同收礼人分别整理礼物，每份清单最多保存4件。</p></aside><div class="ix-stack">'+
+        (l?'<section class="ix-panel ix-heading"><div class="ix-stack"><h2 class="ix-section-title">'+esc(listTitle(l))+'</h2><p class="ix-sub">已加入 '+count+' / 4 件'+(full?' · 已达到清单上限':'')+'</p><div class="ix-meter" aria-hidden="true"><span style="width:'+count/4*100+'%"></span></div></div><button class="btn btn-secondary" id="rename-list">重命名</button></section>':'<section class="ix-panel"><h2 class="ix-section-title">我的清单</h2><p class="ix-sub">先创建一份收礼人清单。</p></section>')+
         '<section class="ix-panel ix-stack"><div class="ix-heading"><h2 class="ix-section-title">候选礼物</h2><span class="ix-sub">'+count+' 件</span></div>'+
         (gs.length?gs.map((g,i)=>{const gid=l.giftIds[i];return '<div class="ix-gift-row"><input class="ix-check" type="checkbox" data-select="'+esc(gid)+'" aria-label="选择'+esc(g?.name??gid)+'" '+(l.selectedIds.includes(gid)?'checked':'')+'>'+thumb(g)+'<div class="ix-gift-main"><a href="'+esc(url('detail',{id:gid,from:url('wishlist',{list:id})}))+'">'+esc(g?.name??'礼物记录缺失')+'</a>'+tagsHtml(g?giftTags(g):[])+'</div><div class="ix-gift-end"><strong>'+esc(g?priceLabel(g):'暂无参考价格')+'</strong><button class="btn-text" data-remove="'+esc(gid)+'">移除</button></div></div>';}).join('')+'<div class="ix-heading"><a class="btn btn-secondary" href="browse.html">＋ 继续挑礼物</a><p class="ix-sub">每单最多4件，可随时移除或继续挑选。</p></div>':emptyState(l?'这份清单还没有礼物':'还没有候选清单',l?'先去挑选，再把喜欢的礼物加入这里。':'新建清单后即可保存礼物。',l?'browse.html':null,'去挑礼物'))+
         (notice?'<div class="ix-status" role="status"><span>'+esc(notice)+'</span>'+(undo?'<button class="btn btn-secondary" id="undo-remove">撤销</button>':'')+'</div>':'')+
@@ -26,7 +26,7 @@ export async function init(){
         busy=true;
         try{
             if(b.dataset.list){id=b.dataset.list;undo=null;notice='';sync();await render();}
-            else if(b.id==='new-list'||b.id==='rename-list')editListDialog({list:b.id==='rename-list'?getList(id):null,onSave:async l=>{id=l.id;notice=(b.id==='new-list'?'已创建“':'已重命名为“')+l.name+'”。';undo=null;sync();await render();}});
+            else if(b.id==='new-list'||b.id==='rename-list')editListDialog({list:b.id==='rename-list'?getList(id):null,onSave:async l=>{id=l.id;notice=(b.id==='new-list'?'已创建“':'已重命名为“')+listTitle(l)+'”。';undo=null;sync();await render();}});
             else if(b.id==='other-list')await openWishlistModal(pending);
             else if(b.id==='cancel-pending'){pending=null;sync();await render();}
             else if(b.dataset.remove){const l=getList(id),gid=b.dataset.remove,g=await getGiftView(gid);undo={listId:id,gid,index:l.giftIds.indexOf(gid),selected:l.selectedIds.includes(gid),name:g?.name??gid};removeGift(id,gid);notice='已移除“'+undo.name+'”。';await render();}
