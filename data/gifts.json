@@ -1,1 +1,2282 @@
-[]
+[
+  {
+    "id": "G001",
+    "name": "定制3D打印挂件／拼豆挂件",
+    "description": "可按喜欢的图案定制，挂在钥匙或书包上。",
+    "parent": "实物礼物",
+    "code": "P03",
+    "path": "实物礼物 > 文创娱乐",
+    "price_note": "100–200元",
+    "price_min": 100,
+    "price_max": 200,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "纪念日",
+      "节日"
+    ],
+    "tags": [
+      "DIY",
+      "定制",
+      "手作",
+      "动漫"
+    ],
+    "custom": "是",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第1项（G001）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E5%AE%9A%E5%88%B63D%E6%89%93%E5%8D%B0%E6%8C%82%E4%BB%B6%20%E6%8B%BC%E8%B1%86%E6%8C%82%E4%BB%B6",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "两种定制挂件合列；讨论是否以定制挂件作为同一推荐条目。"
+  },
+  {
+    "id": "G002",
+    "name": "磁吸防水小音响",
+    "description": "连接手机就能播放音乐，部分款式支持磁吸和防水。",
+    "parent": "实物礼物",
+    "code": "P01",
+    "path": "实物礼物 > 数码科技",
+    "price_note": "50–300元",
+    "price_min": 50,
+    "price_max": 300,
+    "recipient": [
+      "朋友",
+      "同学"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "日常赠礼"
+    ],
+    "tags": [
+      "音乐",
+      "蓝牙",
+      "数码",
+      "便携"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第2项（G002）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E7%A3%81%E5%90%B8%E9%98%B2%E6%B0%B4%E8%93%9D%E7%89%99%E9%9F%B3%E7%AE%B1",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "与G013同属蓝牙音箱，需核对是否具有独立的内容定位；暂不合并。"
+  },
+  {
+    "id": "G003",
+    "name": "拍立得",
+    "description": "拍完就能拿到照片，适合记录旅行和聚会。",
+    "parent": "实物礼物",
+    "code": "P01",
+    "path": "实物礼物 > 数码科技",
+    "price_note": "550–650元（相纸另购）",
+    "price_min": 550,
+    "price_max": 650,
+    "recipient": [
+      "朋友",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "毕业",
+      "纪念日"
+    ],
+    "tags": [
+      "摄影",
+      "旅行"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第3项（G003）",
+    "image_kind": "未说明",
+    "source": "https://www.fujifilm.com.cn/cn/zh-hans/consumer/instax/cameras",
+    "source_kind": "官网或平台入口",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": null
+  },
+  {
+    "id": "G004",
+    "name": "品牌卡通玩偶（迪士尼／Jellycat等）",
+    "description": "迪士尼、Jellycat等品牌的毛绒玩偶，适合喜欢卡通角色的人。",
+    "parent": "实物礼物",
+    "code": "P03",
+    "path": "实物礼物 > 文创娱乐",
+    "price_note": "迪士尼50–350元；Jellycat 200–350元",
+    "price_min": 50,
+    "price_max": 350,
+    "recipient": [
+      "朋友",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "纪念日"
+    ],
+    "tags": [
+      "卡通",
+      "玩偶",
+      "IP周边"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第4项（G004）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E8%BF%AA%E5%A3%AB%E5%B0%BC%20Jellycat%20%E6%AF%9B%E7%BB%92%E7%8E%A9%E5%81%B6",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": null
+  },
+  {
+    "id": "G005",
+    "name": "手工礼物（尼泊尔本／手工皂／定制雕刻）",
+    "description": "尼泊尔本适合写字和做手账；手工皂、雕刻作品适合留念。",
+    "parent": "实物礼物",
+    "code": "P03",
+    "path": "实物礼物 > 文创娱乐",
+    "price_note": "50–300元",
+    "price_min": 50,
+    "price_max": 300,
+    "recipient": [
+      "朋友",
+      "同学"
+    ],
+    "occasion": [
+      "生日",
+      "毕业",
+      "纪念日"
+    ],
+    "tags": [
+      "手作",
+      "手账",
+      "文创",
+      "定制"
+    ],
+    "custom": "部分款式",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第5项（G005）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E5%B0%BC%E6%B3%8A%E5%B0%94%E6%89%8B%E5%B7%A5%E6%9C%AC%20%E6%89%8B%E5%B7%A5%E7%9A%82%20%E5%AE%9A%E5%88%B6%E9%9B%95%E5%88%BB",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "混合手工本、手工皂、雕刻；暂归P03，需明确主体或拆分，手工皂应归P02。"
+  },
+  {
+    "id": "G006",
+    "name": "实用型礼物（亚朵枕头／按摩仪／人体工学椅）",
+    "description": "枕头、按摩仪和人体工学椅，都是日常能用到的礼物。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "亚朵枕头250–450元；按摩仪250–600元；人体工学椅400–2000元",
+    "price_min": 250,
+    "price_max": 2000,
+    "recipient": [
+      "家人/亲戚",
+      "朋友"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "乔迁"
+    ],
+    "tags": [
+      "居家生活",
+      "办公",
+      "实用"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第6项（G006）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E4%BA%9A%E6%9C%B5%E6%9E%95%E5%A4%B4%20%E6%8C%89%E6%91%A9%E4%BB%AA%20%E4%BA%BA%E4%BD%93%E5%B7%A5%E5%AD%A6%E6%A4%85",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "枕头、按摩仪和人体工学椅合列，价格跨度大；需明确条目粒度。"
+  },
+  {
+    "id": "G007",
+    "name": "星巴克杯子",
+    "description": "有马克杯、随行杯等款式，适合日常喝水或咖啡。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "50–250元",
+    "price_min": 50,
+    "price_max": 250,
+    "recipient": [
+      "朋友",
+      "同学"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "入职"
+    ],
+    "tags": [
+      "咖啡",
+      "杯子",
+      "品牌周边"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第7项（G007）",
+    "image_kind": "未说明",
+    "source": "https://www.jd.com/brand/61963ff1066a275f426c.html",
+    "source_kind": "品牌聚合页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": null
+  },
+  {
+    "id": "G008",
+    "name": "香薰",
+    "description": "放在书桌或卧室，让房间多一点香味。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "20–100元",
+    "price_min": 20,
+    "price_max": 100,
+    "recipient": [
+      "朋友",
+      "同学"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "乔迁"
+    ],
+    "tags": [
+      "香氛",
+      "居家生活",
+      "氛围感"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第8项（G008）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E6%97%A0%E7%81%AB%E9%A6%99%E8%96%B0%20%E8%97%A4%E6%9D%A1%E6%89%A9%E9%A6%99",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": null
+  },
+  {
+    "id": "G009",
+    "name": "视频网站会员",
+    "description": "赠送视频平台会员，适合平时喜欢看剧、看电影的人。",
+    "parent": "数字权益",
+    "code": "D01",
+    "path": "数字权益 > 影音游戏",
+    "price_note": "10–250元（按会员时长）",
+    "price_min": 10,
+    "price_max": 250,
+    "recipient": [
+      "朋友",
+      "同学"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "日常赠礼"
+    ],
+    "tags": [
+      "影视",
+      "追剧",
+      "数字礼物"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第9项（G009）",
+    "image_kind": "未说明",
+    "source": "视频平台官方网站／App内会员中心",
+    "source_kind": "应用内路径说明",
+    "update": "实时更新（计划）",
+    "source_check": "待补具体来源",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "来源仅为平台会员中心说明，尚无可定位的具体链接；需补充。"
+  },
+  {
+    "id": "G010",
+    "name": "运动手表",
+    "description": "可记录运动数据，也能查看时间和消息提醒。",
+    "parent": "实物礼物",
+    "code": "P01",
+    "path": "实物礼物 > 数码科技",
+    "price_note": "650–1200元",
+    "price_min": 650,
+    "price_max": 1200,
+    "recipient": [
+      "朋友",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "毕业",
+      "节日"
+    ],
+    "tags": [
+      "运动",
+      "智能设备",
+      "跑步"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第10项（G010）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E8%BF%90%E5%8A%A8%E6%99%BA%E8%83%BD%E6%89%8B%E8%A1%A8",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "智能穿戴暂归P01；运动用途保留在兴趣标签中，供卡片验证。"
+  },
+  {
+    "id": "G011",
+    "name": "王者荣耀皮肤",
+    "description": "可赠送《王者荣耀》中的角色皮肤，适合经常玩这款游戏的朋友。",
+    "parent": "数字权益",
+    "code": "D01",
+    "path": "数字权益 > 影音游戏",
+    "price_note": "50–1000元（依皮肤类型）",
+    "price_min": 50,
+    "price_max": 1000,
+    "recipient": [
+      "朋友",
+      "同学"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "纪念日"
+    ],
+    "tags": [
+      "王者荣耀",
+      "游戏皮肤",
+      "手游"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第11项（G011）",
+    "image_kind": "未说明",
+    "source": "《王者荣耀》游戏App内商城",
+    "source_kind": "应用内路径说明",
+    "update": "实时更新（计划）",
+    "source_check": "待补具体来源",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "来源仅为游戏内商城说明；需记录具体权益及获取路径。"
+  },
+  {
+    "id": "G012",
+    "name": "电动牙刷",
+    "description": "适合日常使用，可按刷牙模式、续航和刷头选择。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "100–200元",
+    "price_min": 100,
+    "price_max": 200,
+    "recipient": [
+      "朋友",
+      "同学",
+      "家人/亲戚"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "开学"
+    ],
+    "tags": [
+      "个人护理",
+      "清洁",
+      "实用"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第12项（G012）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E7%94%B5%E5%8A%A8%E7%89%99%E5%88%B7",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": null
+  },
+  {
+    "id": "G013",
+    "name": "便携式蓝牙音箱",
+    "description": "无线连接手机播放音乐，适合宿舍、野餐及日常放松。",
+    "parent": "实物礼物",
+    "code": "P01",
+    "path": "实物礼物 > 数码科技",
+    "price_note": "50–300元",
+    "price_min": 50,
+    "price_max": 300,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "乔迁"
+    ],
+    "tags": [
+      "音乐",
+      "数码",
+      "便携"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第13项（G013）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E8%93%9D%E7%89%99%E9%9F%B3%E7%AE%B1",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "与G002可能重叠；保留独立编号，待内容负责人判断。"
+  },
+  {
+    "id": "G014",
+    "name": "磁吸无线充电宝",
+    "description": "可贴合兼容手机进行无线充电，外出携带方便；购买前需确认机型兼容性。",
+    "parent": "实物礼物",
+    "code": "P01",
+    "path": "实物礼物 > 数码科技",
+    "price_note": "100–250元",
+    "price_min": 100,
+    "price_max": 250,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "开学",
+      "旅行"
+    ],
+    "tags": [
+      "数码",
+      "实用",
+      "出行"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第14项（G014）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E7%A3%81%E5%90%B8%E6%97%A0%E7%BA%BF%E5%85%85%E7%94%B5%E5%AE%9D",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": null
+  },
+  {
+    "id": "G015",
+    "name": "桌面氛围灯／智能夜灯",
+    "description": "提供柔和的桌面照明，部分款式支持调光与定时。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "50–200元",
+    "price_min": 50,
+    "price_max": 200,
+    "recipient": [
+      "同学",
+      "朋友",
+      "室友"
+    ],
+    "occasion": [
+      "生日",
+      "乔迁",
+      "开学"
+    ],
+    "tags": [
+      "桌面布置",
+      "氛围感",
+      "智能家居"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第15项（G015）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E6%A1%8C%E9%9D%A2%E6%B0%9B%E5%9B%B4%E7%81%AF",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "主用途为室内照明，暂归P02；智能功能作为属性。"
+  },
+  {
+    "id": "G016",
+    "name": "迷你热敏照片打印机",
+    "description": "通过手机连接打印照片或便签，适合制作手账和纪念小卡。",
+    "parent": "实物礼物",
+    "code": "P01",
+    "path": "实物礼物 > 数码科技",
+    "price_note": "100–300元",
+    "price_min": 100,
+    "price_max": 300,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "纪念日",
+      "毕业"
+    ],
+    "tags": [
+      "摄影",
+      "手账",
+      "创意"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第16项（G016）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E8%BF%B7%E4%BD%A0%E7%83%AD%E6%95%8F%E6%89%93%E5%8D%B0%E6%9C%BA",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "设备本身归P01；制作手账的用途作为兴趣标签。"
+  },
+  {
+    "id": "G017",
+    "name": "无线蓝牙耳机",
+    "description": "适合通勤听歌、网课和运动时使用，选购时注意佩戴舒适度。",
+    "parent": "实物礼物",
+    "code": "P01",
+    "path": "实物礼物 > 数码科技",
+    "price_note": "100–400元",
+    "price_min": 100,
+    "price_max": 400,
+    "recipient": [
+      "朋友",
+      "同学",
+      "家人/亲戚"
+    ],
+    "occasion": [
+      "生日",
+      "开学",
+      "节日"
+    ],
+    "tags": [
+      "音乐",
+      "数码",
+      "通勤"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第17项（G017）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E6%97%A0%E7%BA%BF%E8%93%9D%E7%89%99%E8%80%B3%E6%9C%BA",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "与G026同属蓝牙耳机，需明确普通与降噪内容差异。"
+  },
+  {
+    "id": "G018",
+    "name": "多接口桌面充电站",
+    "description": "集中为手机、耳机等设备供电，帮助整理桌面线材。",
+    "parent": "实物礼物",
+    "code": "P01",
+    "path": "实物礼物 > 数码科技",
+    "price_note": "50–250元",
+    "price_min": 50,
+    "price_max": 250,
+    "recipient": [
+      "同学",
+      "朋友",
+      "家人/亲戚"
+    ],
+    "occasion": [
+      "生日",
+      "乔迁",
+      "开学"
+    ],
+    "tags": [
+      "效率",
+      "桌面布置",
+      "实用"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第18项（G018）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E6%A1%8C%E9%9D%A2%E5%85%85%E7%94%B5%E7%AB%99",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": null
+  },
+  {
+    "id": "G019",
+    "name": "不锈钢保温运动水杯",
+    "description": "适合日常补水和运动携带，保温保冷性能因型号而异。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "50–200元",
+    "price_min": 50,
+    "price_max": 200,
+    "recipient": [
+      "朋友",
+      "同学",
+      "家人/亲戚"
+    ],
+    "occasion": [
+      "生日",
+      "开学",
+      "节日"
+    ],
+    "tags": [
+      "健身",
+      "户外活动",
+      "实用"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第19项（G019）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E8%BF%90%E5%8A%A8%E4%BF%9D%E6%B8%A9%E6%B0%B4%E6%9D%AF",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "杯具暂统一归P02；运动用途作为标签，避免与G041重复建类。"
+  },
+  {
+    "id": "G020",
+    "name": "轻量徒步双肩包",
+    "description": "用于短途徒步、骑行或周末出游，可收纳水杯与随身物品。",
+    "parent": "实物礼物",
+    "code": "P04",
+    "path": "实物礼物 > 运动户外",
+    "price_note": "100–350元",
+    "price_min": 100,
+    "price_max": 350,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "旅行",
+      "节日"
+    ],
+    "tags": [
+      "徒步",
+      "旅行",
+      "户外活动"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第20项（G020）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E8%BD%BB%E9%87%8F%E5%BE%92%E6%AD%A5%E8%83%8C%E5%8C%85",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": null
+  },
+  {
+    "id": "G021",
+    "name": "运动弹力带套装",
+    "description": "可用于拉伸、力量辅助训练及居家锻炼，轻便易收纳。",
+    "parent": "实物礼物",
+    "code": "P04",
+    "path": "实物礼物 > 运动户外",
+    "price_note": "30–150元",
+    "price_min": 30,
+    "price_max": 150,
+    "recipient": [
+      "同学",
+      "朋友"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "健身入门"
+    ],
+    "tags": [
+      "健身",
+      "瑜伽",
+      "居家运动"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第21项（G021）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E8%BF%90%E5%8A%A8%E5%BC%B9%E5%8A%9B%E5%B8%A6%E5%A5%97%E8%A3%85",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": null
+  },
+  {
+    "id": "G022",
+    "name": "便携野餐垫",
+    "description": "可折叠收纳，适合公园野餐、露营和户外休闲。",
+    "parent": "实物礼物",
+    "code": "P04",
+    "path": "实物礼物 > 运动户外",
+    "price_note": "40–200元",
+    "price_min": 40,
+    "price_max": 200,
+    "recipient": [
+      "朋友",
+      "恋人/伴侣",
+      "家人/亲戚"
+    ],
+    "occasion": [
+      "生日",
+      "旅行",
+      "节日"
+    ],
+    "tags": [
+      "露营",
+      "野餐",
+      "户外活动"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第22项（G022）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E4%BE%BF%E6%90%BA%E9%87%8E%E9%A4%90%E5%9E%AB",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": null
+  },
+  {
+    "id": "G023",
+    "name": "LED充电式露营灯",
+    "description": "为露营、夜间散步或停电应急提供辅助照明。",
+    "parent": "实物礼物",
+    "code": "P04",
+    "path": "实物礼物 > 运动户外",
+    "price_note": "50–250元",
+    "price_min": 50,
+    "price_max": 250,
+    "recipient": [
+      "朋友",
+      "家人/亲戚"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "旅行"
+    ],
+    "tags": [
+      "露营",
+      "户外活动",
+      "实用"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第23项（G023）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E5%85%85%E7%94%B5%E5%BC%8F%E9%9C%B2%E8%90%A5%E7%81%AF",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": null
+  },
+  {
+    "id": "G024",
+    "name": "速干运动毛巾套装",
+    "description": "吸水快、易携带，适合健身房、游泳及旅行使用。",
+    "parent": "实物礼物",
+    "code": "P04",
+    "path": "实物礼物 > 运动户外",
+    "price_note": "30–100元",
+    "price_min": 30,
+    "price_max": 100,
+    "recipient": [
+      "同学",
+      "朋友"
+    ],
+    "occasion": [
+      "生日",
+      "开学",
+      "节日"
+    ],
+    "tags": [
+      "健身",
+      "游泳",
+      "旅行"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第24项（G024）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E9%80%9F%E5%B9%B2%E8%BF%90%E5%8A%A8%E6%AF%9B%E5%B7%BE",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": null
+  },
+  {
+    "id": "G025",
+    "name": "墨水屏电子阅读器",
+    "description": "采用墨水屏显示的电子阅读设备，适合阅读电子书及通勤使用。",
+    "parent": "实物礼物",
+    "code": "P01",
+    "path": "实物礼物 > 数码科技",
+    "price_note": "800–1000元",
+    "price_min": 800,
+    "price_max": 1000,
+    "recipient": [
+      "朋友",
+      "同学"
+    ],
+    "occasion": [
+      "生日",
+      "毕业",
+      "节日"
+    ],
+    "tags": [
+      "阅读",
+      "学习",
+      "数码"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第25项（G025）",
+    "image_kind": "示意图（原Word注明）",
+    "source": "https://item.jd.com/100085745007.html",
+    "source_kind": "商品详情链接",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "电子阅读器归P01；阅读兴趣不改变设备主类。"
+  },
+  {
+    "id": "G026",
+    "name": "降噪蓝牙耳机",
+    "description": "具有降噪功能的蓝牙耳机，可用于听歌和网课；具体效果需按型号核验。",
+    "parent": "实物礼物",
+    "code": "P01",
+    "path": "实物礼物 > 数码科技",
+    "price_note": "150–250元",
+    "price_min": 150,
+    "price_max": 250,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "毕业",
+      "节日"
+    ],
+    "tags": [
+      "音乐",
+      "数码",
+      "学习"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第26项（G026）",
+    "image_kind": "示意图（原Word注明）",
+    "source": "https://item.jd.com/product/FdOWD8a5EzxK9MkJkXR8gw.html",
+    "source_kind": "商品详情链接",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "与G017可能重叠；原Word明确图片为商品风格示意图。"
+  },
+  {
+    "id": "G027",
+    "name": "护眼台灯",
+    "description": "用于桌面阅读和书写的台灯，可按亮度、色温与产品规格选择；具体性能待核验。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "50–150元",
+    "price_min": 50,
+    "price_max": 150,
+    "recipient": [
+      "朋友",
+      "同学",
+      "家人/亲戚"
+    ],
+    "occasion": [
+      "生日",
+      "开学",
+      "乔迁"
+    ],
+    "tags": [
+      "学习",
+      "护眼",
+      "居家生活"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第27项（G027）",
+    "image_kind": "示意图（原Word注明）",
+    "source": "https://item.jd.com/100007918878.html",
+    "source_kind": "商品详情链接",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": null
+  },
+  {
+    "id": "G028",
+    "name": "乐高积木",
+    "description": "可以自己动手拼装，成品能摆在桌上做装饰，适合爱动手的人。",
+    "parent": "实物礼物",
+    "code": "P03",
+    "path": "实物礼物 > 文创娱乐",
+    "price_note": "150–250元",
+    "price_min": 150,
+    "price_max": 250,
+    "recipient": [
+      "朋友",
+      "同学"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "纪念日"
+    ],
+    "tags": [
+      "积木",
+      "拼装",
+      "收藏"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第28项（G028）",
+    "image_kind": "示意图（原Word注明）",
+    "source": "https://item.jd.com/100318937784.html",
+    "source_kind": "商品详情链接",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": null
+  },
+  {
+    "id": "G029",
+    "name": "聚会桌游（UNO／卡坦岛等）",
+    "description": "几个人一起玩的卡牌或桌面游戏，适合宿舍和朋友聚会。",
+    "parent": "实物礼物",
+    "code": "P03",
+    "path": "实物礼物 > 文创娱乐",
+    "price_note": "20–300元（按桌游类型）",
+    "price_min": 20,
+    "price_max": 300,
+    "recipient": [
+      "朋友",
+      "同学",
+      "室友"
+    ],
+    "occasion": [
+      "生日",
+      "聚会",
+      "节日"
+    ],
+    "tags": [
+      "桌游",
+      "聚会",
+      "社交"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第29项（G029）",
+    "image_kind": "示意图（原Word注明）",
+    "source": "https://item.jd.com/100097314672.html",
+    "source_kind": "商品详情链接",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": null
+  },
+  {
+    "id": "G030",
+    "name": "故宫文创礼盒（书签／胶带／折扇等）",
+    "description": "带有中国传统纹样的小文创，适合送给外国朋友或喜欢传统文化的人。",
+    "parent": "实物礼物",
+    "code": "P03",
+    "path": "实物礼物 > 文创娱乐",
+    "price_note": "50–150元",
+    "price_min": 50,
+    "price_max": 150,
+    "recipient": [
+      "朋友",
+      "同学",
+      "老师/长辈"
+    ],
+    "occasion": [
+      "节日",
+      "毕业",
+      "感谢"
+    ],
+    "tags": [
+      "传统文化",
+      "文创",
+      "纪念"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第30项（G030）",
+    "image_kind": "示意图（原Word注明）",
+    "source": "https://item.jd.com/100292636448.html",
+    "source_kind": "商品详情链接",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "礼盒包含多种示例品，暂作为文创礼盒推荐条目。"
+  },
+  {
+    "id": "G031",
+    "name": "经典名著／双语书籍套装",
+    "description": "精选中外文学或双语读物，适合想提高阅读和语言水平的人。",
+    "parent": "实物礼物",
+    "code": "P03",
+    "path": "实物礼物 > 文创娱乐",
+    "price_note": "50–150元",
+    "price_min": 50,
+    "price_max": 150,
+    "recipient": [
+      "朋友",
+      "同学",
+      "老师/长辈"
+    ],
+    "occasion": [
+      "生日",
+      "毕业",
+      "感谢"
+    ],
+    "tags": [
+      "阅读",
+      "文学",
+      "语言学习"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第31项（G031）",
+    "image_kind": "示意图（原Word注明）",
+    "source": "https://item.jd.com/12227858.html",
+    "source_kind": "商品详情链接",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G032",
+    "name": "羊毛围巾／手套套装",
+    "description": "天冷时实用的保暖小礼物，颜色和花纹可按对方喜好选择。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "150–250元",
+    "price_min": 150,
+    "price_max": 250,
+    "recipient": [
+      "朋友",
+      "家人/亲戚",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "冬季",
+      "节日",
+      "生日",
+      "感谢"
+    ],
+    "tags": [
+      "穿搭",
+      "保暖",
+      "实用"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第32项（G032）",
+    "image_kind": "示意图（原Word注明）",
+    "source": "https://item.jd.com/100220427677.html",
+    "source_kind": "商品详情链接",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G033",
+    "name": "充电暖手宝",
+    "description": "冬天在教室和路上都能暖手，有的款式还能给手机应急充电。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "100–200元",
+    "price_min": 100,
+    "price_max": 200,
+    "recipient": [
+      "朋友",
+      "同学",
+      "家人/亲戚"
+    ],
+    "occasion": [
+      "冬季",
+      "生日",
+      "日常赠礼"
+    ],
+    "tags": [
+      "保暖",
+      "便携",
+      "实用"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第33项（G033）",
+    "image_kind": "示意图（原Word注明）",
+    "source": "https://item.jd.com/10203238868383.html",
+    "source_kind": "商品详情链接",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G034",
+    "name": "护手霜礼盒",
+    "description": "冬天手容易干，几支不同香味的护手霜放在一起，小巧又不贵。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "50–150元",
+    "price_min": 50,
+    "price_max": 150,
+    "recipient": [
+      "朋友",
+      "同学",
+      "家人/亲戚"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "感谢"
+    ],
+    "tags": [
+      "护肤",
+      "香氛",
+      "个人护理"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第34项（G034）",
+    "image_kind": "示意图（原Word注明）",
+    "source": "https://item.jd.com/100291236542.html",
+    "source_kind": "商品详情链接",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G035",
+    "name": "展览／音乐会／话剧门票",
+    "description": "送一次一起看展或看演出的机会，比普通礼物更有回忆。",
+    "parent": "体验服务",
+    "code": "E01",
+    "path": "体验服务 > 展演写真",
+    "price_note": "100–800元（按场次）",
+    "price_min": 100,
+    "price_max": 800,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "纪念日",
+      "节日"
+    ],
+    "tags": [
+      "艺术",
+      "演出",
+      "线下体验"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第35项（G035）",
+    "image_kind": "示意图（原Word注明）",
+    "source": "https://www.damai.cn/",
+    "source_kind": "官网或平台入口",
+    "update": "按场次更新",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "多种展演门票合列；仍为体验服务，后续可按具体场次细化。  价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G036",
+    "name": "星空投影灯",
+    "description": "将星空投射在天花板或墙面上，在房间里营造浪漫、梦幻的氛围，让普通的夜晚也多一份仪式感。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "150–250元",
+    "price_min": 150,
+    "price_max": 250,
+    "recipient": [
+      "恋人/伴侣",
+      "朋友",
+      "同学"
+    ],
+    "occasion": [
+      "生日",
+      "纪念日",
+      "乔迁"
+    ],
+    "tags": [
+      "星空",
+      "氛围布置"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第36项（G036）",
+    "image_kind": "未说明",
+    "source": "https://c.tb.cn/h.jQuvJ81k0O0heDq?tk=ARP56euXSYD",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G037",
+    "name": "香薰蜡烛",
+    "description": "点燃后散发香气，配合柔和的烛光营造温馨氛围，为忙碌的日常增添一段放松的时光。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "30–50元",
+    "price_min": 30,
+    "price_max": 50,
+    "recipient": [
+      "恋人/伴侣",
+      "朋友",
+      "同学",
+      "同事"
+    ],
+    "occasion": [
+      "生日",
+      "节日"
+    ],
+    "tags": [
+      "香氛",
+      "居家生活"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第37项（G037）",
+    "image_kind": "未说明",
+    "source": "https://c.tb.cn/h.jQuzfDZfuKBbpZB?tk=qwiG6eu4Owp",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G038",
+    "name": "桌面绿植",
+    "description": "小巧的绿植可以点缀书桌或办公桌，为日常工作和学习的空间增添一抹绿色，也是一份能够长期陪伴的礼物。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "20–50元",
+    "price_min": 20,
+    "price_max": 50,
+    "recipient": [
+      "朋友",
+      "同学",
+      "同事"
+    ],
+    "occasion": [
+      "生日",
+      "乔迁",
+      "感谢"
+    ],
+    "tags": [
+      "园艺",
+      "植物"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第38项（G038）",
+    "image_kind": "未说明",
+    "source": "https://c.tb.cn/h.jPRsAsTkjRfnqSs?tk=nPvA6evOf7Z",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G039",
+    "name": "胶囊咖啡机",
+    "description": "无需复杂的冲泡步骤，在家就能方便地制作咖啡，让日常喝咖啡变得更轻松，也增添一点生活仪式感。",
+    "parent": "实物礼物",
+    "code": "P05",
+    "path": "实物礼物 > 美食饮品",
+    "price_note": "400–500元",
+    "price_min": 400,
+    "price_max": 500,
+    "recipient": [
+      "恋人/伴侣",
+      "家人/亲戚"
+    ],
+    "occasion": [
+      "生日",
+      "乔迁"
+    ],
+    "tags": [
+      "咖啡",
+      "居家生活"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第39项（G039）",
+    "image_kind": "未说明",
+    "source": "https://c.tb.cn/h.j9zGcZceDv9D5Em?tk=A6te6evpq6V",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "按咖啡制备用途归P05；不因带电而归入数码科技。 价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G040",
+    "name": "人体工学腰靠",
+    "description": "为久坐时的腰背提供支撑，适合经常伏案工作或学习的人，用一件日常实用品表达关心。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "100–200元",
+    "price_min": 100,
+    "price_max": 200,
+    "recipient": [
+      "家人/亲戚",
+      "朋友",
+      "同学",
+      "同事"
+    ],
+    "occasion": [
+      "感谢",
+      "乔迁"
+    ],
+    "tags": [
+      "办公",
+      "人体工学"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第40项（G040）",
+    "image_kind": "未说明",
+    "source": "https://c.tb.cn/h.jQEUkoBw1bpYG0a?tk=hhNZ6evII32",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G041",
+    "name": "保温杯",
+    "description": "在天气转凉时送上一只对方喜欢的颜色的保温杯，让对方在上课、工作或出行时随时能喝上热饮，是一份实用又温暖的心意。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "100–200元",
+    "price_min": 100,
+    "price_max": 200,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣",
+      "同事"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "感谢"
+    ],
+    "tags": [
+      "居家生活",
+      "户外活动"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第41项（G041）",
+    "image_kind": "未说明",
+    "source": "https://c.tb.cn/h.jP8Y7namykyV6qP?tk=md0Z6evuQR2",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "与G019同为杯具，但使用情境不同；需核对区分理由。 价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G042",
+    "name": "创意猫爬架",
+    "description": "为猫咪提供攀爬、玩耍和休息的空间，让养猫的收礼人和宠物一起享受这份礼物，也能为家中增添趣味。",
+    "parent": "实物礼物",
+    "code": "P02",
+    "path": "实物礼物 > 家居个护",
+    "price_note": "50–150元",
+    "price_min": 50,
+    "price_max": 150,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "乔迁"
+    ],
+    "tags": [
+      "宠物",
+      "养猫"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第42项（G042）",
+    "image_kind": "未说明",
+    "source": "https://c.tb.cn/h.jP8dfzwkjz6UEuc?tk=P3y36evxn37",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G043",
+    "name": "家乡特色茶叶",
+    "description": "茶叶是较为传统、得体的送礼选择，适合赠送给有饮茶习惯的长辈。挑选家乡或当地具有代表性的特色茶叶，既能让收礼人品尝不同地区的茶叶风味，也能表达尊重与心意。",
+    "parent": "实物礼物",
+    "code": "P05",
+    "path": "实物礼物 > 美食饮品",
+    "price_note": "200–300元",
+    "price_min": 200,
+    "price_max": 300,
+    "recipient": [
+      "家人/亲戚",
+      "老师/长辈"
+    ],
+    "occasion": [
+      "节日",
+      "感谢",
+      "探望"
+    ],
+    "tags": [
+      "品茶",
+      "茶文化"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第43项（G043）",
+    "image_kind": "未说明",
+    "source": "https://c.tb.cn/h.jP8OftLdNZD5B2g?tk=Zxlw6eE6xIQ",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G044",
+    "name": "燕窝礼盒",
+    "description": "以燕窝为主要内容的食品礼盒，具体配料与规格以商品说明为准。",
+    "parent": "实物礼物",
+    "code": "P05",
+    "path": "实物礼物 > 美食饮品",
+    "price_note": "250–350元",
+    "price_min": 250,
+    "price_max": 350,
+    "recipient": [
+      "家人/亲戚",
+      "老师/长辈",
+      "恋人/伴侣",
+      "其他"
+    ],
+    "occasion": [
+      "节日",
+      "感谢",
+      "探望"
+    ],
+    "tags": [
+      "滋补食品",
+      "养生"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第44项（G044）",
+    "image_kind": "未说明",
+    "source": "https://c.tb.cn/h.j9AlxXxHWTdGOy3?tk=Hhxv6eEjFEk",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "原文含滋补养颜表述，发布前需核验并避免无依据功效描述。 原对象含病人，规范为其他；不据此作医疗适用性判断。 价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G045",
+    "name": "酒心巧克力",
+    "description": "将巧克力的香甜与酒香结合，口味层次丰富，比普通巧克力多一份特别的味觉体验，适合送给喜欢这两种风味的成年人。",
+    "parent": "实物礼物",
+    "code": "P05",
+    "path": "实物礼物 > 美食饮品",
+    "price_note": "50–100元",
+    "price_min": 50,
+    "price_max": 100,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "纪念日",
+      "节日"
+    ],
+    "tags": [
+      "巧克力",
+      "甜品"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第45项（G045）",
+    "image_kind": "未说明",
+    "source": "https://c.tb.cn/h.jQwZC10vN54DMEc?tk=lTMV6eEnSvM",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G046",
+    "name": "瑞幸200元礼品卡",
+    "description": "无需自己制作咖啡，收礼人可以根据当天的心情和口味自由选择饮品，让一份礼物融入日常的咖啡时光。",
+    "parent": "数字权益",
+    "code": "D02",
+    "path": "数字权益 > 消费礼卡",
+    "price_note": "200元（固定面额）",
+    "price_min": 200,
+    "price_max": 200,
+    "recipient": [
+      "朋友",
+      "同学",
+      "同事"
+    ],
+    "occasion": [
+      "生日",
+      "感谢"
+    ],
+    "tags": [
+      "咖啡",
+      "饮品"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第46项（G046）",
+    "image_kind": "未说明",
+    "source": "https://search.jd.com/Search?keyword=%E7%91%9E%E5%B9%B8%E5%92%96%E5%95%A1%20200%E5%85%83%E7%A4%BC%E5%93%81%E5%8D%A1",
+    "source_kind": "搜索结果页",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "礼品卡是数字权益，咖啡是兴趣标签；需核验固定面额与兑换规则。 原表200元为固定面额，未独立确认实际售价及兑换规则。 价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G047",
+    "name": "抹茶主题零食组合",
+    "description": "将抹茶饼干、巧克力等不同抹茶口味的零食组合在一起，既可以自行挑选搭配，也可以购买现成的组合礼盒，送给喜欢抹茶口味的人，投其所好。",
+    "parent": "实物礼物",
+    "code": "P05",
+    "path": "实物礼物 > 美食饮品",
+    "price_note": "50–150元",
+    "price_min": 50,
+    "price_max": 150,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "节日"
+    ],
+    "tags": [
+      "抹茶",
+      "零食"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第47项（G047）",
+    "image_kind": "未说明",
+    "source": "https://c.tb.cn/h.jQw3GBu63RAYOLl?tk=3hJw6eEs4BW",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G048",
+    "name": "双人写真体验券",
+    "description": "包含造型、拍摄与精修照片，定格好友或情侣之间的美好瞬间。",
+    "parent": "体验服务",
+    "code": "E01",
+    "path": "体验服务 > 展演写真",
+    "price_note": "250–600元",
+    "price_min": 250,
+    "price_max": 600,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "毕业",
+      "纪念日"
+    ],
+    "tags": [
+      "写真",
+      "摄影",
+      "纪念",
+      "体验活动"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第48项（G048）",
+    "image_kind": "未说明",
+    "source": "http://dpurl.cn/08DFHtSz",
+    "source_kind": "短链接待解析",
+    "update": "按预约情况更新",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G049",
+    "name": "陶艺DIY手作体验",
+    "description": "门店专人指导，亲手捏制杯子或小碗，烧制后可带走专属陶瓷成品。",
+    "parent": "体验服务",
+    "code": "E02",
+    "path": "体验服务 > 手作烘焙",
+    "price_note": "100–300元",
+    "price_min": 100,
+    "price_max": 300,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "约会"
+    ],
+    "tags": [
+      "陶艺",
+      "手作",
+      "DIY",
+      "线下体验"
+    ],
+    "custom": "是",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第49项（G049）",
+    "image_kind": "未说明",
+    "source": "https://www.dianping.com/",
+    "source_kind": "官网或平台入口",
+    "update": "按预约情况更新",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "体验产生的陶瓷成品不另建同一条目的实物主归类。 价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G050",
+    "name": "定制照片书（纪念相册）",
+    "description": "上传照片并搭配文字排版印刷成册，适合记录一段共同的回忆。",
+    "parent": "实物礼物",
+    "code": "P03",
+    "path": "实物礼物 > 文创娱乐",
+    "price_note": "10–250元",
+    "price_min": 10,
+    "price_max": 250,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "毕业",
+      "生日",
+      "纪念日"
+    ],
+    "tags": [
+      "照片定制",
+      "纪念",
+      "相册",
+      "文创"
+    ],
+    "custom": "是",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第50项（G050）",
+    "image_kind": "未说明",
+    "source": "https://e.tb.cn/h.jO54y9EIjx2ptga?tk=be436V0r954",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G051",
+    "name": "油画体验课",
+    "description": "画室提供画材与教学，零基础也能完成一幅画作，可装框带回家。",
+    "parent": "体验服务",
+    "code": "E02",
+    "path": "体验服务 > 手作烘焙",
+    "price_note": "50–400元",
+    "price_min": 50,
+    "price_max": 400,
+    "recipient": [
+      "朋友",
+      "同学",
+      "其他"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "日常赠礼"
+    ],
+    "tags": [
+      "绘画",
+      "艺术",
+      "解压",
+      "手作体验"
+    ],
+    "custom": "是",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第51项（G051）",
+    "image_kind": "未说明",
+    "source": "http://dpurl.cn/CzmjQs7z",
+    "source_kind": "短链接待解析",
+    "update": "按预约情况更新",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "文艺爱好者是兴趣描述，对象暂规范为其他，保留原值供确认。 价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G052",
+    "name": "银饰DIY打银体验",
+    "description": "在工作室内亲手敲打、打磨戒指或手链，并刻上名字与日期留作纪念。",
+    "parent": "体验服务",
+    "code": "E02",
+    "path": "体验服务 > 手作烘焙",
+    "price_note": "100–400元",
+    "price_min": 100,
+    "price_max": 400,
+    "recipient": [
+      "朋友",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "纪念日",
+      "生日",
+      "成人礼"
+    ],
+    "tags": [
+      "银饰",
+      "打银",
+      "手作",
+      "刻字定制"
+    ],
+    "custom": "是",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第52项（G052）",
+    "image_kind": "未说明",
+    "source": "http://dpurl.cn/wgRx4M0z",
+    "source_kind": "短链接待解析",
+    "update": "按预约情况更新",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "购买的是到店制作体验，定制属性不改变E02主类。 价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G053",
+    "name": "香薰蜡烛DIY体验套餐",
+    "description": "自选香调、蜡材与装饰，亲手制作香薰蜡烛，成品可自留或摆放。",
+    "parent": "体验服务",
+    "code": "E02",
+    "path": "体验服务 > 手作烘焙",
+    "price_note": "150–250元",
+    "price_min": 150,
+    "price_max": 250,
+    "recipient": [
+      "朋友",
+      "同学"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "约会"
+    ],
+    "tags": [
+      "香氛",
+      "DIY",
+      "手作",
+      "氛围感"
+    ],
+    "custom": "是",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第53项（G053）",
+    "image_kind": "未说明",
+    "source": "http://dpurl.cn/Y7Bbqr0z",
+    "source_kind": "短链接待解析",
+    "update": "按预约情况更新",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "与G037区分成品和制作体验。 闺蜜统一为朋友；下午茶约会统一为约会。 价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G054",
+    "name": "专属语音唱片定制",
+    "description": "录入语音与歌单做成可播放的装饰唱片，并印上照片与寄语。",
+    "parent": "实物礼物",
+    "code": "P03",
+    "path": "实物礼物 > 文创娱乐",
+    "price_note": "30–150元",
+    "price_min": 30,
+    "price_max": 150,
+    "recipient": [
+      "朋友",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "纪念日",
+      "离别"
+    ],
+    "tags": [
+      "声音纪念",
+      "唱片",
+      "定制",
+      "音频"
+    ],
+    "custom": "是",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第54项（G054）",
+    "image_kind": "未说明",
+    "source": "https://e.tb.cn/h.jO5NaYdEDxthiJ2?tk=nkD16VbZFQK",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "按纪念定制成品归P03；可播放功能不是主要送礼目的，需验证。 价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G055",
+    "name": "密室逃脱／剧本杀双人券",
+    "description": "兑换一次线下剧本杀或密室体验，一起沉浸式游玩并创造共同回忆。",
+    "parent": "体验服务",
+    "code": "E03",
+    "path": "体验服务 > 聚会娱乐",
+    "price_note": "100–500元",
+    "price_min": 100,
+    "price_max": 500,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "聚会"
+    ],
+    "tags": [
+      "剧本杀",
+      "密室逃脱",
+      "线下娱乐",
+      "体验活动"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第55项（G055）",
+    "image_kind": "未说明",
+    "source": "https://www.dianping.com/",
+    "source_kind": "官网或平台入口",
+    "update": "按预约情况更新",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "两种线下活动合列；需补充具体门店或项目来源。 价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G056",
+    "name": "植物压花相框定制",
+    "description": "用干花与压花搭配照片设计制作立体植物相框，清新文艺，适合摆放。",
+    "parent": "实物礼物",
+    "code": "P03",
+    "path": "实物礼物 > 文创娱乐",
+    "price_note": "10–300元",
+    "price_min": 10,
+    "price_max": 300,
+    "recipient": [
+      "朋友",
+      "同学",
+      "其他"
+    ],
+    "occasion": [
+      "生日",
+      "毕业",
+      "感谢"
+    ],
+    "tags": [
+      "干花",
+      "植物",
+      "压花",
+      "定制相框"
+    ],
+    "custom": "是",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第56项（G056）",
+    "image_kind": "未说明",
+    "source": "https://e.tb.cn/h.jkWMjKc9ENFBRjN?tk=zEoE6VbW1ad",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "文艺爱好者是兴趣描述，对象暂规范为其他，保留原值供确认。 价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G057",
+    "name": "DIY蛋糕体验",
+    "description": "烘焙店提供食材与指导，亲手制作蛋糕或曲奇，成品可打包带走品尝。",
+    "parent": "体验服务",
+    "code": "E02",
+    "path": "体验服务 > 手作烘焙",
+    "price_note": "100–250元",
+    "price_min": 100,
+    "price_max": 250,
+    "recipient": [
+      "朋友",
+      "同学",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "约会"
+    ],
+    "tags": [
+      "烘焙",
+      "甜品",
+      "DIY",
+      "美食体验"
+    ],
+    "custom": "是",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第57项（G057）",
+    "image_kind": "未说明",
+    "source": "http://dpurl.cn/vx869SQz",
+    "source_kind": "短链接待解析",
+    "update": "按预约情况更新",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "归E02制作体验；区别于P05可直接购买的食品。 价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G058",
+    "name": "写诗原创小日历",
+    "description": "不只是日历，页面上的裁切线保留了翻动与撕历的仪式感，给你365种珍惜日常的方式",
+    "parent": "实物礼物",
+    "code": "P03",
+    "path": "实物礼物 > 文创娱乐",
+    "price_note": "20–100元",
+    "price_min": 20,
+    "price_max": 100,
+    "recipient": [
+      "朋友",
+      "恋人/伴侣",
+      "家人/亲戚"
+    ],
+    "occasion": [
+      "生日",
+      "节日",
+      "毕业"
+    ],
+    "tags": [
+      "日历",
+      "日常陪伴"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第58项（G058）",
+    "image_kind": "未说明",
+    "source": "https://e.tb.cn/h.jPogK77wVC4lL9T?tk=EbjL6VbH4lD",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  },
+  {
+    "id": "G059",
+    "name": "数字生命潮玩·我吃一口系列搪胶毛绒盲盒",
+    "description": "作为毛绒玩具盲盒，其外观可爱、手感很好，质量优良，同时支持手机互动，趣味性与纪念意义并存",
+    "parent": "实物礼物",
+    "code": "P03",
+    "path": "实物礼物 > 文创娱乐",
+    "price_note": "50–150元",
+    "price_min": 50,
+    "price_max": 150,
+    "recipient": [
+      "朋友",
+      "同学",
+      "家人/亲戚",
+      "恋人/伴侣"
+    ],
+    "occasion": [
+      "生日",
+      "纪念日",
+      "节日"
+    ],
+    "tags": [
+      "日常陪伴",
+      "电子宠护",
+      "毛绒玩具"
+    ],
+    "custom": "未说明",
+    "format": "图文",
+    "image": "内容收集与内容清单.docx / 第59项（G059）",
+    "image_kind": "未说明",
+    "source": "https://v.douyin.com/UujKT_LDHd8/",
+    "source_kind": "短链接待解析",
+    "update": "实时更新（计划）",
+    "source_check": "未核验",
+    "image_check": "待核对文件",
+    "classification_status": "待共同确认",
+    "maintenance": "与分类词表及卡片同步维护",
+    "checked_date": null,
+    "note": "主要为毛绒潮玩，暂归P03；手机互动能力需核验。 价格与商品描述沿用任务一；标签为规范化建议，来源未访问核验。 图片已收录于内容收集与内容清单.docx，图片内容与来源仍待核对。"
+  }
+]

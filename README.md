@@ -11,6 +11,6 @@
 运行 `node --test tests/contracts.test.js` 测试公共接口（Node.js 18+）。
 
 ## 数据与开发状态
-此仓库目前公开，先上传代码骨架，data/gifts.json 及 taxonomy.json 为占位数据，完整组内数据从原有本地开发包导入。页面仅为联调示例，非最终网站。投稿、反馈、点赞和候选清单使用 localStorage，仅本浏览器可见，并非真实多人共享服务。
+data/gifts.json 已导入作业二的59条礼物及全部25个元数据字段，taxonomy.json 已导入分类及受控词表。原有来源、图片和分类核验状态保持不变；扩展内容及图片尚未导入。页面仅为联调示例，非最终网站。投稿、反馈、点赞和候选清单使用 localStorage，仅本浏览器可见，并非真实多人共享服务。
 
 建议分支 feature/discovery（A）和 feature/interaction（B）。样式集中于 css/theme.css 和 css/common.css，各页面 CSS 仅调整本页布局。
