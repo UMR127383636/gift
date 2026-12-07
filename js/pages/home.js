@@ -1,0 +1,2 @@
+import {$,renderGiftCard} from '../common.js';import {getGifts} from '../data.js';
+export async function init(){const g=await getGifts();$('#page-content').innerHTML='<section class="hero"><h2>找到合适的礼物</h2><form class="search" action="search.html"><input class="input" name="q" placeholder="搜索礼物"><button class="btn btn-primary">搜索</button></form></section><section class="section"><h2>礼物展示</h2><div class="grid">'+(g.slice(0,4).map(x=>renderGiftCard(x,{returnTo:'index.html'})).join('')||'<p>请导入组内礼物数据</p>')+'</div></section>';}

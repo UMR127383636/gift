@@ -1,0 +1,4 @@
+export const pages=Object.freeze({"home":"index.html","browse":"browse.html","detail":"detail.html","search":"search.html","feedback":"feedback.html","inspiration":"inspiration.html","submit":"submit.html","wishlist":"wishlist.html","compare":"compare.html"});
+export function url(page,params={}){if(!Object.hasOwn(pages,page))throw new Error('未知页面');const q=new URLSearchParams();for(const [k,v] of Object.entries(params))for(const x of Array.isArray(v)?v:[v])if(x!==undefined&&x!==null&&x!=='')q.append(k,String(x));return pages[page]+(q.size?'?'+q:'');}
+export const params=()=>new URLSearchParams(location.search);
+export function safeReturn(value,fallback='browse.html'){if(typeof value!=='string'||!Object.values(pages).includes(value.split('?')[0])||value.includes('#'))return fallback;return value;}

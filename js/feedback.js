@@ -1,0 +1,6 @@
+import {read,write,newId} from './storage.js';
+import {getGiftById} from './data.js';
+export const scoreKeys=['practicality','thoughtfulness','value'];
+export function getFeedbacks(giftId){return read('feedbacks',[]).filter(x=>x.giftId===giftId);}
+export function getFeedbackSummary(giftId){const rows=getFeedbacks(giftId);if(!rows.length)return null;return {count:rows.length,...Object.fromEntries(scoreKeys.map(k=>[k,rows.reduce((s,x)=>s+x.scores[k],0)/rows.length]))};}
+export async function submitFeedback({giftId,scores,text='',publicConsent}){if(!await getGiftById(giftId))throw new Error('礼物不存在');if(!scoreKeys.every(k=>Number.isInteger(scores?.[k])&&scores[k]>=1&&scores[k]<=5))throw new Error('三项评分须为1–5的整数');if(typeof text!=='string'||[...text].length>300)throw new Error('反馈文字最多300字');if(publicConsent!==true)throw new Error('请确认公开');const row={id:newId('F'),giftId,scores:Object.fromEntries(scoreKeys.map(k=>[k,scores[k]])),text:text.trim(),publicConsent:true,createdAt:new Date().toISOString()};write('feedbacks',[...read('feedbacks',[]),row]);return row;}
