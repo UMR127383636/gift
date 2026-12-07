@@ -14,7 +14,7 @@ export function listTitle(list){
 }
 export function giftTags(g){return [...(g.tags??[]),...(g.custom==='是'?['可定制']:g.custom==='部分款式'?['部分款式可定制']:[])];}
 export function priceLabel(g){return g.id==='G050'?'参考价129元（示例款式）；区间 '+(g.price_note??'10–250元'):(g.price_note??'暂无参考价格');}
-export function thumb(g){const p=g?.imagePath;return '<div class="ix-thumb">'+(typeof p==='string'&&/^assets\/images\/[\w.-]+$/.test(p)?'<img src="'+esc(p)+'" alt="'+esc(g.name)+'">':'<span>暂无图片</span>')+'</div>';}
+export function thumb(g){const p=g?.imagePath;return '<div class="ix-thumb">'+(typeof p==='string'&&/^assets\/images\/[\w.-]+$/.test(p)?'<img src="'+esc(p)+'" alt="'+esc(g.name)+'" loading="lazy" decoding="async">':'<span>暂无图片</span>')+'</div>';}
 export function breadcrumb(items){return '<nav class="ix-crumb" aria-label="当前位置"><a href="index.html">首页</a>'+items.map(([name,href])=>'<span aria-hidden="true">/</span>'+(href?'<a href="'+esc(href)+'">'+esc(name)+'</a>':'<span aria-current="page">'+esc(name)+'</span>')).join('')+'</nav>';}
 export function emptyState(title,desc,href,label){return '<div class="ix-empty"><span class="ix-empty-mark" aria-hidden="true">○</span><h3>'+esc(title)+'</h3><p class="ix-sub">'+esc(desc)+'</p>'+(href?'<a class="btn btn-primary" href="'+esc(href)+'">'+esc(label)+'</a>':'')+'</div>';}
 export function dialog(title,body){
