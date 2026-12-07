@@ -94,3 +94,24 @@
 @media(max-width:1000px){.ix-layout{grid-template-columns:215px minmax(0,1fr);gap:20px}.ix-post-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ix-feedback-layout{gap:16px}.ix-gift-row{grid-template-columns:20px 76px minmax(0,1fr)}.ix-gift-row .ix-thumb{width:76px}.ix-gift-end{grid-column:3;justify-items:start;text-align:left;max-width:none}.ix-label-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.ix-page{gap:20px}.ix-layout,.ix-feedback-layout{grid-template-columns:1fr;gap:16px}.ix-side{position:static;backdrop-filter:none}.ix-hero{min-height:190px}.ix-gift-context{grid-template-columns:76px minmax(0,1fr);gap:14px}.ix-gift-context .ix-thumb{width:76px}.ix-gift-row{grid-template-columns:20px 64px minmax(0,1fr);gap:10px;padding:11px}.ix-gift-row .ix-thumb{width:64px}.ix-table{min-width:calc(108px + var(--ix-count,2)*160px)}.ix-table thead th:first-child,.ix-table tbody th{width:108px}.ix-table th,.ix-table td{padding:12px}.ix-dialog{padding:20px}.ix-actions .btn{flex:1 1 auto}}
 @media(max-width:480px){.ix-post-grid,.ix-label-grid{grid-template-columns:1fr}.ix-title{font-size:29px}.ix-ratings label{width:36px;height:40px}}
+
+/* 原有表单、弹窗和清单操作的反馈。 */
+.ix-dialog-heading{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.ix-dialog-close{flex:none;width:36px;height:36px;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--primary);font-size:25px;line-height:1;transition:background .16s,transform .16s}
+.ix-dialog-close:hover{background:var(--tint);transform:rotate(6deg)}
+.ix-picker-preview{padding:0;gap:5px}
+.ix-picker-preview span{padding:4px 7px;background:var(--tint);border:1px solid var(--line);border-radius:5px}
+.ix-ratings label:has(input:checked) span{font-variant-numeric:tabular-nums}
+.ix-rating-value{font-weight:600;color:var(--primary)}
+.ix-upload-state{font-size:12px;color:var(--primary);margin-top:8px}
+.ix-upload-state:empty{display:none}
+#post-progress{display:inline-flex;justify-self:start;background:var(--tint);padding:6px 10px;border-radius:6px;color:var(--primary);font-weight:600;font-variant-numeric:tabular-nums}
+.ix-slot-meter{display:flex;gap:5px;width:128px;max-width:100%;margin-top:8px}
+.ix-slot-meter i{height:6px;flex:1;border-radius:3px;background:#dce2d8;border:1px solid #cbd6c8}
+.ix-slot-meter i.filled{background:#65816c;border-color:#65816c}
+.ix-success-mark{animation:ix-success-in .25s var(--ease) both}
+@keyframes ix-success-in{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}
+.ix-list-option:hover:not(:has(input:disabled)){border-color:#8da18e}
+.ix-gift-row:focus-within{outline:2px solid #91a891;outline-offset:2px}
+.ix-like[aria-pressed="true"]{border-color:#8da18e}
+@media(prefers-reduced-motion:reduce){.ix-dialog-close:hover{transform:none}}

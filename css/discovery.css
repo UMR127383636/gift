@@ -41,3 +41,15 @@
 @media(max-width:1100px){.discover-quick .quick-row{grid-template-columns:200px minmax(0,1fr);gap:14px}.quick-heading{padding:18px 13px;gap:10px}.discover-quick .discover-quick-tags,.discover-quick .quick-occasion .discover-quick-tags,.discover-quick .quick-tags .discover-quick-tags{grid-template-columns:repeat(4,minmax(0,1fr));padding-right:14px}}
 @media(max-width:760px){.discover-quick .quick-row{grid-template-columns:1fr;gap:0}.quick-heading{border-right:0;border-bottom:1px solid var(--line);padding:12px 15px}.quick-symbol{width:35px;height:35px}.quick-icon{width:19px;height:19px}.discover-quick .discover-quick-tags,.discover-quick .quick-occasion .discover-quick-tags,.discover-quick .quick-tags .discover-quick-tags{grid-template-columns:repeat(3,minmax(0,1fr));padding:12px 15px}}
 @media(max-width:380px){.discover-quick .discover-quick-tags,.discover-quick .quick-occasion .discover-quick-tags,.discover-quick .quick-tags .discover-quick-tags{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* 筛选状态与即时匹配数量。 */
+.discover-filter summary{border-radius:6px;transition:background .16s,color .16s}
+.discover-filter summary:hover{background:var(--subtle);color:var(--primary)}
+.discover-filter summary span{font-size:11px;color:var(--primary);font-weight:600}
+.discover-options label{min-height:32px;transition:background .16s}
+.discover-options label:hover{background:var(--subtle)}
+.discover-options label:has(input:checked){background:var(--tint);color:var(--primary);font-weight:600}
+.discover-match{font-size:12px;font-weight:600;color:var(--primary);padding:9px 10px;border-radius:6px;background:var(--tint);text-align:center}
+#match-count{font-variant-numeric:tabular-nums;display:inline-block;min-width:1ch}
+.discover-chip:focus-visible,.discover-category:focus-visible{outline-offset:2px}
+#sort-note[hidden]{display:none!important}

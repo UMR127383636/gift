@@ -17,7 +17,7 @@ export async function openWishlistModal(id){
     d.id='wishlist-modal';const f=$('form',d),confirm=$('#ix-confirm',d),error=$('.ix-error',d);let first=true;
     $('#ix-list-options',d).innerHTML=getLists().map(l=>{
         const duplicate=l.giftIds.includes(id),full=l.giftIds.length>=LIMIT,checked=!duplicate&&first;if(checked)first=false;
-        return '<label class="ix-list-option"><input type="radio" name="list" value="'+esc(l.id)+'" '+(duplicate?'disabled':checked?'checked':'')+'><span><strong>'+esc(listTitle(l))+'</strong><br><span class="ix-sub">'+l.giftIds.length+'/4 件 · '+(duplicate?'已在清单中':full?'已满，可进入清单调整':'加入后 '+(l.giftIds.length+1)+' 件')+'</span></span></label>';
+        return '<label class="ix-list-option"><input type="radio" name="list" value="'+esc(l.id)+'" '+(duplicate?'disabled':checked?'checked':'')+'><span><strong>'+esc(listTitle(l))+'</strong><br><span class="ix-sub">'+l.giftIds.length+'/4 件 · '+(duplicate?'已在清单中':full?'已满，可进入清单调整':'加入后 '+(l.giftIds.length+1)+' 件')+'</span><span class="ix-slot-meter" aria-hidden="true">'+Array.from({length:LIMIT},(_,i)=>'<i class="'+(i<l.giftIds.length?'filled':'')+'"></i>').join('')+'</span></span></label>';
     }).join('')||'<p class="ix-sub">尚无清单，请先新建。</p>';
     confirm.disabled=!f.querySelector('input[name="list"]:checked');
     f.onchange=()=>{confirm.disabled=!f.querySelector('input[name="list"]:checked');setError(error,'');};
@@ -25,4 +25,4 @@ export async function openWishlistModal(id){
     f.onsubmit=async e=>{e.preventDefault();const listId=new FormData(f).get('list');if(!listId||confirm.disabled)return;confirm.disabled=true;try{await join(listId);}catch(e){setError(error,e.message);}finally{confirm.disabled=false;}};
     $('#ix-new-list',d).onclick=()=>editListDialog({onSave:async l=>{await join(l.id);}});
 }
-export function bindWishlistButtons(){document.addEventListener('click',e=>{const b=e.target.closest('[data-add-gift]');if(b)openWishlistModal(b.dataset.addGift).catch(e=>showToast(e.message));});}
+export function bindWishlistButtons(){document.addEventListener('click',e=>{const b=e.target.closest('[data-add-gift]');if(b&&!b.disabled){b.disabled=true;b.setAttribute('aria-busy','true');openWishlistModal(b.dataset.addGift).catch(e=>showToast(e.message)).finally(()=>{b.disabled=false;b.removeAttribute('aria-busy');});}});}

@@ -30,7 +30,7 @@ export function filterPanel(t,q,{category=false,selectedMarkup=""}={}){
     return '<aside class="discover-side" data-block="1.0-C02"><div class="discover-side-heading"><h2>筛选条件</h2><a href="'+(category?'search.html':'browse.html')+'" class="discover-clear">清除筛选</a></div>'+selectedMarkup+groups.filter(([k])=>category||k!=='category').map(([k,label])=>{
         const single=k==='budget'||k==='category',values=single?[q[k]]:q[k],active=values.filter(Boolean).length;
         return '<details class="discover-filter" '+(k==='recipient'||active?'open':'')+'><summary>'+esc(label)+'<span>'+(active?'已选 '+active:'')+'</span></summary><div class="discover-options">'+(single?'<label><input type="radio" name="'+k+'" value="" '+(!q[k]?'checked':'')+'>不限</label>':'')+opts[k].map(([v,l])=>'<label><input type="'+(single?'radio':'checkbox')+'" name="'+k+'" value="'+esc(v)+'" '+(values.includes(v)?'checked':'')+'>'+esc(l)+'</label>').join('')+'</div></details>';
-    }).join('')+'<button type="submit" class="btn btn-primary discover-apply">查看匹配礼物</button></aside>';
+    }).join('')+'<p class="discover-match" aria-live="polite"></p><button type="submit" class="btn btn-primary discover-apply">查看匹配礼物</button></aside>';
 }
 export function formQuery(form,t){return readQuery(new URLSearchParams(new FormData(form)),t);}
 export function chips(t,q){
@@ -39,3 +39,12 @@ export function chips(t,q){
     return entries.map(([k,v])=>{const next={...q,[k]:Array.isArray(q[k])?q[k].filter(x=>x!==v):''};return '<a class="discover-chip" href="'+esc(url('search',next))+'" aria-label="移除 '+esc(label(k,v))+'">'+esc(label(k,v))+' <span aria-hidden="true">×</span></a>';}).join('');
 }
 export function searchBox(q='',id='gift-query'){return '<div class="discover-search"><label class="discover-visually-hidden" for="'+id+'">搜索礼物</label><span aria-hidden="true" class="discover-search-icon">⌕</span><input class="input" id="'+id+'" name="q" value="'+esc(q)+'" placeholder="输入礼物名称、标签或关键词"><button class="btn btn-primary" type="submit">搜索</button></div>';}
+
+export function updateFilterCounts(form,count){
+    form.querySelectorAll('.discover-filter').forEach(d=>{
+        const n=[...d.querySelectorAll('input:checked')].filter(x=>x.value!=='').length;
+        d.querySelector('summary span').textContent=n?'已选 '+n:'';
+    });
+    const note=form.querySelector('.discover-match');
+    if(note)note.textContent='当前匹配 '+count+' 件礼物';
+}
