@@ -49,3 +49,19 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 @media(max-width:1050px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:16px}}
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .gift-body{padding:14px}.grid .gift-body h3{font-size:15px}}
 @media(max-width:480px){.grid{grid-template-columns:1fr;row-gap:14px}.grid>.gift-card{margin-bottom:0}.grid .gift-image{aspect-ratio:5/4}.grid .gift-body{padding:16px}}
+
+/* V2.3 全局导航：固定四个入口与一致的状态。 */
+.site-header{background:#fffdfa;border-bottom:1px solid #d9ded4;backdrop-filter:none}
+.site-header .header-inner{display:grid;grid-template-columns:minmax(170px,1fr) minmax(0,550px) minmax(0,1fr);align-items:center;min-height:84px;gap:18px}
+.site-header .brand{display:inline-flex;align-items:center;justify-self:start;gap:11px;line-height:1.08;letter-spacing:.07em;font-weight:700;white-space:nowrap}
+.brand-mark{width:40px;height:40px;border:1px solid #b7c6b4;border-radius:12px;background:#e5ebe1;display:grid;place-items:center;color:var(--primary)}
+.brand-icon{width:24px;height:24px}.brand-word{display:grid;gap:6px;font-size:25px}
+.brand-word small{font-family:var(--font);font-size:8px;line-height:1;letter-spacing:.15em;color:var(--muted);font-weight:500}
+.site-header .nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;align-items:stretch;width:100%;min-width:0;justify-content:initial}
+.site-header .nav a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:10px 6px;border-radius:8px;line-height:1.35;white-space:nowrap;font-size:14px;font-weight:500;color:#526058;position:relative}
+.site-header .nav a:hover{background:#f0f3eb;color:var(--primary)}
+.site-header .nav a.active{color:var(--primary);background:#e7ede3;font-weight:600}
+.site-header .nav a.active::after{bottom:0;height:3px;left:calc(50% - 14px);right:calc(50% - 14px);background:var(--primary)}
+.nav-icon{width:19px;height:19px;flex:none}
+@media(max-width:900px){.site-header .header-inner{grid-template-columns:170px minmax(0,1fr);gap:12px;min-height:76px}}
+@media(max-width:620px){.site-header .header-inner{grid-template-columns:1fr;gap:12px;padding-block:13px 10px}.site-header .brand{justify-self:center}.brand-mark{width:34px;height:34px}.brand-word{font-size:22px}.site-header .nav a{gap:4px;font-size:12px;min-height:46px;padding:8px 2px;flex-direction:column}.nav-icon{width:17px;height:17px}}

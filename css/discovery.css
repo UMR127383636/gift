@@ -20,3 +20,24 @@
 @media(max-width:1100px){.discover-layout{grid-template-columns:215px minmax(0,1fr)}.discover-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.discover-results.grid>.gift-card{grid-template-columns:1fr;grid-row:span 6;padding:0}.discover-results.grid .gift-image{aspect-ratio:5/4;grid-row:span 1}.discover-results.grid .gift-body{grid-column:1;grid-row:span 5;padding:14px}}
 @media(max-width:760px){.discover-home-hero,.discover-layout,.discover-detail{grid-template-columns:1fr}.discover-hero-art{min-height:260px;max-height:320px}.discover-art-image{width:35%}.art-2{left:33%;top:39%}.discover-side{position:static;max-height:none}.discover-quick section{grid-template-columns:1fr;gap:9px;padding:16px}.discover-panel{padding:16px}.discover-detail{gap:20px}}
 @media(max-width:480px){.discover-results.grid,.discover-related.grid,.discover-category-grid{grid-template-columns:1fr}.discover-hero-art{min-height:190px}.discover-hero-copy{padding:25px}.discover-category{grid-template-columns:66px minmax(0,1fr) auto}.discover-result-head label{width:100%}.discover-result-head select{flex:1;min-width:0}}
+
+/* V2.3 快捷筛选：三组原有入口，统一行基准。 */
+[data-page="home"] [data-block="0.0-C01"] .discover-section-head{margin-bottom:20px}
+[data-page="home"] [data-block="0.0-C01"] .discover-section-head>p{max-width:33ch}
+.discover-quick{background:transparent;border:0;border-radius:0;gap:10px;overflow:visible}
+.discover-quick .quick-row{display:grid;grid-template-columns:235px minmax(0,1fr);gap:20px;align-items:stretch;padding:0;border:1px solid #d9ded4;border-radius:13px;overflow:hidden;background:var(--surface);box-shadow:0 3px 16px #304b3e07}
+.quick-heading{display:flex;align-items:center;gap:12px;padding:20px 18px;background:#e9eee5;border-right:1px solid #d9ded4;min-width:0}
+.quick-occasion .quick-heading{background:#f0e9dd;border-right-color:#e4dacb}.quick-tags .quick-heading{background:#e5ece7}
+.quick-symbol{width:42px;height:42px;border-radius:50%;border:1px solid #b7c7b5;display:grid;place-items:center;color:#385341;flex:none;background:#fffdfa88}
+.quick-occasion .quick-symbol{border-color:#cdbc9e;color:#80633b}.quick-icon{width:22px;height:22px}
+.quick-index{display:block;font-size:10px;font-weight:600;color:var(--muted);letter-spacing:.08em;margin-bottom:4px}
+.discover-quick .quick-heading h3{font-family:var(--font);font-size:16px;font-weight:650;line-height:1.45;color:var(--primary)}
+.discover-quick .discover-quick-tags{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px 8px;align-content:center;padding:15px 18px 15px 0;min-width:0}
+.discover-quick .quick-occasion .discover-quick-tags,.discover-quick .quick-tags .discover-quick-tags{grid-template-columns:repeat(6,minmax(0,1fr))}
+.discover-quick .discover-quick-tags a{display:flex;justify-content:space-between;align-items:center;gap:4px;padding:9px 7px;min-height:42px;border:0;border-bottom:1px solid #dbe2d8;border-radius:5px 5px 0 0;background:transparent;font-size:13px;line-height:1.4;font-weight:500;overflow-wrap:anywhere;transition:color .18s,background .18s,border-color .18s}
+.quick-arrow{font-size:13px;color:#627c66;flex:none;transition:transform .18s var(--ease)}
+.discover-quick .discover-quick-tags a:hover,.discover-quick .discover-quick-tags a:focus-visible{background:#e8eee4;border-color:#78947d;color:var(--primary)}
+.discover-quick .discover-quick-tags a:hover .quick-arrow{transform:translate(2px,-2px)}
+@media(max-width:1100px){.discover-quick .quick-row{grid-template-columns:200px minmax(0,1fr);gap:14px}.quick-heading{padding:18px 13px;gap:10px}.discover-quick .discover-quick-tags,.discover-quick .quick-occasion .discover-quick-tags,.discover-quick .quick-tags .discover-quick-tags{grid-template-columns:repeat(4,minmax(0,1fr));padding-right:14px}}
+@media(max-width:760px){.discover-quick .quick-row{grid-template-columns:1fr;gap:0}.quick-heading{border-right:0;border-bottom:1px solid var(--line);padding:12px 15px}.quick-symbol{width:35px;height:35px}.quick-icon{width:19px;height:19px}.discover-quick .discover-quick-tags,.discover-quick .quick-occasion .discover-quick-tags,.discover-quick .quick-tags .discover-quick-tags{grid-template-columns:repeat(3,minmax(0,1fr));padding:12px 15px}}
+@media(max-width:380px){.discover-quick .discover-quick-tags,.discover-quick .quick-occasion .discover-quick-tags,.discover-quick .quick-tags .discover-quick-tags{grid-template-columns:repeat(2,minmax(0,1fr))}}
