@@ -213,3 +213,96 @@
 @media(max-width:760px){.ix-page .ix-label-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ix-page .ix-inspiration-hero{min-height:210px;padding-right:24px}.ix-hero-art{right:10px;bottom:10px;width:85px}.ix-page .ix-table{min-width:calc(100px + var(--ix-count,2)*160px)}.ix-page .ix-table thead th:first-child,.ix-page .ix-table tbody th{width:100px}.ix-page .ix-table th,.ix-page .ix-table td{padding:12px 9px}.ix-feedback-form-panel .ix-ratings label{width:40px;height:52px}}
 @media(max-width:420px){.ix-page .ix-label-grid{grid-template-columns:1fr}.ix-page .ix-feedback-form-panel .ix-ratings{width:100%}.ix-page .ix-feedback-form-panel .ix-ratings label{width:100%}.ix-page .ix-gift-row{padding:10px}.ix-page .ix-actions .btn{min-width:0}}
 @media(prefers-reduced-motion:reduce){.ix-page *,.ix-dialog *{scroll-behavior:auto!important}}
+
+/* V2.6 B 模块排版精修：统一视觉基准与操作反馈。 */
+.ix-page{--ix-unit:8px;gap:32px}
+.ix-page .ix-layout{gap:24px}
+.ix-page .ix-side,.ix-page .ix-panel{padding:clamp(18px,2.1vw,28px)}
+.ix-page .ix-side{gap:18px}
+.ix-page .ix-side .ix-nav-item{border-radius:8px}
+.ix-page .ix-panel .ix-section-title{font-size:19px;letter-spacing:0}
+.ix-page .ix-feedback-form-panel .ix-rating-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;padding:12px 0 16px}
+.ix-feedback-form-panel .ix-rating-row>.ix-label{grid-column:1/-1}
+.ix-feedback-form-panel .ix-ratings{grid-column:1/-1;width:100%;max-width:340px;gap:8px}
+.ix-page .ix-feedback-form-panel .ix-ratings label{width:100%;height:58px;background:#fffdfa;border-color:#d7ded3;color:#536258;border-radius:8px;transition:background .16s,border-color .16s}
+.ix-rating-star{display:grid;place-items:center;width:25px;height:25px;color:#78917b}
+.ix-rating-star svg{width:100%;height:100%;stroke:currentColor;fill:none;stroke-width:1.35;stroke-linejoin:round;transition:fill .16s,transform .16s}
+.ix-page .ix-ratings label.ix-star-filled{background:#e8eee3;border-color:#c4d2c1;color:#304b3e}
+.ix-page .ix-ratings label.ix-star-filled .ix-rating-star{color:#65816c}
+.ix-page .ix-ratings label.ix-star-filled .ix-rating-star svg{fill:currentColor}
+.ix-page .ix-ratings label:has(input:checked){border-color:#52745c;box-shadow:0 0 0 1px #52745c;color:#304b3e;font-weight:650}
+.ix-page .ix-ratings label:has(input:focus-visible){outline:2px solid var(--primary);outline-offset:3px}
+.ix-rating-value{grid-column:1/-1;justify-self:end;font-size:12px;min-height:18px}
+.ix-record-scores{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 10px}
+.ix-record-scores span{font-size:12px;padding:4px 8px;background:#eef1e8;border-radius:5px;color:#536258}
+.ix-record-scores strong{font-variant-numeric:tabular-nums;color:var(--primary)}
+.ix-page .ix-feedback-item{padding:18px 0}
+.ix-page .ix-feedback-item>p{line-height:1.85;font-size:14px}
+.ix-page .ix-success{justify-items:start;gap:20px}
+.ix-page .ix-success .ix-actions{width:100%;border-top:1px solid var(--line);padding-top:18px}
+/* 双列灵感卡片：图片、内容与页脚分别对齐。 */
+.ix-page .ix-post-grid{gap:20px}
+.ix-page .ix-post{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;padding:0;gap:0;overflow:hidden;background:#fffdfa;border:1px solid #d9ded4}
+.ix-page .ix-post-photo{width:100%;aspect-ratio:5/4;border:0;border-bottom:1px solid #e4e8df;border-radius:0;background:#f2f4ed}
+.ix-page .ix-post-photo img{object-fit:contain}
+.ix-page .ix-post-body{padding:18px;gap:10px;display:grid;align-content:start}
+.ix-page .ix-post-body h3{font-size:18px;line-height:1.45;overflow-wrap:anywhere;color:var(--primary)}
+.ix-post-price{font-size:13px;font-variant-numeric:tabular-nums;color:var(--primary);font-weight:600}
+.ix-page .ix-post-reason{line-height:1.85;color:#536258;font-size:14px}
+.ix-page .ix-post-body .ix-tags span,.ix-page .ix-gift-main .ix-tags span{border:0;border-radius:4px;background:#edf1e8;color:#4d6452;padding:4px 7px}
+.ix-page .ix-post-foot{padding:12px 18px;margin:0;align-self:end;background:#fafaf5}
+.ix-page .ix-post-foot .ix-like{min-height:36px;font-size:12px;padding:7px 9px}
+.ix-page .ix-post:hover{box-shadow:0 6px 20px #304b3e0d;border-color:#a9baa8}
+.ix-page .ix-sort{border-color:#d6ded3}
+.ix-page .ix-sort button{min-width:54px}
+/* 投稿区块定位与表单进度。 */
+.ix-page .ix-form-nav{position:relative;gap:8px}
+.ix-form-nav::before{content:"";position:absolute;left:24px;top:23px;bottom:23px;width:1px;background:#d1dbce;pointer-events:none}
+.ix-page .ix-form-nav .ix-nav-item{justify-content:flex-start;gap:10px}
+.ix-page .ix-form-nav .ix-nav-item.active::before{display:none}
+.ix-nav-step{width:28px;height:28px;display:grid;place-items:center;flex:none;border:1px solid #d5dfd3;border-radius:50%;background:#fffdfa;font-size:11px;color:#586f5b;font-variant-numeric:tabular-nums}
+.ix-form-nav .active .ix-nav-step{background:var(--primary);border-color:var(--primary);color:white}
+.ix-page .ix-form-section{scroll-margin-top:20px}
+.ix-page .ix-upload{background:linear-gradient(155deg,#f7f8f3,#eef2e9);border:1px dashed #aebfa9;padding:18px;border-radius:12px}
+.ix-page .ix-upload:focus-within{border-color:#65816c}
+.ix-page .ix-upload-heading{gap:10px}
+.ix-page .ix-upload-heading svg{width:30px;height:30px;padding:5px;background:#dce7d9;border-radius:7px}
+.ix-progress-wrap{display:grid;gap:8px;justify-self:start;min-width:min(100%,200px)}
+.ix-page #post-progress{padding:0;background:none;margin:0}
+.ix-form-meter{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.ix-form-meter i{height:5px;border-radius:3px;background:#dce3d8}
+.ix-form-meter i.filled{background:#65816c}
+.ix-page .ix-select{border-radius:8px}
+.ix-page .ix-picker-preview span{background:#e8eee3;border:0;border-radius:4px}
+/* 清单：以个人收藏的方式呈现原有候选行。 */
+.ix-page .ix-collection-heading{background:linear-gradient(110deg,#fffdfa,#e9eee4);align-items:center}
+.ix-collection-heading .ix-stack{gap:8px}
+.ix-page .ix-collection-heading .ix-section-title{font-family:var(--display);font-size:clamp(21px,2.5vw,29px);overflow-wrap:anywhere}
+.ix-collection-heading .ix-slot-meter{width:176px;max-width:100%}
+.ix-page .ix-collection-items{gap:16px}
+.ix-page .ix-collection-items .ix-gift-row{border:1px solid #d9e0d6;border-radius:10px;padding:14px;gap:14px;transition:background .18s,border-color .18s}
+.ix-page .ix-collection-items .ix-gift-row:has(input:checked){border-color:#8da58e;background:#edf2e9}
+.ix-page .ix-collection-items .ix-thumb{width:100%;max-width:104px;border-radius:7px;border-color:#e0e5dc;background:white}
+.ix-page .ix-collection-check{width:19px;height:19px;cursor:pointer}
+.ix-page .ix-collection-items .ix-gift-main a{font-size:15px;line-height:1.5}
+.ix-page .ix-collection-items .ix-row-price{color:var(--primary);font-variant-numeric:tabular-nums}
+.ix-page .ix-compare-action{gap:16px}
+.ix-page .ix-compare-action .btn{min-width:145px}
+/* 比较表：三行表头共享列宽，图片、名称、价格分别对齐。 */
+.ix-page .ix-table{border-collapse:separate;border-spacing:0;background:#fffdfa}
+.ix-page .ix-table .ix-project-col{width:125px}
+.ix-page .ix-table thead tr>th,.ix-page .ix-table thead tr>td{border-right:0;border-bottom:0;background:#fffdfa;position:static;left:auto;z-index:auto;width:auto;text-align:center;vertical-align:top}
+.ix-page .ix-table thead .ix-project-head{position:sticky;left:0;z-index:2;text-align:left;background:#edf1e8;vertical-align:bottom;border-right:1px solid #d6ded3;padding:18px 14px}
+.ix-page .ix-table thead .ix-compare-photos td{padding:18px 12px 8px}
+.ix-page .ix-table thead .ix-thumb{width:100%;max-width:180px;aspect-ratio:1;margin:0 auto;border:0;background:white}
+.ix-page .ix-table thead .ix-compare-names th{font-size:15px;line-height:1.5;padding:8px 12px 5px}
+.ix-page .ix-table thead .ix-compare-prices td{font-size:12px;color:var(--primary);font-variant-numeric:tabular-nums;padding:6px 12px 18px;border-bottom:2px solid #aabca9}
+.ix-page .ix-table tbody th{position:sticky;left:0;z-index:1;background:#f0f3ec;border-right:1px solid #d6ded3}
+.ix-page .ix-table tbody td{border-right:0;padding:18px 14px;line-height:1.8;background:#fffdfa}
+.ix-page .ix-table tbody tr:nth-child(even) td{background:#f6f7f1}
+.ix-page .ix-table tbody tr:first-child td{font-weight:600;color:var(--primary)}
+.ix-page .ix-table tbody tr:first-child td.ix-missing{font-weight:400;color:#747f75}
+.ix-page .ix-table-scroll{border-radius:8px;border:1px solid #d9ded4}
+@media(max-width:1000px){.ix-page .ix-layout{gap:18px}.ix-page .ix-collection-items .ix-gift-row{gap:10px}.ix-page .ix-collection-items .ix-thumb{max-width:76px}}
+@media(max-width:760px){.ix-page{gap:20px}.ix-page .ix-layout{gap:16px}.ix-page .ix-post-grid{gap:14px}.ix-page .ix-post-body{padding:14px}.ix-page .ix-post-foot{padding:12px 14px}.ix-page .ix-collection-items .ix-thumb{max-width:64px}.ix-page .ix-collection-items .ix-gift-row{padding:10px;gap:10px}.ix-page .ix-table .ix-project-col{width:100px}.ix-page .ix-table thead .ix-project-head,.ix-page .ix-table tbody td{padding:12px 9px}.ix-page .ix-table thead .ix-compare-photos td{padding:12px 9px 4px}.ix-page .ix-table thead .ix-compare-names th{padding:6px 9px 3px}.ix-page .ix-table thead .ix-compare-prices td{padding:6px 9px 12px}}
+@media(max-width:480px){.ix-page .ix-post-grid{grid-template-columns:1fr}.ix-page .ix-feedback-form-panel .ix-ratings{gap:5px}.ix-page .ix-feedback-form-panel .ix-ratings label{height:52px}.ix-page .ix-compare-action .btn{width:100%}}
