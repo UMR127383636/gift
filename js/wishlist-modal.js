@@ -1,6 +1,28 @@
 import {$,esc,showToast} from './common.js';
 import {getGiftById} from './data.js';
-import {getLists,createList,addToWishlist,LIMIT} from './wishlist.js';
+import {getLists,createList,renameList,addToWishlist,LIMIT,wishlistMessage} from './wishlist.js';
 import {url} from './routes.js';
-export async function openWishlistModal(id){const g=await getGiftById(id);if(!g){showToast('礼物不存在');return;}document.querySelector('#wishlist-modal')?.remove();const d=document.createElement('dialog');d.id='wishlist-modal';d.innerHTML='<h2>加入候选</h2><p>'+esc(g.name)+'</p><div class="stack" id="modal-lists"></div><form id="new-list" class="stack"><label>收礼人<input class="input" name="recipient" required></label><label>清单名称<input class="input" name="name" required></label><button class="btn btn-secondary">新建清单</button></form><button class="btn btn-secondary" id="close-modal">取消</button>';document.body.append(d);const render=()=>{$('#modal-lists',d).innerHTML=getLists().map(l=>'<button class="btn btn-secondary" data-list="'+esc(l.id)+'" '+(l.giftIds.includes(id)?'disabled':'')+'>'+esc(l.recipient)+' · '+esc(l.name)+' ('+l.giftIds.length+'/'+LIMIT+')</button>').join('')||'<p>请先新建清单</p>';};render();$('#new-list',d).onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);try{createList(f.get('recipient'),f.get('name'));e.target.reset();render();}catch(e){showToast(e.message);}};$('#modal-lists',d).onclick=async e=>{const b=e.target.closest('[data-list]');if(!b)return;b.disabled=true;try{const r=await addToWishlist(b.dataset.list,id);if(r.ok||r.code==='FULL')location.href=url('wishlist',{list:b.dataset.list,pending:r.code==='FULL'?id:null});else{showToast(r.code);render();}}catch(e){showToast(e.message);render();}};$('#close-modal',d).onclick=()=>d.close();d.addEventListener('close',()=>d.remove(),{once:true});d.showModal();}
+import {dialog,setError} from './interaction-ui.js';
+
+export function editListDialog({list=null,onSave}={}){
+    const d=dialog(list?'重命名清单':'新建收礼人清单','<form class="ix-stack" novalidate><div class="ix-field"><label>收礼人 *</label><input class="input" name="recipient" aria-label="收礼人" required value="'+esc(list?.recipient??'')+'"></div><div class="ix-field"><label>清单名称 *</label><input class="input" name="name" aria-label="清单名称" required value="'+esc(list?.name??'')+'"></div><p class="ix-sub">同一收礼人下的清单名称不能重复。</p><p class="ix-error" role="alert"></p><div class="ix-actions"><button type="button" class="btn btn-secondary" data-close>取消</button><button class="btn btn-primary" type="submit">保存清单</button></div></form>');
+    const f=$('form',d),error=$('.ix-error',d),b=$('button[type="submit"]',f);
+    f.onsubmit=async e=>{e.preventDefault();if(b.disabled)return;b.disabled=true;try{const v=new FormData(f),l=list?renameList(list.id,v.get('name'),v.get('recipient')):createList(v.get('recipient'),v.get('name'));d.close();await onSave?.(l);}catch(e){if(d.open)setError(error,e.message);else showToast(e.message);}finally{b.disabled=false;}};
+    return d;
+}
+export async function openWishlistModal(id){
+    const gift=await getGiftById(id);if(!gift){showToast('礼物不存在');return;}
+    document.querySelector('#wishlist-modal')?.close();
+    const d=dialog('将“'+gift.name+'”加入候选','<p class="ix-sub">请选择收礼人清单</p><form class="ix-stack"><div class="ix-stack" id="ix-list-options"></div><button type="button" class="btn btn-secondary" id="ix-new-list">＋ 新建收礼人清单</button><p class="ix-sub">每单最多4件，同一礼物只需保存一次。</p><p class="ix-error" role="alert"></p><div class="ix-actions"><button type="button" class="btn btn-secondary" data-close>取消</button><button type="submit" class="btn btn-primary" id="ix-confirm">确认加入并查看清单</button></div></form>');
+    d.id='wishlist-modal';const f=$('form',d),confirm=$('#ix-confirm',d),error=$('.ix-error',d);let first=true;
+    $('#ix-list-options',d).innerHTML=getLists().map(l=>{
+        const duplicate=l.giftIds.includes(id),full=l.giftIds.length>=LIMIT,checked=!duplicate&&first;if(checked)first=false;
+        return '<label class="ix-list-option"><input type="radio" name="list" value="'+esc(l.id)+'" '+(duplicate?'disabled':checked?'checked':'')+'><span><strong>'+esc(l.name)+'</strong><br><span class="ix-sub">'+esc(l.recipient)+' · '+l.giftIds.length+'/4 件 · '+(duplicate?'已在清单中':full?'已满，可进入清单调整':'加入后 '+(l.giftIds.length+1)+' 件')+'</span></span></label>';
+    }).join('')||'<p class="ix-sub">尚无清单，请先新建。</p>';
+    confirm.disabled=!f.querySelector('input[name="list"]:checked');
+    f.onchange=()=>{confirm.disabled=!f.querySelector('input[name="list"]:checked');setError(error,'');};
+    async function join(listId){const r=await addToWishlist(listId,id);if(r.ok||r.code==='FULL')location.href=url('wishlist',{list:listId,pending:r.code==='FULL'?id:null,added:r.ok?id:null});else setError(error,wishlistMessage(r.code));}
+    f.onsubmit=async e=>{e.preventDefault();const listId=new FormData(f).get('list');if(!listId||confirm.disabled)return;confirm.disabled=true;try{await join(listId);}catch(e){setError(error,e.message);}finally{confirm.disabled=false;}};
+    $('#ix-new-list',d).onclick=()=>editListDialog({onSave:async l=>{await join(l.id);}});
+}
 export function bindWishlistButtons(){document.addEventListener('click',e=>{const b=e.target.closest('[data-add-gift]');if(b)openWishlistModal(b.dataset.addGift).catch(e=>showToast(e.message));});}
