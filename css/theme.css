@@ -1,9 +1,12 @@
-/* 实验主题：暖白、深绿、低饱和金色。 */
+/* V3：参考用户提供的暖奶油、珊瑚粉、深紫及柔和彩色卡片。 */
 :root{
-  --bg:#f4f3ed;--surface:#fffdfa;--primary:#304b3e;--primary-hover:#203a2d;
-  --accent:#927246;--text:#26372e;--muted:#626f66;--line:#d9ded4;
-  --tint:#e5ebe1;--subtle:#f6f6f0;--placeholder:#e9e9e0;--backdrop:#1c302b80;--danger:#a32c25;
-  --max:1280px;--radius:14px;--gap:24px;--font:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;
-  --display:"Songti SC","Noto Serif CJK SC","SimSun",serif;
-  --shadow:0 8px 30px #304b3e09;--ease:cubic-bezier(.2,.75,.25,1);
+  --bg:#f4eae0;--surface:#fffdf9;--primary:#382b49;--primary-hover:#2c203c;
+  --accent:#ad505c;--text:#382d47;--muted:#716675;--line:#d8cfd0;
+  --tint:#f5d8d4;--subtle:#f8f1e9;--placeholder:#eee6e3;--backdrop:#34264080;--danger:#a32c43;
+  --coral:#ef898a;--coral-hover:#f3a1a0;--pink:#f4c8c4;--mint:#d9e6dc;
+  --yellow:#ffebbc;--lavender:#e3dcef;--ink:#382b49;--soft-mint:#edf3ec;
+  --max:1280px;--radius:18px;--gap:24px;
+  --font:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;
+  --display:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;
+  --shadow:0 4px 14px #382b490b;--ease:cubic-bezier(.2,.75,.25,1);
 }
