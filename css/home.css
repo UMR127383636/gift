@@ -1,1 +1,79 @@
 @import url("./discovery.css");
+
+/* V4.1 Soft Playful: 首页品牌海报与原有功能入口。 */
+[data-page="home"] .discover-home-hero{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);
+  gap:24px clamp(22px,4vw,60px);padding:clamp(24px,4.2vw,52px);align-items:center;
+  background:#f7e5df;border:1px solid #e5ccc9;border-radius:28px;position:relative;
+  overflow:hidden;isolation:isolate
+}
+[data-page="home"] .discover-home-hero::before{
+  content:"";position:absolute;right:-110px;top:-160px;width:440px;height:440px;
+  border:1px solid #fff9;border-radius:50%;background:#fceee788;z-index:-1;pointer-events:none
+}
+[data-page="home"] .discover-hero-copy{padding:0;min-width:0}
+[data-page="home"] .home-poster-eyebrow{font-size:12px;letter-spacing:.04em;color:#854b57;line-height:1.6;margin-bottom:14px}
+.home-poster-eyebrow span{margin-right:4px;color:#92565b}
+[data-page="home"] .discover-home-hero h1{
+  font-family:var(--display);font-size:clamp(42px,5.4vw,76px);font-weight:700;
+  line-height:1.18;letter-spacing:.02em;margin:0
+}
+[data-page="home"] .discover-home-hero h1 em{color:#96505b}
+[data-page="home"] .discover-hero-copy>p.home-poster-intro{margin:16px 0 22px;font-size:15px;line-height:1.8;max-width:38ch;color:#64535b}
+.home-poster-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
+.home-poster-actions .btn{min-height:46px;border-radius:999px;padding:11px 22px;font-weight:600}
+.home-poster-actions .home-start{background:#382b49;color:#fffdf9;border:1px solid #382b49}
+.home-poster-actions .home-start:hover{background:#50405d;border-color:#50405d}
+.home-poster-actions .home-inspire{background:#fffdf9;border:1px solid #d5bfc7;color:#382b49}
+.home-poster-actions .home-inspire:hover{background:#e9dff0}
+.home-poster-search{max-width:480px}
+.home-poster-search .discover-search .input{border-radius:12px;border-color:#d5bfc7;background:#fffdfa;min-height:44px}
+.home-poster-search .discover-search .btn{border-radius:10px;min-height:44px}
+[data-page="home"] .discover-hero-art{
+  align-self:center;padding:0;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
+  grid-template-rows:auto auto auto;gap:12px;min-height:0;align-items:stretch;justify-items:stretch
+}
+[data-page="home"] .discover-art-image,[data-page="home"] .discover-art-image.art-0,
+[data-page="home"] .discover-art-image.art-1,[data-page="home"] .discover-art-image.art-2{
+  display:grid;grid-template: minmax(0,1fr)/minmax(0,1fr);padding:12px;border:0;border-radius:20px;box-shadow:none;min-height:0;min-width:0
+}
+[data-page="home"] .discover-art-image.art-0{background:#dce8df;aspect-ratio:auto}
+[data-page="home"] .discover-art-image.art-1{background:#f8e8bb;aspect-ratio:5/4}
+[data-page="home"] .discover-art-image.art-2{background:#e5dced;aspect-ratio:5/4}
+[data-page="home"] .discover-art-image img{display:block;width:100%;height:100%;min-height:0;min-width:0;object-fit:contain;padding:4px;background:#fffdfa;border-radius:12px}
+[data-page="home"] .discover-hero-art>span.home-art-caption{font-size:10px;letter-spacing:.11em;color:#854b57;align-self:center}
+.home-art-caption span{font-size:16px;margin-left:3px}
+.home-feature-strip{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-top:4px}
+.home-feature{
+  display:grid;grid-template-columns:38px minmax(0,1fr) auto;align-items:center;gap:11px;
+  border:1px solid #e0d2cd;border-radius:15px;padding:14px 12px;min-width:0;background:#fffdfa;
+  transition:background .18s,border-color .18s,transform .18s
+}
+.home-feature:hover{border-color:#ab879d;transform:translateY(-2px)}
+.home-feature-icon{width:38px;height:38px;display:grid;place-items:center;border-radius:11px;background:#e4ede5;color:#382b49;font-size:24px;line-height:1}
+.home-feature-share .home-feature-icon{background:#f9eac6}
+.home-feature-save .home-feature-icon{background:#e7dfef}
+.home-feature h2{font-size:15px;font-weight:650;line-height:1.45;letter-spacing:0;overflow-wrap:anywhere}
+.home-feature p{font-size:12px;line-height:1.5;margin-top:5px;color:#6d626b;overflow-wrap:anywhere}
+.home-feature-arrow{font-size:14px;color:#92565b;align-self:center}
+[data-page="home"] .discover-quick{padding:22px;border:1px solid #e2d8cf;background:var(--surface);border-radius:18px}
+[data-page="home"] .discover-quick .quick-symbol{border-radius:10px;width:34px;height:34px}
+[data-page="home"] .discover-quick .quick-recipient .quick-symbol{background:#f2d7d5;color:#382b49}
+[data-page="home"] .discover-quick .quick-occasion .quick-symbol{background:#f8e8bb;color:#382b49}
+[data-page="home"] .discover-quick .quick-tags .quick-symbol{background:#e5dced;color:#382b49}
+[data-page="home"] .discover-quick .discover-quick-tags a{border-radius:8px;background:#f5f0e9;min-height:40px}
+[data-page="home"] .discover-quick .discover-quick-tags a:hover,[data-page="home"] .discover-quick .discover-quick-tags a:focus-visible{background:#382b49;color:white}
+@media(max-width:1000px){.home-feature-strip{gap:8px}.home-feature{grid-template-columns:32px minmax(0,1fr);padding:12px 10px;gap:8px}.home-feature-icon{width:32px;height:32px}.home-feature-arrow{display:none}}
+@media(max-width:760px){
+  [data-page="home"] .discover-home-hero{grid-template-columns:minmax(0,1fr);padding:24px;gap:18px;border-radius:20px}
+  [data-page="home"] .discover-home-hero h1{font-size:clamp(40px,10vw,60px)}
+  [data-page="home"] .discover-hero-art{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto;gap:8px}
+  [data-page="home"] .discover-art-image.art-0,[data-page="home"] .discover-art-image.art-1,[data-page="home"] .discover-art-image.art-2{grid-column:auto;grid-row:1;aspect-ratio:1;padding:6px;border-radius:12px}
+  [data-page="home"] .discover-art-image img{border-radius:7px;padding:2px}
+  .home-feature-strip{grid-template-columns:minmax(0,1fr);gap:8px}
+  .home-feature{grid-template-columns:36px minmax(0,1fr) auto;padding:12px}
+  .home-feature-arrow{display:block}
+  [data-page="home"] .discover-quick{padding:16px}
+}
+@media(max-width:420px){[data-page="home"] .discover-home-hero{padding:18px}.home-poster-actions{gap:8px}.home-poster-actions .btn{padding-inline:13px;font-size:13px}.home-poster-search .discover-search .btn{padding-inline:10px}}
+@media(prefers-reduced-motion:reduce){.home-feature{transition:none}.home-feature:hover{transform:none}}
