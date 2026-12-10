@@ -334,3 +334,19 @@
   [data-page="home"] .discover-quick .quick-tags .discover-quick-tags{grid-template-columns:repeat(2,minmax(0,1fr))}
   [data-page="browse"] .discover-category{padding:8px}
 }
+
+/* V3.6 A 模块与新筛选组件一致；收敛剩余圆形边框与色块。 */
+.discover-search .input,.discover-search .btn{border-radius:var(--ui-radius)}
+.discover-chip,.discover-match{border-radius:var(--ui-radius)}
+.discover-chip{background:var(--ui-neutral);border-color:transparent}
+.discover-chip:hover{background:var(--ui-neutral-hover)}
+.discover-match{background:var(--ui-neutral);color:var(--ink)}
+.discover-side,.discover-panel{border-radius:14px;border-color:var(--ui-border)}
+.discover-product-image{background:var(--ui-neutral);border-color:var(--ui-border);border-radius:12px}
+.discover-product-image img{border:0;border-radius:8px}
+.discover-action[data-block="1.1-C05"]{background:var(--ui-neutral);border-color:var(--ui-border)}
+[data-page="home"] [data-block="0.0-C02"]{background:var(--surface);border-color:var(--ui-border);border-radius:14px}
+.discover-art-image,.discover-art-image.art-0,.discover-art-image.art-1,.discover-art-image.art-2{background:#f3efea;border:1px solid var(--ui-border);box-shadow:none;border-radius:12px}
+.discover-art-image img{border-radius:6px}
+.discover-art-circle{opacity:.26}
+.discover-results.grid>.gift-card>.gift-image{border-radius:8px}
