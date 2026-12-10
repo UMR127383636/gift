@@ -1,14 +1,12 @@
-/* V4.0 Editorial Minimalism：共享设计变量，原有变量名保持兼容。 */
+/* V3：参考用户提供的暖奶油、珊瑚粉、深紫及柔和彩色卡片。 */
 :root{
-  --bg:#f7f4ef;--surface:#fffdfa;--primary:#302735;--primary-hover:#473a49;
-  --accent:#92565b;--text:#302735;--muted:#6d6765;--line:#e1dbd4;
-  --tint:#ead8d5;--subtle:#f0ece6;--placeholder:#ede8e1;--backdrop:#30273575;--danger:#a32c43;
-  --coral:#c78f8e;--coral-hover:#d5a7a5;--pink:#ead8d5;--mint:#e3e8e1;
-  --yellow:#eee5d4;--lavender:#eae4e9;--ink:#302735;--soft-mint:#f0f2ed;
-  --max:1360px;--radius:10px;--gap:24px;
-  --font:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;
-  --display:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;
-  --editorial:"Songti SC","Noto Serif CJK SC","STSong","SimSun",serif;
-  --shadow:0 3px 16px #30273508;--ease:cubic-bezier(.2,.75,.25,1);
-  --ui-neutral:#f0ece6;--ui-neutral-hover:#eae4e9;--ui-border:#e1dbd4;--ui-radius:6px;
+  --bg:#f4eae0;--surface:#fffdf9;--primary:#382b49;--primary-hover:#2c203c;
+  --accent:#ad505c;--text:#382d47;--muted:#716675;--line:#d8cfd0;
+  --tint:#f5d8d4;--subtle:#f8f1e9;--placeholder:#eee6e3;--backdrop:#34264080;--danger:#a32c43;
+  --coral:#ef898a;--coral-hover:#f3a1a0;--pink:#f4c8c4;--mint:#d9e6dc;
+  --yellow:#ffebbc;--lavender:#e3dcef;--ink:#382b49;--soft-mint:#edf3ec;
+  --max:1280px;--radius:18px;--gap:24px;
+  --font:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;
+  --display:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;
+  --shadow:0 4px 14px #382b490b;--ease:cubic-bezier(.2,.75,.25,1);
 }
