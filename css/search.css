@@ -57,3 +57,11 @@
   .search-results-section .discover-result-head label{width:100%}
   .search-results-section .discover-result-head select{flex:1;min-width:0}
 }
+
+/* V3.6 搜索页共享轻量组件。 */
+.search-query-panel{background:var(--surface);border-color:var(--ui-border);border-radius:12px}
+.search-query-panel .discover-search .input{border-color:#cbbdc8}
+.search-selected .discover-chip{background:var(--ui-neutral);border:1px solid transparent;border-radius:var(--ui-radius)}
+.search-selected .discover-chip:hover{background:var(--ui-neutral-hover);border-color:#cbbdc8}
+.search-results-section .discover-results.grid>.gift-card>.gift-image{border-radius:0;padding:10px}
+.search-results-section .discover-results.grid .gift-image img{border-radius:6px;padding:4px}
