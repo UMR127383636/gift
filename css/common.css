@@ -116,3 +116,25 @@ h1,h2,h3{color:var(--ink)}
 .grid .gift-body [data-add-gift]::before{content:"♡";font-size:20px;line-height:1}
 .grid .gift-body [data-add-gift]:hover:not(:disabled){background:var(--pink);color:var(--ink);border-color:var(--ink)}
 @media(max-width:620px){.site-header .header-inner{display:grid;grid-template-columns:1fr;justify-items:center;gap:8px;padding-block:10px}.site-header .nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:3px}.site-header .nav a{min-height:36px;padding:8px 3px;font-size:12px}.brand-word{font-size:21px}.main{padding-block:24px 40px}}
+
+/* V3.1：参考模板精修；共享导航、可读性及窄屏布局。 */
+:root{--header-offset:88px}
+html{scroll-padding-top:var(--header-offset)}
+.site-header{position:sticky;top:0;z-index:20;background:#f6ede4;border-bottom:1px solid var(--line)}
+.site-header .header-inner{min-height:70px}
+.site-header .nav a{min-height:42px}
+.site-header .brand:focus-visible,.site-header .nav a:focus-visible{outline-offset:3px}
+.toast{z-index:30}
+.grid>.gift-card>.gift-image{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);min-height:0}
+.grid .gift-image img{display:block;max-width:100%;max-height:100%}
+.grid .gift-body [data-add-gift]{min-height:44px}
+.grid .gift-body [data-add-gift]:disabled{opacity:.55;cursor:not-allowed}
+.grid .gift-body .tags{align-self:start}
+@media(max-width:620px){
+  :root{--header-offset:112px}
+  .site-header .header-inner{min-height:0;gap:7px}
+  .site-header .nav a{min-height:38px;white-space:normal;text-align:center}
+  .site-header .brand{justify-self:center}
+  .grid .gift-body .tags{gap:6px}
+}
+@media(max-width:360px){.site-header .nav a{font-size:11px;padding-inline:2px}}
