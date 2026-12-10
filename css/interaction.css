@@ -407,3 +407,62 @@
   .ix-page .ix-actions{flex-wrap:wrap}
   .ix-page .ix-actions .btn{max-width:100%;white-space:normal}
 }
+
+/* V3.2 B 五页：同一视觉体系、清晰操作层级与响应式控件。 */
+.ix-page{gap:var(--space-section)}
+.ix-page .ix-title{font-size:clamp(30px,3.5vw,44px);letter-spacing:.01em}
+.ix-page .ix-side,.ix-page .ix-panel{padding:var(--space-panel);min-width:0}
+.ix-page .ix-side{max-height:calc(100dvh - var(--header-offset) - 18px);overflow:auto;scrollbar-width:thin;scrollbar-color:#cbbdcb transparent}
+.ix-page .ix-heading{align-items:center}
+.ix-page .ix-heading>div{min-width:0}
+.ix-page .ix-section-title{line-height:1.4;font-size:20px}
+.ix-page .ix-sub{line-height:1.65}
+.ix-page .ix-inspiration-hero{min-height:220px;padding:clamp(22px,4vw,44px);padding-right:clamp(100px,23vw,250px)}
+.ix-page .ix-inspiration-hero .ix-title{max-width:18ch}
+.ix-page .ix-post-grid{gap:clamp(12px,2vw,20px)}
+.ix-page .ix-post{min-width:0;overflow:hidden}
+.ix-page .ix-post-body{gap:10px;padding:16px 18px}
+.ix-page .ix-post-body h3{line-height:1.5}
+.ix-page .ix-post-foot{border-top:1px solid var(--line);gap:8px;flex-wrap:wrap;padding:12px 18px}
+.ix-page .ix-like{min-height:38px;border-radius:999px}
+.ix-page .ix-form-section{gap:18px}
+.ix-page .ix-field{gap:8px}
+.ix-page .ix-field .input{min-height:44px}
+.ix-page .ix-field textarea{min-height:128px;line-height:1.65}
+.ix-page .ix-form-grid{gap:20px}
+.ix-page .ix-upload{padding:18px}
+.ix-page .ix-form-nav .ix-nav-item{min-height:42px}
+.ix-page .ix-options{gap:8px}
+.ix-page .ix-options label{min-height:36px}
+.ix-page .ix-progress-wrap{background:var(--subtle);border:1px solid var(--line);border-radius:14px;padding:14px}
+.ix-page .ix-collection-heading{border-radius:14px;padding:18px}
+.ix-page .ix-collection-items .ix-gift-row{align-items:center}
+.ix-page .ix-collection-items .ix-gift-row:has(input:checked){box-shadow:inset 0 0 0 1px var(--ink)}
+.ix-page .ix-compare-action{border-radius:14px;padding:16px}
+.ix-page .ix-table-scroll{max-width:100%;border-radius:14px;scrollbar-width:thin;scrollbar-color:#cbbdcb var(--subtle)}
+.ix-page .ix-table td,.ix-page .ix-table th{overflow-wrap:anywhere}
+.ix-page .ix-table tbody td{line-height:1.7}
+.ix-page .ix-feedback-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,2vw,26px)}
+.ix-page .ix-rating-summary{gap:10px}
+.ix-page .ix-feedback-form-panel .ix-rating-row{gap:10px}
+.ix-page .ix-feedback-form-panel .ix-ratings label{width:100%;min-width:0;min-height:48px}
+.ix-page .ix-rating-track{background:var(--subtle);border-radius:999px}
+.ix-dialog{max-height:calc(100dvh - 32px);overflow:auto}
+.ix-dialog .ix-list-option{min-width:0;overflow-wrap:anywhere}
+@media(max-width:760px){
+  .ix-page{gap:20px}
+  .ix-page .ix-side{max-height:none;overflow:visible}
+  .ix-page .ix-feedback-layout,.ix-page .ix-form-grid{grid-template-columns:1fr}
+  .ix-page .ix-inspiration-hero{padding:24px 90px 24px 20px;min-height:200px}
+  .ix-page .ix-inspiration-hero .ix-title{font-size:clamp(27px,5vw,36px)}
+  .ix-page .ix-post-body{padding:14px}
+  .ix-page .ix-post-foot{padding:12px 14px}
+  .ix-page .ix-form-grid{gap:16px}
+}
+@media(max-width:420px){
+  .ix-page .ix-inspiration-hero{padding:20px 18px}
+  .ix-page .ix-inspiration-hero .ix-hero-art{display:none}
+  .ix-page .ix-collection-heading{padding:14px}
+  .ix-page .ix-actions>.btn{flex:1 1 120px}
+  .ix-page .ix-sort{max-width:100%}
+}
