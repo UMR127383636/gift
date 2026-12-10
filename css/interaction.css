@@ -386,3 +386,24 @@
 .ix-page .ix-table tbody tr:nth-child(even) td{background:#f8f0e9}
 .ix-dialog .ix-gift-context{background:var(--pink)}
 .ix-dialog .ix-list-option:has(input:checked){background:var(--pink);border-color:var(--ink)}
+
+/* V3.1：B 页沿用参考模板，修复图块配色覆盖与固定导航后的滚动定位。 */
+.ix-page .ix-side{top:var(--header-offset)}
+.ix-page #basic,.ix-page #labels,.ix-page #submit-actions,.ix-page .ix-form-section{scroll-margin-top:8px}
+.ix-page .ix-post:nth-child(4n+1) .ix-post-photo:has(img){background:var(--pink)}
+.ix-page .ix-post:nth-child(4n+2) .ix-post-photo:has(img){background:var(--mint)}
+.ix-page .ix-post:nth-child(4n+3) .ix-post-photo:has(img){background:var(--yellow)}
+.ix-page .ix-post:nth-child(4n+4) .ix-post-photo:has(img){background:var(--lavender)}
+.ix-page .ix-post-photo{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.ix-page .ix-post-photo img{display:block;width:100%;height:100%;max-width:100%;max-height:100%}
+.ix-page .ix-post-body,.ix-page .ix-gift-main,.ix-page .ix-gift-end{min-width:0;overflow-wrap:anywhere}
+.ix-page .ix-options label{min-height:34px;display:inline-flex;align-items:center}
+.ix-page .ix-table thead .ix-thumb{max-width:100%;margin-inline:auto}
+@media(max-width:760px){
+  .ix-page .ix-side{position:static}
+  .ix-page .ix-post-photo{padding:10px}
+}
+@media(max-width:420px){
+  .ix-page .ix-actions{flex-wrap:wrap}
+  .ix-page .ix-actions .btn{max-width:100%;white-space:normal}
+}
