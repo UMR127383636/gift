@@ -77,3 +77,58 @@
 }
 @media(max-width:420px){[data-page="home"] .discover-home-hero{padding:18px}.home-poster-actions{gap:8px}.home-poster-actions .btn{padding-inline:13px;font-size:13px}.home-poster-search .discover-search .btn{padding-inline:10px}}
 @media(prefers-reduced-motion:reduce){.home-feature{transition:none}.home-feature:hover{transform:none}}
+
+/* V4.2 快捷筛选：轻量分组卡片，替代大块等宽灰色按钮。 */
+[data-page="home"] [data-block="0.0-C01"] .discover-section-head{align-items:end;margin-bottom:20px}
+[data-page="home"] [data-block="0.0-C01"] .discover-section-head h2{font-size:clamp(25px,2.7vw,34px)}
+[data-page="home"] .discover-quick{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.94fr) minmax(0,1.35fr);
+  gap:16px;padding:0;border:0;border-radius:0;background:transparent;align-items:stretch
+}
+[data-page="home"] .discover-quick .quick-row,
+[data-page="home"] .discover-quick .quick-row:first-child,
+[data-page="home"] .discover-quick .quick-row:last-child,
+[data-page="home"] .discover-quick .quick-row+.quick-row{
+  display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;
+  gap:16px;padding:clamp(16px,1.8vw,24px);border:1px solid var(--quick-line);border-radius:19px;
+  background:var(--quick-bg);box-shadow:none;min-width:0;overflow:hidden
+}
+[data-page="home"] .discover-quick .quick-recipient{--quick-bg:#f7e6e3;--quick-line:#ecd5d3;--quick-ink:#854b57}
+[data-page="home"] .discover-quick .quick-occasion{--quick-bg:#faf0d9;--quick-line:#ede1bf;--quick-ink:#876936}
+[data-page="home"] .discover-quick .quick-tags{--quick-bg:#eee7f3;--quick-line:#e0d5e7;--quick-ink:#756183}
+[data-page="home"] .discover-quick .quick-heading{gap:11px;padding:0;border:0;background:transparent;align-items:center}
+[data-page="home"] .discover-quick .quick-recipient .quick-symbol,
+[data-page="home"] .discover-quick .quick-occasion .quick-symbol,
+[data-page="home"] .discover-quick .quick-tags .quick-symbol{
+  width:40px;height:40px;flex:none;border:0;border-radius:13px;background:#fffdfa;color:var(--quick-ink)
+}
+[data-page="home"] .discover-quick .quick-heading h3{font-size:16px;font-weight:650;line-height:1.4;color:var(--ink)}
+[data-page="home"] .discover-quick .discover-quick-tags,
+[data-page="home"] .discover-quick .quick-tags .discover-quick-tags{
+  display:flex;flex-wrap:wrap;align-items:flex-start;align-content:flex-start;gap:8px;padding:0
+}
+[data-page="home"] .discover-quick .discover-quick-tags a{
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;flex:0 0 auto;
+  min-height:34px;padding:6px 12px;border:1px solid #ffffff80;border-radius:8px;
+  background:#fffdfa;box-shadow:none;color:var(--ink);font-size:13px;font-weight:500;
+  line-height:1.5;white-space:normal;text-align:center;max-width:100%;
+  transition:background .16s,color .16s,border-color .16s,transform .16s
+}
+[data-page="home"] .discover-quick .discover-quick-tags a:hover,
+[data-page="home"] .discover-quick .discover-quick-tags a:focus-visible{
+  background:var(--ink);color:white;border-color:var(--ink);transform:translateY(-1px)
+}
+@media(max-width:950px){
+  [data-page="home"] .discover-quick{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  [data-page="home"] .discover-quick .quick-row:last-child{grid-column:1/-1}
+}
+@media(max-width:520px){
+  [data-page="home"] .discover-quick{grid-template-columns:minmax(0,1fr);gap:10px}
+  [data-page="home"] .discover-quick .quick-row:last-child{grid-column:auto}
+  [data-page="home"] .discover-quick .quick-row,[data-page="home"] .discover-quick .quick-row:first-child,[data-page="home"] .discover-quick .quick-row:last-child,[data-page="home"] .discover-quick .quick-row+.quick-row{padding:16px;gap:12px;border-radius:15px}
+  [data-page="home"] .discover-quick .discover-quick-tags a{min-height:38px}
+}
+@media(prefers-reduced-motion:reduce){
+  [data-page="home"] .discover-quick .discover-quick-tags a{transition:none}
+  [data-page="home"] .discover-quick .discover-quick-tags a:hover,[data-page="home"] .discover-quick .discover-quick-tags a:focus-visible{transform:none}
+}
