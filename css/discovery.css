@@ -217,3 +217,22 @@
   .discover-action>.btn{width:100%}
   .discover-empty{padding:30px 14px}
 }
+
+/* V3.4：筛选区采用规则的双列选项，替换宽度不一的胶囊标签。 */
+.discover-side .discover-filter{padding-top:10px;border-top:1px solid #e6dcd7}
+.discover-side .discover-filter summary{display:flex;align-items:center;gap:6px;list-style:none;padding:9px 0;font-size:14px;font-weight:650;line-height:1.45;color:var(--ink);background:transparent}
+.discover-side .discover-filter summary::-webkit-details-marker{display:none}
+.discover-side .discover-filter summary::marker{content:""}
+.discover-side .discover-filter summary::after{content:"";width:7px;height:7px;border-right:1.5px solid #716675;border-bottom:1.5px solid #716675;transform:rotate(45deg);margin:0 4px 3px 2px;flex:none;transition:transform .16s}
+.discover-side .discover-filter[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.discover-side .discover-filter summary span{float:none;margin-left:auto;flex:none;font-size:11px;font-weight:500;color:var(--accent)}
+.discover-side .discover-filter summary:hover{color:var(--accent);background:transparent}
+.discover-side .discover-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:8px;padding:4px 0 8px;max-height:224px;overflow:auto;scrollbar-width:thin}
+.discover-side .discover-options label{display:flex;align-items:center;justify-content:center;position:relative;min-width:0;min-height:38px;padding:7px 4px;border:1px solid transparent;border-radius:8px;background:#f4efe9;color:var(--ink);text-align:center;line-height:1.4;font-size:13px;font-weight:400;overflow-wrap:anywhere;cursor:pointer;transition:background .16s,border-color .16s,color .16s}
+.discover-side .discover-options label:hover{background:#eadfe9;border-color:#d8c8d8}
+.discover-side .discover-options label:has(input:checked){background:var(--ink);border-color:var(--ink);color:#fffdf9;font-weight:600}
+.discover-side .discover-options label:has(input:checked):hover{background:var(--primary-hover);border-color:var(--primary-hover);color:#fffdf9}
+.discover-side .discover-options label:focus-within{outline:2px solid var(--ink);outline-offset:-2px}
+.discover-side .discover-options label:has(input:checked):focus-within{outline:2px solid #fffdf9;outline-offset:-4px}
+@media(min-width:480px) and (max-width:760px){.discover-side .discover-options{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.discover-side .discover-filter summary::after,.discover-side .discover-options label{transition:none}}
