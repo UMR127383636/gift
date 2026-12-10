@@ -236,3 +236,101 @@
 .discover-side .discover-options label:has(input:checked):focus-within{outline:2px solid #fffdf9;outline-offset:-4px}
 @media(min-width:480px) and (max-width:760px){.discover-side .discover-options{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.discover-side .discover-filter summary::after,.discover-side .discover-options label{transition:none}}
+
+/* V3.5：首页快捷入口与分类浏览改为克制、规整的内容布局。 */
+[data-page="home"] .discover-quick{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr) minmax(0,1.42fr);
+  gap:0;padding:22px;background:var(--surface);border:1px solid #e0d7cf;border-radius:14px;overflow:visible;
+  align-items:stretch
+}
+[data-page="home"] .discover-quick .quick-row,
+[data-page="home"] .discover-quick .quick-row:last-child{
+  display:flex;flex-direction:column;gap:14px;align-items:stretch;justify-content:flex-start;
+  border:0;border-radius:0;box-shadow:none;background:transparent;padding:0 20px;min-width:0;overflow:visible
+}
+[data-page="home"] .discover-quick .quick-row:first-child{padding-left:0}
+[data-page="home"] .discover-quick .quick-row:last-child{padding-right:0}
+[data-page="home"] .discover-quick .quick-row+.quick-row{border-left:1px solid #e8dfd7}
+[data-page="home"] .discover-quick .quick-heading{
+  display:flex;align-items:center;gap:9px;padding:0 0 4px;background:transparent;border:0;min-width:0
+}
+[data-page="home"] .discover-quick .quick-symbol{
+  width:34px;height:34px;border-radius:8px;background:#f0e9e3;border:0;color:var(--ink)
+}
+[data-page="home"] .discover-quick .quick-occasion .quick-symbol{background:#f0e9e3;color:var(--ink)}
+[data-page="home"] .discover-quick .quick-tags .quick-symbol{background:#f0e9e3;color:var(--ink)}
+[data-page="home"] .discover-quick .quick-heading h3{font-size:15px;font-weight:650}
+[data-page="home"] .discover-quick .discover-quick-tags{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:0;align-content:start
+}
+[data-page="home"] .discover-quick .quick-tags .discover-quick-tags{grid-template-columns:repeat(3,minmax(0,1fr))}
+[data-page="home"] .discover-quick .discover-quick-tags a{
+  display:flex;align-items:center;justify-content:center;min-height:40px;padding:8px 5px;
+  background:#f4efe9;border:1px solid transparent;border-radius:8px;
+  font-size:13px;font-weight:400;line-height:1.4;text-align:center;color:var(--ink);overflow-wrap:anywhere
+}
+[data-page="home"] .discover-quick .discover-quick-tags a:hover,
+[data-page="home"] .discover-quick .discover-quick-tags a:focus-visible{
+  background:var(--ink);color:var(--surface);border-color:var(--ink)
+}
+
+/* 分类入口：去除编号装饰、彩色相框和大面积悬停色。 */
+[data-page="browse"] [data-block="1.0-C01"]{
+  display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:22px 18px;align-items:start
+}
+[data-page="browse"] [data-block="1.0-C01"]>.discover-section-head{grid-column:1/-1;margin:0}
+[data-page="browse"] .discover-category-group{
+  min-width:0;margin:0;padding:18px 0 0;border:0;border-top:1px solid #e7ded7
+}
+[data-page="browse"] .discover-category-group:first-of-type{grid-column:1/-1;padding-top:0;border-top:0}
+[data-page="browse"] .discover-category-group h3{font-size:15px;font-weight:650;margin:0 0 12px;line-height:1.5}
+[data-page="browse"] .discover-category-group h3>span{display:none}
+[data-page="browse"] .discover-category-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+[data-page="browse"] .discover-category-group:first-of-type .discover-category-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+[data-page="browse"] .discover-category-group:nth-of-type(2) .discover-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+[data-page="browse"] .discover-category{
+  display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:10px;
+  min-width:0;min-height:0;padding:10px 10px 12px;
+  background:#f5f0eb;border:1px solid transparent;border-radius:12px;
+  text-align:left;color:var(--ink);position:relative;overflow:hidden
+}
+[data-page="browse"] .discover-category .discover-category-image{
+  width:100%;aspect-ratio:4/3;min-width:0;min-height:0;border:0;border-radius:8px;
+  background:#fff;padding:8px;overflow:hidden
+}
+[data-page="browse"] .discover-category-image img{
+  display:block;width:100%;height:100%;min-height:0;object-fit:contain;border:0;border-radius:0;background:#fff
+}
+[data-page="browse"] .discover-category>div:nth-child(2){min-width:0;padding:0 16px 0 2px}
+[data-page="browse"] .discover-category strong{font-size:14px;font-weight:650;line-height:1.5;overflow-wrap:anywhere}
+[data-page="browse"] .discover-category div>span{font-size:12px;color:var(--muted);line-height:1.5;margin-top:3px}
+[data-page="browse"] .discover-category>span:last-child{position:absolute;bottom:14px;right:10px;color:#8d788b;font-size:14px}
+[data-page="browse"] .discover-category:hover{
+  background:#eee6ef;border-color:#d1c4d3;box-shadow:none;color:var(--ink)
+}
+[data-page="browse"] .discover-category:hover>span:last-child{color:var(--ink)}
+@media(max-width:1150px){
+  [data-page="browse"] [data-block="1.0-C01"]{grid-template-columns:minmax(0,1fr)}
+  [data-page="browse"] .discover-category-group:first-of-type .discover-category-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  [data-page="browse"] .discover-category-group:nth-of-type(2) .discover-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  [data-page="browse"] .discover-category-image{max-height:140px}
+}
+@media(max-width:900px){
+  [data-page="home"] .discover-quick{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding:18px}
+  [data-page="home"] .discover-quick .quick-row,[data-page="home"] .discover-quick .quick-row:last-child{padding:0}
+  [data-page="home"] .discover-quick .quick-row+.quick-row{border-left:0}
+  [data-page="home"] .discover-quick .quick-row:last-child{grid-column:1/-1;border-top:1px solid #e8dfd7;padding-top:16px}
+  [data-page="home"] .discover-quick .quick-tags .discover-quick-tags{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:520px){
+  [data-page="home"] .discover-quick{grid-template-columns:minmax(0,1fr);gap:16px;padding:15px}
+  [data-page="home"] .discover-quick .quick-row+.quick-row{border-top:1px solid #e8dfd7;padding-top:16px}
+  [data-page="home"] .discover-quick .quick-tags .discover-quick-tags{grid-template-columns:repeat(3,minmax(0,1fr))}
+  [data-page="browse"] .discover-category-group:first-of-type .discover-category-grid,
+  [data-page="browse"] .discover-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  [data-page="browse"] .discover-category .discover-category-image{max-height:none}
+}
+@media(max-width:350px){
+  [data-page="home"] .discover-quick .quick-tags .discover-quick-tags{grid-template-columns:repeat(2,minmax(0,1fr))}
+  [data-page="browse"] .discover-category{padding:8px}
+}
