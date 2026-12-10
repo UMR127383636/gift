@@ -160,3 +160,18 @@ body{font-size:15px;line-height:1.65}
 .grid .gift-body .tag{font-size:12px;line-height:1.4;padding:4px 9px}
 .grid .gift-body [data-add-gift]{font-size:13px}
 @media(max-width:620px){.site-header .header-inner{gap:6px}.site-footer .footer-inner{min-height:0;padding-block:16px;align-items:flex-start}.site-footer .footer-inner>span{flex:1;min-width:180px}.btn{min-height:42px}}
+
+/* V3.6 全站统一轻量组件：暖灰底、深紫交互、克制圆角。 */
+:root{--ui-neutral:#f4efe9;--ui-neutral-hover:#eae1e8;--ui-border:#e3d9d2;--ui-radius:8px}
+.btn{border-radius:var(--ui-radius);font-weight:600}
+.btn-secondary{border-color:#cbbdc8;background:var(--surface)}
+.btn-secondary:hover:not(:disabled){background:var(--ui-neutral-hover);border-color:#a99aad}
+.input{border-radius:var(--ui-radius);border-color:#cbbdc8}
+.site-header .nav a{border-radius:10px}
+.tag,.grid .gift-body .tag,.grid .gift-body .tag:nth-child(n){background:var(--ui-neutral);color:var(--ink);border:0;border-radius:5px;padding:4px 8px}
+.grid>.gift-card{border-radius:12px;border-color:var(--ui-border);box-shadow:none}
+.grid>.gift-card>.gift-image{background:#f3efea;padding:10px}
+.grid .gift-image img{background:white;border:0;border-radius:6px;box-shadow:none;padding:4px}
+.grid>.gift-card:hover{border-color:#b8a8b9;box-shadow:0 5px 16px #382b490b}
+.grid .gift-body [data-add-gift]{border-radius:var(--ui-radius);border-color:#cbbdc8}
+.grid .gift-body [data-add-gift]:hover:not(:disabled){background:var(--ink);color:white;border-color:var(--ink)}
