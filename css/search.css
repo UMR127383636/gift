@@ -65,24 +65,3 @@
 .search-selected .discover-chip:hover{background:var(--ui-neutral-hover);border-color:#cbbdc8}
 .search-results-section .discover-results.grid>.gift-card>.gift-image{border-radius:0;padding:10px}
 .search-results-section .discover-results.grid .gift-image img{border-radius:6px;padding:4px}
-
-/* V4.0 Editorial search: 扁平结果区与真实复选框。 */
-.search-query-panel{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:0 0 24px}
-.search-query-panel h2{font-weight:600;font-size:18px}
-.search-query-panel .discover-search .input{border-color:#c8c0ba}
-.search-layout .discover-side{background:transparent}
-.search-results-section .discover-result-head{border-color:var(--line)}
-.search-results-section .discover-result-head h2{font-weight:600}
-.search-results-section .discover-results.grid{gap:26px 20px}
-.search-results-section .discover-results.grid>.gift-card{border:0;box-shadow:none;border-radius:0;background:transparent;overflow:visible}
-.search-results-section .discover-results.grid>.gift-card>.gift-image{background:#ebe6df;padding:0;aspect-ratio:4/5;border-radius:5px}
-.search-results-section .discover-results.grid .gift-image img{border-radius:0;padding:8px}
-.search-results-section .discover-results.grid .gift-body{padding:13px 0 12px;gap:9px}
-.search-results-section .discover-results.grid .gift-body h3{min-height:2.9em;font-weight:600}
-.search-results-section .discover-results.grid .gift-body .tags{gap:0 7px}
-.search-results-section .discover-results.grid .gift-body .tag{font-size:12px;padding:0}
-.search-results-section .budget-note{background:var(--subtle);color:var(--muted);border-radius:4px}
-.search-selected .discover-chip{border:0;border-radius:4px;background:var(--subtle)}
-.search-selected .discover-chip:hover{background:var(--lavender)}
-@media(max-width:760px){.search-layout .discover-side{background:var(--surface)}.search-query-panel{padding-bottom:18px}}
-@media(max-width:520px){.search-results-section .discover-results.grid .gift-body h3{min-height:0}.search-results-section .discover-results.grid>.gift-card>.gift-image{aspect-ratio:5/4}}
