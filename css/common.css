@@ -175,3 +175,64 @@ body{font-size:15px;line-height:1.65}
 .grid>.gift-card:hover{border-color:#b8a8b9;box-shadow:0 5px 16px #382b490b}
 .grid .gift-body [data-add-gift]{border-radius:var(--ui-radius);border-color:#cbbdc8}
 .grid .gift-body [data-add-gift]:hover:not(:disabled){background:var(--ink);color:white;border-color:var(--ink)}
+
+/* V4.0 Editorial: 统一底色、排版、控件与共享礼物卡。 */
+:root{--ui-neutral:#f0ece6;--ui-neutral-hover:#eae4e9;--ui-border:#e1dbd4;--ui-radius:6px;--focus-ring:var(--ink);--space-section:clamp(32px,4.5vw,60px);--space-panel:clamp(18px,2.5vw,30px)}
+body{background:var(--bg);color:var(--ink);font-size:15px;line-height:1.75}
+.container{padding-inline:clamp(18px,3.6vw,48px)}
+.site-header{background:var(--bg);border-bottom:1px solid var(--line);box-shadow:none}
+.site-header .header-inner{min-height:76px}
+.site-header .brand{gap:8px;font-weight:600;letter-spacing:.06em}
+.brand-mark{color:var(--ink);background:transparent}
+.brand-icon{fill:none;stroke:currentColor}
+.brand-icon path:last-child{fill:none}
+.brand-word{font-family:var(--editorial);font-size:26px;font-weight:600;letter-spacing:.07em}
+.site-header .nav{gap:clamp(8px,2vw,24px)}
+.site-header .nav a{border-radius:0;padding:12px 9px;color:var(--muted);font-weight:500;position:relative;background:transparent}
+.site-header .nav a:hover,.site-header .nav a.active{background:transparent;color:var(--ink);font-weight:600}
+.site-header .nav a.active::after{display:block;bottom:3px;height:1.5px;left:9px;right:9px;background:var(--ink);border-radius:0}
+.site-footer{background:transparent;border-top:1px solid var(--line)}
+.main{padding-block:clamp(28px,4vw,52px) clamp(48px,6vw,84px)}
+h1,h2,h3{font-weight:600;letter-spacing:.015em}
+.btn{border-radius:6px;font-weight:500;min-height:44px;letter-spacing:.01em}
+.btn-primary,.btn-primary:not(:disabled){background:var(--coral);border:1px solid var(--coral);color:var(--ink)}
+.btn-primary:hover:not(:disabled){background:var(--coral-hover);border-color:var(--coral-hover);box-shadow:none}
+.btn-secondary{background:transparent;border:1px solid #c8c0ba;color:var(--ink)}
+.btn-secondary:hover:not(:disabled){background:var(--subtle);border-color:#9d8f98}
+.input{background:var(--surface);border:1px solid #c8c0ba;border-radius:6px;padding:12px 14px}
+.input:focus{border-color:var(--ink);box-shadow:0 0 0 2px #30273515}
+.input::placeholder{color:var(--muted)}
+.tag,.grid .gift-body .tag,.grid .gift-body .tag:nth-child(n){background:transparent;border:0;padding:0;border-radius:0;color:var(--muted);font-size:12px;line-height:1.6}
+.grid .gift-body .tags{gap:0 7px}
+.grid .gift-body .tag+.tag::before{content:"·";margin-right:7px;color:#9e958d}
+.grid>.gift-card{background:transparent;border:0;border-radius:0;box-shadow:none;overflow:visible}
+.grid>.gift-card:hover{border:0;box-shadow:none}
+.grid>.gift-card>.gift-image{background:#ebe6df;padding:0;border:0;border-radius:5px;overflow:hidden}
+.grid .gift-image img{background:#fff;border:0;box-shadow:none;border-radius:0;padding:8px;object-fit:contain;transition:transform .22s var(--ease)}
+.grid>.gift-card:hover .gift-image img{transform:scale(1.025)}
+.grid .gift-body{padding:14px 0 18px;gap:9px}
+.grid .gift-body h3{font-size:16px;line-height:1.5;font-weight:600}
+.grid .gift-body .price{font-weight:600;font-size:14px;color:var(--ink)}
+.grid .gift-body p{font-size:13px;color:var(--muted);line-height:1.7}
+.grid .gift-body [data-add-gift]{background:transparent;color:var(--ink);border:1px solid #c8c0ba;border-radius:6px;font-weight:500}
+.grid .gift-body [data-add-gift]:hover:not(:disabled){background:var(--ink);border-color:var(--ink);color:white}
+@media(max-width:620px){
+  :root{--header-offset:122px}
+  .site-header .header-inner{min-height:0}
+  .site-header .nav{gap:3px}
+  .site-header .nav a{padding:9px 2px;font-size:12px}
+  .site-header .nav a.active::after{left:15%;right:15%;bottom:0}
+  .brand-word{font-size:23px}
+}
+@media(prefers-reduced-motion:reduce){.grid .gift-image img{transition:none}}
+
+/* V4.1: 恢复少量温馨趣味，保持筛选和表格的清晰性。 */
+.btn{border-radius:10px}
+.btn-primary,.btn-primary:not(:disabled){background:#e5a3a5;border-color:#d49a9c;color:#382b49}
+.btn-primary:hover:not(:disabled){background:#efb9b7;border-color:#d49a9c}
+.site-header .nav a{border-radius:999px;padding-inline:16px}
+.site-header .nav a.active,.site-header .nav a.active:hover{background:#382b49;color:#fffdfa}
+.site-header .nav a.active::after{display:none}
+.site-header .nav a:hover:not(.active){background:#eadfe9;color:#382b49}
+.grid .gift-body [data-add-gift]{border-radius:10px}
+@media(max-width:620px){.site-header .nav a{padding-inline:4px}}
