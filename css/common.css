@@ -138,3 +138,25 @@ html{scroll-padding-top:var(--header-offset)}
   .grid .gift-body .tags{gap:6px}
 }
 @media(max-width:360px){.site-header .nav a{font-size:11px;padding-inline:2px}}
+
+/* V3.2 全站视觉尺度与可访问性：不改 HTML/JS。 */
+:root{--space-section:clamp(28px,4vw,48px);--space-panel:clamp(16px,2.3vw,28px);--surface-raised:#fffdf9;--focus-ring:#382b49;--card-rule:#d8cfd0}
+body{font-size:15px;line-height:1.65}
+.site-header .header-inner{gap:clamp(12px,2vw,24px)}
+.site-header .nav a{transition:background .16s,color .16s}
+.main{padding-top:clamp(24px,3vw,40px)}
+.site-footer .footer-inner{min-height:76px;gap:12px}
+.site-footer a{text-decoration:underline;text-underline-offset:4px}
+.btn{max-width:100%;white-space:normal;text-align:center;line-height:1.45}
+.btn-primary:not(:disabled):hover{box-shadow:0 2px 0 #382b492b}
+.btn-secondary:active:not(:disabled){background:var(--lavender)}
+:where(a,button,input,select,textarea,summary):focus-visible{outline:2px solid var(--focus-ring);outline-offset:3px}
+.input::placeholder{color:#716675;opacity:1}
+.input:disabled{background:var(--subtle)}
+.gift-card .gift-body h3{overflow-wrap:anywhere}
+.grid{column-gap:clamp(12px,1.8vw,22px)}
+.grid .gift-body .price{font-size:14px;line-height:1.6}
+.grid .gift-body p{line-height:1.65}
+.grid .gift-body .tag{font-size:12px;line-height:1.4;padding:4px 9px}
+.grid .gift-body [data-add-gift]{font-size:13px}
+@media(max-width:620px){.site-header .header-inner{gap:6px}.site-footer .footer-inner{min-height:0;padding-block:16px;align-items:flex-start}.site-footer .footer-inner>span{flex:1;min-width:180px}.btn{min-height:42px}}
