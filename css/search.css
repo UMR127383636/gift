@@ -1,1 +1,59 @@
 @import url("./discovery.css");
+
+/* V3.3 搜索页专属排版，保留现有查询、匹配、排序和候选逻辑。 */
+[data-page="search"] .discover-page-heading{margin-bottom:22px}
+[data-page="search"] .discover-crumb{margin-bottom:14px}
+.search-layout{grid-template-columns:240px minmax(0,1fr);align-items:start;gap:22px}
+.search-query-panel{grid-column:1/-1;display:grid;grid-template-columns:120px minmax(0,1fr);align-items:center;gap:20px;background:#f7e0dc;border:1px solid #dfc2c4;padding:18px 24px}
+.search-query-panel h2{font-size:20px;line-height:1.4}
+.search-query-panel>.discover-search{margin:0}
+.search-query-panel .discover-search .input{min-height:48px;border-color:#9f899c;background:var(--surface)}
+.search-query-panel .discover-search .btn{min-height:48px;min-width:92px}
+.search-layout .discover-side{grid-column:1;gap:14px;background:var(--surface)}
+.search-layout .discover-filter summary{font-size:15px;line-height:1.4}
+.search-layout .discover-options{gap:6px}
+.search-layout .discover-options label{font-size:13px}
+.search-results-main{grid-column:2;min-width:0}
+.search-results-section{min-width:0}
+.search-results-section .discover-result-head{padding:0 0 15px;margin-bottom:0;border-bottom:1px solid var(--line);align-items:center}
+.search-results-section .discover-result-head h2{font-size:clamp(21px,2.4vw,28px)}
+.search-results-section .discover-result-head h2 span{color:var(--accent);font-weight:800}
+.search-results-section .discover-result-head select{background:var(--surface);max-width:100%}
+.search-selected{display:flex;align-items:center;gap:10px 12px;flex-wrap:wrap;padding:14px 0 18px;margin:0}
+.search-selected>strong{flex:none;font-size:13px;color:var(--ink)}
+.search-selected>div{flex:1;min-width:140px;align-items:center;gap:7px}
+.search-selected .discover-chip{background:var(--surface);border:1px solid #cbbdcb;color:var(--ink);padding:5px 10px;font-size:12px;line-height:1.5;overflow-wrap:anywhere;max-width:100%}
+.search-selected .discover-chip span{color:var(--accent);font-size:14px}
+.search-selected .discover-chip:hover{background:var(--pink);border-color:var(--ink)}
+.search-clear-all{font-size:12px;white-space:nowrap;flex:none}
+.search-results-section .discover-sort-note{margin:0 0 14px;border-color:#9c81a1;background:var(--lavender);border-radius:0 8px 8px 0}
+.search-results-section .discover-results.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
+/* 覆盖旧横排与 subgrid 规则，保证卡片的图片、内容及操作不相互挤压。 */
+.search-results-section .discover-results.grid>.gift-card{display:flex;flex-direction:column;grid-row:auto;grid-template-rows:none;grid-template-columns:none;gap:0;padding:0;margin:0;min-width:0;overflow:hidden}
+.search-results-section .discover-results.grid>.gift-card>.gift-image{display:grid;grid-row:auto;width:100%;aspect-ratio:5/4;border-radius:0;padding:14px;align-self:stretch;min-width:0}
+.search-results-section .discover-results.grid .gift-image img{display:block;object-fit:contain;border-radius:12px;padding:5px}
+.search-results-section .discover-results.grid .gift-body{display:flex;flex:1;flex-direction:column;grid-row:auto;grid-column:auto;grid-template-rows:none;padding:15px;gap:9px;align-items:stretch;min-width:0}
+.search-results-section .discover-results.grid .gift-body h3{font-size:16px;line-height:1.45;min-height:2.9em}
+.search-results-section .discover-results.grid .gift-body .price{font-size:14px;line-height:1.5;align-self:stretch}
+.search-results-section .discover-results.grid .gift-body .tags{align-self:stretch;align-content:flex-start;gap:5px}
+.search-results-section .discover-results.grid .gift-body p{font-size:13px;line-height:1.65;margin:0;overflow-wrap:anywhere}
+.search-results-section .discover-results.grid .gift-body>[data-add-gift]{margin-top:auto;align-self:stretch;min-height:44px}
+.search-results-section .budget-note{display:inline-block;background:#fff1d2;border-radius:6px;padding:3px 6px;margin-top:5px;color:#755629;line-height:1.4}
+@media(min-width:1250px){.search-results-section .discover-results.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+@media(max-width:1000px){.search-layout{grid-template-columns:205px minmax(0,1fr);gap:16px}.search-results-section .discover-results.grid{gap:12px}.search-results-section .discover-results.grid .gift-body{padding:12px}}
+@media(max-width:760px){
+  .search-layout{grid-template-columns:minmax(0,1fr);gap:16px}
+  .search-query-panel,.search-layout .discover-side,.search-results-main{grid-column:1}
+  .search-query-panel{grid-template-columns:1fr;gap:9px;padding:16px}
+  .search-query-panel h2{font-size:18px}
+  .search-layout .discover-side{position:static;max-height:none}
+  .search-results-section .discover-result-head{gap:10px}
+}
+@media(max-width:520px){
+  .search-results-section .discover-results.grid{grid-template-columns:1fr}
+  .search-results-section .discover-results.grid .gift-body h3{min-height:0}
+  .search-results-section .discover-results.grid .gift-body{padding:16px}
+  .search-query-panel .discover-search .btn{min-width:64px}
+  .search-results-section .discover-result-head label{width:100%}
+  .search-results-section .discover-result-head select{flex:1;min-width:0}
+}
