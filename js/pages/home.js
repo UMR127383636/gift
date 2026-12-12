@@ -26,7 +26,7 @@ export async function init(){
           </div>
         </div>
         <div class="keepsakes" aria-hidden="true">
-          ${photos.map(x=>`<div><img src="${esc(x.imagePath)}" alt=""></div>`).join('')}
+          ${photos.map(x=>`<div><img src="${esc(x.imagePath)}" alt="" decoding="async"></div>`).join('')}
           <svg viewBox="0 0 500 340" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
             <path d="M23 78Q4 54 1 57M42 63L36 33M63 55L70 39M458 120q42-9 38 12t-29 6q-10-17 23-15"/>
             <path d="M273 67C190 9 204 100 273 67C339 9 350 95 273 67Q252 86 251 104M273 67Q282 93 307 100" stroke-width="5"/>
