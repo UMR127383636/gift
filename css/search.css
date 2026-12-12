@@ -75,10 +75,10 @@
 .search-results-section .discover-result-head h2{font-weight:600}
 .search-results-section .discover-results.grid{gap:26px 20px}
 .search-results-section .discover-results.grid>.gift-card{border:0;box-shadow:none;border-radius:0;background:transparent;overflow:visible}
-.search-results-section .discover-results.grid>.gift-card>.gift-image{background:#ebe6df;padding:0;aspect-ratio:4/5;border-radius:5px}
-.search-results-section .discover-results.grid .gift-image img{border-radius:0;padding:8px}
+.search-results-section .discover-results.grid>.gift-card>.gift-image{background:#ebe6df;padding:0;aspect-ratio:1;border-radius:14px}
+.search-results-section .discover-results.grid .gift-image img{border-radius:0;padding:0;object-fit:cover}
 .search-results-section .discover-results.grid .gift-body{padding:13px 0 12px;gap:9px}
-.search-results-section .discover-results.grid .gift-body h3{min-height:2.9em;font-weight:600}
+.search-results-section .discover-results.grid .gift-body h3{min-height:0;font-weight:600}
 .search-results-section .discover-results.grid .gift-body .tags{gap:0 7px}
 .search-results-section .discover-results.grid .gift-body .tag{font-size:12px;padding:0}
 .search-results-section .budget-note{background:var(--subtle);color:var(--muted);border-radius:4px}
@@ -86,3 +86,20 @@
 .search-selected .discover-chip:hover{background:var(--lavender)}
 @media(max-width:760px){.search-layout .discover-side{background:var(--surface)}.search-query-panel{padding-bottom:18px}}
 @media(max-width:520px){.search-results-section .discover-results.grid .gift-body h3{min-height:0}.search-results-section .discover-results.grid>.gift-card>.gift-image{aspect-ratio:5/4}}
+
+/* 窄屏列表保留完整的名称、价格、标签、推荐理由和候选操作。 */
+@media(max-width:520px){
+  .search-results-section .discover-results.grid{grid-template-columns:1fr;gap:16px}
+  .search-results-section .discover-results.grid>.gift-card{
+    display:grid;grid-row:auto;grid-template-columns:34% minmax(0,1fr);grid-template-rows:auto;
+    gap:12px;border-bottom:1px solid var(--line);padding-bottom:16px
+  }
+  .search-results-section .discover-results.grid>.gift-card>.gift-image{
+    grid-row:auto;align-self:start;aspect-ratio:1;border-radius:10px
+  }
+  .search-results-section .discover-results.grid .gift-body{
+    display:flex;flex-direction:column;align-items:stretch;grid-row:auto;
+    grid-column:2;gap:6px;padding:0
+  }
+  .search-results-section .discover-results.grid .gift-body [data-add-gift]{align-self:stretch}
+}

@@ -236,3 +236,11 @@ h1,h2,h3{font-weight:600;letter-spacing:.015em}
 .site-header .nav a:hover:not(.active){background:#eadfe9;color:#382b49}
 .grid .gift-body [data-add-gift]{border-radius:10px}
 @media(max-width:620px){.site-header .nav a{padding-inline:4px}}
+
+/* 保持商品标题、价格与候选按钮在同一行卡片中对齐。 */
+.grid>.gift-card>.gift-image{aspect-ratio:1;border-radius:14px;background:white}
+.grid>.gift-card>.gift-image img{padding:0;object-fit:cover}
+.grid .gift-body .price{color:#934352}
+.grid .gift-body [data-add-gift]{background:var(--surface);border-color:#d6c7c5}
+:where(a,button,input,select,textarea):focus-visible{outline:3px solid #854354;outline-offset:3px}
+.site-header .nav a.active{font-weight:700;box-shadow:inset 0 -3px #df9da6}

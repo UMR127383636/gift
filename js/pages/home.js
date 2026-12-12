@@ -11,5 +11,35 @@ export async function init(){
     const [g,t]=await Promise.all([getGifts(),getTaxonomy()]);
     const quick=[['recipient','按送礼对象',['朋友','同学','恋人/伴侣','家人/亲戚','老师/长辈','同事','室友']],['occasion','按送礼场合',['生日','纪念日','节日','毕业','乔迁','感谢']],['tags','按 TA 的兴趣',['摄影','咖啡','阅读','音乐','运动','旅行','手作','宠物','美食体验','手游','护肤','数码']]];
     const featured=['G050','G054','G056','G052'].map(id=>g.find(x=>x.id===id)).filter(Boolean);
-    $('#page-content').innerHTML='<section class="discover-home-hero" data-block="0.0-C03"><div class="discover-hero-copy"><p class="discover-kicker home-poster-eyebrow"><span aria-hidden="true">✦</span> 礼想集 · 每一份心意都值得认真挑选</p><h1>把心意，<br><em>挑对。</em></h1><p class="home-poster-intro">不知道送什么？从对象、场合、预算与兴趣出发，找到适合 TA 的礼物。</p><div class="home-poster-actions"><a class="btn btn-primary home-start" href="'+esc(url('browse'))+'">开始挑礼物 <span aria-hidden="true">→</span></a><a class="btn btn-secondary home-inspire" href="'+esc(url('inspiration'))+'">逛逛灵感 <span aria-hidden="true">✧</span></a></div><form action="search.html" class="home-poster-search">'+searchBox()+'</form></div><div class="discover-hero-art" aria-hidden="true"><div class="discover-art-circle"></div>'+featured.slice(0,3).map((x,i)=>'<div class="discover-art-image art-'+i+'"><img src="'+esc(x.imagePath)+'" alt=""></div>').join('')+'<span class="home-art-caption">A LITTLE GIFT, A LOT OF LOVE <span aria-hidden="true">♡</span></span></div><div class="home-feature-strip" aria-label="礼想集主要功能"><a class="home-feature home-feature-find" href="'+esc(url('browse'))+'"><span class="home-feature-icon" aria-hidden="true">'+quickDecor.recipient[0]+'</span><div><h2>找到合适的礼物</h2><p>按对象、场合、预算与兴趣筛选</p></div><span class="home-feature-arrow" aria-hidden="true">↗</span></a><a class="home-feature home-feature-share" href="'+esc(url('inspiration'))+'"><span class="home-feature-icon" aria-hidden="true">'+quickDecor.tags[0]+'</span><div><h2>发现送礼灵感</h2><p>浏览分享，也可以投稿推荐</p></div><span class="home-feature-arrow" aria-hidden="true">↗</span></a><a class="home-feature home-feature-save" href="'+esc(url('wishlist'))+'"><span class="home-feature-icon" aria-hidden="true">♡</span><div><h2>收藏与比较</h2><p>按收礼人保存候选，比较礼物</p></div><span class="home-feature-arrow" aria-hidden="true">↗</span></a></div></section><section class="discover-section" data-block="0.0-C01"><div class="discover-section-head"><div><p class="discover-kicker">FIND YOUR DIRECTION</p><h2>快捷筛选</h2></div><p>选择任意一个条件，直接查看匹配礼物。</p></div><div class="discover-quick">'+quick.map((row,i)=>quickRow(row,t,i)).join('')+'</div></section><section class="section discover-section" data-block="0.0-C02"><div class="discover-section-head"><div><p class="discover-kicker">CURATED INSPIRATION</p><h2>小众灵感推荐</h2></div><a class="discover-text-link" href="browse.html">全部小众礼物 →</a></div><div class="grid">'+featured.map(x=>renderGiftCard(x,{returnTo:'index.html'})).join('')+'</div></section>';
+    const photos=['G003','G028','G048'].map(id=>g.find(x=>x.id===id)).filter(x=>x?.imagePath);
+    $('#page-content').innerHTML=`
+      <section class="gift-cover" data-block="0.0-C03">
+        <div class="cover-copy">
+          <p class="cover-label">礼想集 &nbsp; / &nbsp; 送礼灵感指南</p>
+          <h1>为 TA 挑一份<br><em>刚刚好的礼物</em></h1>
+          <p>从对方的喜好出发，按场合和预算慢慢挑。</p>
+          <form action="search.html">${searchBox()}</form>
+          <div class="cover-links">
+            <a href="browse.html">开始挑礼物 <span aria-hidden="true">→</span></a>
+            <a href="inspiration.html">逛逛灵感 <span aria-hidden="true">→</span></a>
+            <a href="wishlist.html">候选清单 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="keepsakes" aria-hidden="true">
+          ${photos.map(x=>`<div><img src="${esc(x.imagePath)}" alt=""></div>`).join('')}
+          <svg viewBox="0 0 500 340" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+            <path d="M23 78Q4 54 1 57M42 63L36 33M63 55L70 39M458 120q42-9 38 12t-29 6q-10-17 23-15"/>
+            <path d="M273 67C190 9 204 100 273 67C339 9 350 95 273 67Q252 86 251 104M273 67Q282 93 307 100" stroke-width="5"/>
+            <path d="M78 289C34 234 8 304 92 326C130 244 78 257 78 289Z"/>
+          </svg>
+        </div>
+      </section>
+      <section class="discover-section" data-block="0.0-C01">
+        <div class="discover-section-head"><h2>快捷筛选</h2><p>选一个条件，查看匹配的礼物</p></div>
+        <div class="discover-quick">${quick.map((row,i)=>quickRow(row,t,i)).join('')}</div>
+      </section>
+      <section class="section discover-section" data-block="0.0-C02">
+        <div class="discover-section-head"><h2>小众灵感推荐</h2><a class="discover-text-link" href="browse.html">浏览全部分类 →</a></div>
+        <div class="grid">${featured.map(x=>renderGiftCard(x,{returnTo:'index.html'})).join('')}</div>
+      </section>`;
 }
