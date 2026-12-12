@@ -1,181 +1,297 @@
 {
   "G001": {
-    "imagePath": "assets/images/G001.webp"
+    "imagePath": "assets/images/G001.webp",
+    "reason": "图案可以按对方的兴趣或共同回忆定制，体积小，能挂在钥匙或书包上，适合想送一份有个人特色、又方便日常使用的小礼物。",
+    "caution": "先确定具体是3D打印还是拼豆款，并核对尺寸、材质、颜色和挂扣结构；定制图案要清晰且有使用授权，制作周期也要留足。"
   },
   "G002": {
-    "imagePath": "assets/images/G002.webp"
+    "imagePath": "assets/images/G002.webp",
+    "reason": "适合平时喜欢听音乐、需要在宿舍、桌面或短途出行时播放音乐的人；体积通常较小，日常使用场景比较灵活。",
+    "caution": "磁吸和防水并非所有款式都具备，购买前核对防水等级、磁吸方式、续航和接口；没有明确防水标识时不要按可浸水产品使用。"
   },
   "G003": {
-    "imagePath": "assets/images/G003.webp"
+    "imagePath": "assets/images/G003.webp",
+    "reason": "拍摄后可以立即得到实体照片，适合喜欢记录旅行、聚会和日常瞬间的人，也能把共同经历变成可保存的纪念。",
+    "caution": "相机价格之外还要考虑相纸的持续开销；确认相机型号、相纸规格和耗材供应，并了解成像尺寸及闪光灯等功能是否符合使用习惯。"
   },
   "G004": {
-    "imagePath": "assets/images/G004.webp"
+    "imagePath": "assets/images/G004.webp",
+    "reason": "如果对方喜欢某个动画、电影或玩偶形象，角色周边更容易体现兴趣匹配；毛绒玩偶也适合作为陪伴和桌面摆设。",
+    "caution": "先确认对方喜欢的具体角色、尺寸和款式，并核对品牌授权、做工、填充材质及清洁方式；不要只凭图片判断大小或真伪。"
   },
   "G005": {
-    "imagePath": "assets/images/G005.webp"
+    "imagePath": "assets/images/G005.webp",
+    "reason": "手账本、手工皂或定制雕刻都带有手作属性，适合喜欢文具、手工或有纪念需求的人；选择具体品类后可以做得更贴合收礼人的兴趣。",
+    "caution": "这一条目包含不同商品，购买前必须先确定实际送的是手账本、手工皂还是雕刻品；分别核对纸张规格、香料成分或刻字内容，避免把不同商品的价格和图片混为一谈。"
   },
   "G006": {
-    "imagePath": "assets/images/G006.webp"
+    "imagePath": "assets/images/G006.webp",
+    "reason": "枕头、按摩仪和人体工学椅都偏向日常实用，适合确实有相关使用需求、且愿意接受功能型礼物的家人或朋友。",
+    "caution": "该条目包含三种差异很大的商品，价格和使用需求不能直接比较；先确定具体品类，再核对尺寸、适配性、功能和售后。按摩产品不应被当作医疗设备，椅子和枕头也需要考虑个人体型与偏好。"
   },
   "G007": {
-    "imagePath": "assets/images/G007.webp"
+    "imagePath": "assets/images/G007.webp",
+    "reason": "马克杯或随行杯能融入喝水、喝咖啡等日常习惯；如果对方喜欢咖啡或品牌周边，选择其偏好的系列和颜色会更有针对性。",
+    "caution": "先确认对方是否常用杯子，并核对容量、材质、杯盖密封性和清洗要求；不同系列的尺寸、保温能力及价格可能不同。"
   },
   "G008": {
-    "imagePath": "assets/images/G008.webp"
+    "imagePath": "assets/images/G008.webp",
+    "reason": "香薰适合喜欢布置房间、营造放松氛围的人，体积和预算通常比较灵活，也适合作为乔迁或日常小礼物。",
+    "caution": "香味偏好差异很大，先确认对方是否接受香氛；留意香料成分、扩香方式和使用空间。对香味敏感、有宠物或幼儿的家庭，应谨慎选择并查看安全说明。"
   },
   "G009": {
-    "imagePath": "assets/images/G009.webp"
+    "imagePath": "assets/images/G009.webp",
+    "reason": "适合经常使用对应视频平台、喜欢追剧或看电影的人；数字会员不占空间，使用门槛相对低。",
+    "caution": "先确认对方常用的平台、账号地区和现有会员状态，并核对会员时长、权益范围、自动续费及兑换方式；不要购买来路不明的共享账号。"
   },
   "G010": {
-    "imagePath": "assets/images/G010.webp"
+    "imagePath": "assets/images/G010.webp",
+    "reason": "适合有跑步、健身或日常运动记录习惯的人，可以把运动数据、时间和消息提醒集中在腕上查看。",
+    "caution": "先确认手机系统兼容、腕围佩戴感、续航和所需运动功能；不同型号的防水能力与数据准确度不同，运动记录不能替代医疗检测。"
   },
   "G011": {
-    "imagePath": "assets/images/G011.webp"
+    "imagePath": "assets/images/G011.webp",
+    "reason": "如果对方长期玩《王者荣耀》并明确喜欢某个英雄或皮肤，游戏内赠礼比泛泛选择周边更贴合其兴趣。",
+    "caution": "确认对方所在游戏区服、账号和皮肤是否支持赠送，并核对赠送条件、活动期限及实际价格；不要把账号密码交给第三方代充。"
   },
   "G012": {
-    "imagePath": "assets/images/G012.webp"
+    "imagePath": "assets/images/G012.webp",
+    "reason": "电动牙刷属于高频日用品，适合已经习惯使用电动牙刷、或明确想尝试的人；刷牙模式和续航可以按实际需求选择。",
+    "caution": "确认对方是否愿意使用电动牙刷，并核对刷头型号、替换成本、充电方式和售后；刷头属于个人卫生用品，不宜与他人共用。"
   },
   "G013": {
-    "imagePath": "assets/images/G013.webp"
+    "imagePath": "assets/images/G013.webp",
+    "reason": "适合喜欢音乐、宿舍休闲或户外小聚的人，便携音箱能让手机播放从个人聆听变成多人共享。",
+    "caution": "与磁吸防水小音响的定位可能接近，选购时应比较体积、音量、续航和连接方式；不要默认具备防水或磁吸功能，需以具体型号参数为准。"
   },
   "G014": {
-    "imagePath": "assets/images/G014.webp"
+    "imagePath": "assets/images/G014.webp",
+    "reason": "适合经常外出、手机电量消耗较快的人；磁吸式设计在兼容设备上可以减少插拔线材的麻烦。",
+    "caution": "重点核对手机是否支持相应磁吸或无线充电协议、手机壳是否影响吸附，以及容量、输出功率、发热和重量；不兼容的机型可能无法实现预期体验。"
   },
   "G015": {
-    "imagePath": "assets/images/G015.webp"
+    "imagePath": "assets/images/G015.webp",
+    "reason": "适合喜欢布置书桌、卧室或宿舍环境的人，柔和照明和氛围效果能改善空间观感；部分款式还提供调光或定时功能。",
+    "caution": "先区分氛围灯与真正用于阅读的台灯；核对亮度、色温、供电方式和智能家居兼容性。若作夜灯使用，应确认最低亮度和操作指示灯是否会影响睡眠。"
   },
   "G016": {
-    "imagePath": "assets/images/G016.webp"
+    "imagePath": "assets/images/G016.webp",
+    "reason": "适合喜欢拍照、做手账或制作纪念卡片的人，可以把手机里的照片和文字转成小尺寸实体素材。",
+    "caution": "热敏打印通常不等于彩色照片打印，先确认打印效果、纸张规格、耗材价格和手机App兼容性；热敏纸可能受高温、光照影响而褪色。"
   },
   "G017": {
-    "imagePath": "assets/images/G017.webp"
+    "imagePath": "assets/images/G017.webp",
+    "reason": "适合通勤、上课、网课或日常听音乐的人，使用场景较广，作为数码礼物也比较容易融入日常。",
+    "caution": "耳机佩戴舒适度因人而异，尽量确认耳塞尺寸、重量、续航、连接设备和退换政策；不要默认普通款具备主动降噪功能。"
   },
   "G018": {
-    "imagePath": "assets/images/G018.webp"
+    "imagePath": "assets/images/G018.webp",
+    "reason": "适合桌面上有多台电子设备、经常需要充电的人，可以集中整理线材，让桌面更整洁。",
+    "caution": "核对接口种类、各接口输出功率和多设备同时充电时的总功率，并确认是否需要另配充电器或线材；不要仅凭接口数量判断充电速度。"
   },
   "G019": {
-    "imagePath": "assets/images/G019.webp"
+    "imagePath": "assets/images/G019.webp",
+    "reason": "适合健身、上课、通勤或户外活动时随身补水的人；运动水杯强调便携，日常使用频率通常较高。",
+    "caution": "确认容量、杯口大小、密封性和清洗难度；保温保冷效果取决于具体结构和材质，不要仅凭“不锈钢”字样判断性能。"
   },
   "G020": {
-    "imagePath": "assets/images/G020.webp"
+    "imagePath": "assets/images/G020.webp",
+    "reason": "适合喜欢徒步、骑行或周末短途出游的人，可以集中收纳水杯、衣物和随身用品。",
+    "caution": "先按出行时长确认容量、背负舒适度、肩带和背部支撑；核对防泼水能力、收纳分区及是否适合对方身高体型，避免买得过大或过重。"
   },
   "G021": {
-    "imagePath": "assets/images/G021.webp"
+    "imagePath": "assets/images/G021.webp",
+    "reason": "适合有居家健身、瑜伽或拉伸习惯的人，弹力带轻便易收纳，可以辅助多种训练动作。",
+    "caution": "核对阻力等级、长度、材质和是否含乳胶；初次使用应确认动作方法及固定点是否牢靠，避免过度拉伸或突然回弹。"
   },
   "G022": {
-    "imagePath": "assets/images/G022.webp"
+    "imagePath": "assets/images/G022.webp",
+    "reason": "适合喜欢野餐、露营或公园休闲的人，可折叠收纳，适合多人共享户外时光。",
+    "caution": "先确认展开尺寸是否够用、折叠后的重量和收纳方式，并查看底层是否防潮、是否容易清洁；不要把普通野餐垫当作专业防水地垫。"
   },
   "G023": {
-    "imagePath": "assets/images/G023.webp"
+    "imagePath": "assets/images/G023.webp",
+    "reason": "适合露营、夜间户外活动或需要备用照明的人，充电式设计减少了频繁更换电池的麻烦。",
+    "caution": "核对亮度档位、续航、充电接口、电池容量和防水等级；实际续航会随亮度变化，不能只看宣传中的最长时长。"
   },
   "G024": {
-    "imagePath": "assets/images/G024.webp"
+    "imagePath": "assets/images/G024.webp",
+    "reason": "适合健身、游泳或旅行时携带，速干材质和套装形式方便收纳，也适合作为预算较低的实用礼物。",
+    "caution": "确认毛巾尺寸、材质、吸水性和套装件数；部分速干面料手感与普通棉毛巾不同，先考虑对方是否介意。"
   },
   "G025": {
-    "imagePath": "assets/images/G025.webp"
+    "imagePath": "assets/images/G025.webp",
+    "reason": "适合阅读量较大、经常通勤或希望减少纸质书携带负担的人；墨水屏阅读体验更接近纸面阅读。",
+    "caution": "价格相对较高，购买前核对屏幕尺寸、存储空间、支持格式、书城资源和文件传输方式；不同品牌的内容生态可能存在限制。"
   },
   "G026": {
-    "imagePath": "assets/images/G026.webp"
+    "imagePath": "assets/images/G026.webp",
+    "reason": "适合经常在通勤、学习或嘈杂环境中听音乐的人，降噪功能可以帮助降低部分持续环境噪声。",
+    "caution": "主动降噪效果因型号、佩戴密封性和噪声类型而异，不代表完全隔绝外界声音；核对设备兼容、耳塞尺寸、续航和通透模式，过马路时注意环境声。"
   },
   "G027": {
-    "imagePath": "assets/images/G027.webp"
+    "imagePath": "assets/images/G027.webp",
+    "reason": "适合经常在书桌阅读、写字或学习的人，台灯可以提供比环境照明更集中的桌面光线。",
+    "caution": "不要仅凭“护眼”宣传判断效果；核对照度、均匀度、色温、显色性及相关检测信息，并确认灯臂高度、照射范围和调节方式符合桌面需求。"
   },
   "G028": {
-    "imagePath": "assets/images/G028.webp"
+    "imagePath": "assets/images/G028.webp",
+    "reason": "适合喜欢动手拼装、收藏或把成品作为桌面摆设的人；拼搭过程本身也能成为休闲活动。",
+    "caution": "确认主题是否符合对方兴趣、年龄建议、零件数量和成品尺寸；小零件不适合低龄儿童，价格也会随系列和授权主题差异较大。"
   },
   "G029": {
-    "imagePath": "assets/images/G029.webp"
+    "imagePath": "assets/images/G029.webp",
+    "reason": "适合有固定朋友或室友聚会场景的人，桌游能提供共同参与的活动，比单纯赠送物品更强调互动。",
+    "caution": "先确认人数、语言版本、游戏时长和规则复杂度；不同桌游对人数要求不同，双人或小人数场景未必适用。"
   },
   "G030": {
-    "imagePath": "assets/images/G030.webp"
+    "imagePath": "assets/images/G030.webp",
+    "reason": "适合喜欢中国传统文化、博物馆文创或具有纪念意义小物的人；礼盒组合比单件文创更有整体感。",
+    "caution": "确认礼盒实际包含哪些物品、尺寸和材质，并核对是否为正规授权商品；展示图片可能只是组合示意，不要默认所有配件都包含。"
   },
   "G031": {
-    "imagePath": "assets/images/G031.webp"
+    "imagePath": "assets/images/G031.webp",
+    "reason": "适合有明确阅读兴趣、语言学习需求或喜欢收藏书籍的人；经典作品和双语版本可以兼顾阅读与学习。",
+    "caution": "先确认书目、语言版本、译者或出版社、阅读难度及对方是否已经拥有；不要只因“经典”或“双语”标签就默认适合所有读者。"
   },
   "G032": {
-    "imagePath": "assets/images/G032.webp"
+    "imagePath": "assets/images/G032.webp",
+    "reason": "适合冬季需要围巾或手套、且重视穿搭搭配的人；成套选择更容易形成协调的日常配饰。",
+    "caution": "确认围巾长度、手套尺码、材质成分和洗护方式；羊毛或混纺面料的触感、保暖性和价格差异较大，敏感肌应先确认材质。"
   },
   "G033": {
-    "imagePath": "assets/images/G033.webp"
+    "imagePath": "assets/images/G033.webp",
+    "reason": "适合冬季通勤、上课或户外活动时容易手冷的人，便携暖手宝能提供即时的暖手体验。",
+    "caution": "核对电池容量、温度档位、过热保护和充电方式，并查看产品安全信息；使用时避免长时间贴肤或覆盖充电，不要购买来源不明的电池产品。"
   },
   "G034": {
-    "imagePath": "assets/images/G034.webp"
+    "imagePath": "assets/images/G034.webp",
+    "reason": "适合平时会使用护手霜、喜欢尝试不同香味的人；礼盒形式便于分装携带，也适合作为节日或感谢礼物。",
+    "caution": "护肤品存在个人偏好和成分差异，先确认香味接受度、成分、保质期和规格；对方有明确过敏史或敏感肌时，不要盲目选择香味浓的组合。"
   },
   "G035": {
-    "imagePath": "assets/images/G035.webp"
+    "imagePath": "assets/images/G035.webp",
+    "reason": "适合愿意一起看展、听音乐会或看话剧的人；共同参与一场活动，能留下比普通物品更具体的回忆。",
+    "caution": "购买前确认具体场次、日期、城市、座位和入场规则，并核实退改及转赠政策；不要在无法确认对方时间时直接购买不可退票。"
   },
   "G036": {
-    "imagePath": "assets/images/G036.webp"
+    "imagePath": "assets/images/G036.webp",
+    "reason": "适合喜欢星空、氛围布置或卧室装饰的人，可以把普通房间变成更有主题感的休息空间。",
+    "caution": "核对投影清晰度、亮度、旋转方式、噪声和供电方式；墙面或天花板颜色、房间亮度会影响效果，不能只依赖商品宣传图。"
   },
   "G037": {
-    "imagePath": "assets/images/G037.webp"
+    "imagePath": "assets/images/G037.webp",
+    "reason": "适合喜欢香氛、柔和烛光和居家仪式感的人，适合小空间氛围布置或作为搭配礼物。",
+    "caution": "确认香味是否合适、蜡材和燃烧时长，并注意通风及明火安全；有宠物、幼儿或对香味敏感的人需谨慎，点燃后不可无人看管。"
   },
   "G038": {
-    "imagePath": "assets/images/G038.webp"
+    "imagePath": "assets/images/G038.webp",
+    "reason": "适合喜欢植物、愿意照料绿植的人，小型盆栽能为书桌或办公空间增加自然感。",
+    "caution": "先确认摆放位置的光照、通风和养护条件，并核对植物品种及对宠物是否安全；如果对方经常出差或不方便照料，可能不适合送活体植物。"
   },
   "G039": {
-    "imagePath": "assets/images/G039.webp"
+    "imagePath": "assets/images/G039.webp",
+    "reason": "适合平时喝咖啡、希望在家快速制作咖啡的人，胶囊式操作相对简单，也能增加日常生活的仪式感。",
+    "caution": "购买前核对机器适配的胶囊规格、胶囊单价和持续耗材成本，并确认清洁方式、台面空间和电源条件；不同品牌胶囊未必通用。"
   },
   "G040": {
-    "imagePath": "assets/images/G040.webp"
+    "imagePath": "assets/images/G040.webp",
+    "reason": "适合长时间伏案学习或办公、且有腰靠使用需求的人；属于能融入日常座椅的实用型礼物。",
+    "caution": "先确认椅背尺寸、腰靠形状、固定方式和软硬度是否适配；支撑感因人而异，不应宣传为治疗腰背疾病的产品。"
   },
   "G041": {
-    "imagePath": "assets/images/G041.webp"
+    "imagePath": "assets/images/G041.webp",
+    "reason": "适合上课、工作或出行时习惯带热饮的人；选择对方喜欢的颜色和容量，能让日常使用更有心意。",
+    "caution": "核对容量、密封性、保温时长、杯口和清洗方式；与运动水杯不同，重点应放在日常携带和饮用习惯，避免买到对方已有的相似款。"
   },
   "G042": {
-    "imagePath": "assets/images/G042.webp"
+    "imagePath": "assets/images/G042.webp",
+    "reason": "如果收礼人养猫，猫爬架能为猫咪提供攀爬、休息和玩耍空间，也能丰富宠物的居家环境。",
+    "caution": "只适合确实养猫且家中有摆放空间的人；确认猫咪体型、产品尺寸、底座稳定性、承重和安装方式，并检查材料是否容易清洁。"
   },
   "G043": {
-    "imagePath": "assets/images/G043.webp"
+    "imagePath": "assets/images/G043.webp",
+    "reason": "适合有饮茶习惯、愿意尝试不同产地风味的家人或长辈；选择家乡或当地特色茶叶，也能带出地域和文化意义。",
+    "caution": "先了解对方喜欢的茶类、浓淡和饮用习惯，并核对产地、等级、净含量、生产日期和储存方式；没有饮茶习惯的人未必会常用。"
   },
   "G044": {
-    "imagePath": "assets/images/G044.webp"
+    "imagePath": "assets/images/G044.webp",
+    "reason": "礼盒形式比较正式，适合在节日或探望时表达心意；如果对方本来就喜欢相关食品，可以作为食品类礼物考虑。",
+    "caution": "核对配料表、实际成分、净含量、保质期、储存条件和正规来源，并留意过敏原及糖分；不要将燕窝宣传为具有确定的治疗、养颜或滋补功效。"
   },
   "G045": {
-    "imagePath": "assets/images/G045.webp"
+    "imagePath": "assets/images/G045.webp",
+    "reason": "适合明确喜欢巧克力和酒香风味的成年人，口味比普通巧克力更有辨识度，适合生日或纪念日等场合。",
+    "caution": "先核对是否含酒精及具体含量、配料和过敏原；不适合未成年人、孕期人群或主动避免酒精的人，也要确认对方是否喜欢酒心口味。"
   },
   "G046": {
-    "imagePath": "assets/images/G046.webp"
+    "imagePath": "assets/images/G046.webp",
+    "reason": "固定面额礼品卡让收礼人自行选择饮品，适合经常购买咖啡、且使用门店或平台覆盖范围合适的人。",
+    "caution": "确认卡券面额、实际售价、有效期、适用门店、兑换方式和是否可叠加优惠；对方不喝咖啡或所在地区无法使用时，不建议选择。"
   },
   "G047": {
-    "imagePath": "assets/images/G047.webp"
+    "imagePath": "assets/images/G047.webp",
+    "reason": "适合喜欢抹茶风味、愿意尝试不同零食的人；组合装能一次体验多种口味，也方便分享。",
+    "caution": "先确认对方是否喜欢抹茶，并查看实际商品清单、配料、糖分、咖啡因及过敏原；组合内容和数量可能因商家而不同，注意保质期。"
   },
   "G048": {
-    "imagePath": "assets/images/G048.webp"
+    "imagePath": "assets/images/G048.webp",
+    "reason": "适合愿意拍照、希望和朋友或伴侣留下共同纪念的人；造型、拍摄和精修通常能形成一套完整体验。",
+    "caution": "先确认拍摄城市、门店、预约时间、服装造型、精修张数、底片交付和额外收费；如果对方不喜欢面对镜头或时间难协调，不宜勉强安排。"
   },
   "G049": {
-    "imagePath": "assets/images/G049.webp"
+    "imagePath": "assets/images/G049.webp",
+    "reason": "适合喜欢手作、陶艺或希望一起体验新活动的人；从制作到烧制成品的过程具有参与感，完成后还能留下亲手制作的作品。",
+    "caution": "核对门店地址、预约规则、体验时长、材料费用、烧制周期及成品领取或邮寄方式；衣物可能沾染泥料，需确认是否包含额外服务费。"
   },
   "G050": {
     "imagePath": "assets/images/G050.webp",
-    "reason": "用照片串联共同经历，适合重视纪念意义的收礼人。",
-    "caution": "定制前确认图片清晰度、隐私授权和制作周期；参考价可能变化。"
+    "reason": "可以把照片和文字整理成一本实体相册，适合记录旅行、毕业、生日或共同经历，纪念意义比较明确。",
+    "caution": "定制前确认照片分辨率、排版校样、页数、纸张、成品尺寸和制作周期；注意照片中他人的隐私授权，参考价格会随款式和页数变化。"
   },
   "G051": {
-    "imagePath": "assets/images/G051.webp"
+    "imagePath": "assets/images/G051.webp",
+    "reason": "适合喜欢绘画或想尝试艺术体验的人；画室提供画材和指导，零基础也能完成作品，成品可以留作纪念。",
+    "caution": "先确认课程地点、时长、是否需要预约，以及画材、装框和成品带走是否包含在价格内；不同课程主题和教学方式差异较大。"
   },
   "G052": {
-    "imagePath": "assets/images/G052.webp"
+    "imagePath": "assets/images/G052.webp",
+    "reason": "适合喜欢银饰、手作或纪念日定制的人，可以亲自参与敲打、打磨和刻字，成品具有个人参与感。",
+    "caution": "确认体验价格是否包含银料、工费、刻字和成品重量，并核对金属材质及成色说明；对金属敏感的人应先确认具体合金成分。"
   },
   "G053": {
-    "imagePath": "assets/images/G053.webp"
+    "imagePath": "assets/images/G053.webp",
+    "reason": "适合喜欢香氛和手作体验的人，可以自行选择香调、装饰和外观，制作过程本身也适合作为共同活动。",
+    "caution": "确认课程时长、门店、材料是否全包、成品凝固或领取时间；香味选择需考虑对方偏好和敏感情况，避免只按宣传图片判断成品大小。"
   },
   "G054": {
-    "imagePath": "assets/images/G054.webp"
+    "imagePath": "assets/images/G054.webp",
+    "reason": "把语音、歌单、照片和寄语组合成专属纪念物，适合重视共同回忆、喜欢音乐或声音纪念的朋友和伴侣。",
+    "caution": "先确认成品是真正可播放的唱片还是装饰品、播放设备是否另需购买、音频时长和音质限制；录入他人声音或音乐前应取得同意，并留足制作时间。"
   },
   "G055": {
-    "imagePath": "assets/images/G055.webp"
+    "imagePath": "assets/images/G055.webp",
+    "reason": "适合喜欢密室、剧本杀或沉浸式互动的朋友，可以一起完成任务和体验剧情，适合生日或聚会。",
+    "caution": "确认具体门店、主题内容、恐怖程度、难度、年龄要求、有效期和预约规则；部分项目有最低人数要求，双人券不代表所有场次都能两人参加。"
   },
   "G056": {
-    "imagePath": "assets/images/G056.webp"
+    "imagePath": "assets/images/G056.webp",
+    "reason": "将干花、压花和照片结合，兼具装饰与纪念意义，适合喜欢植物、文艺风格或个性化家居摆设的人。",
+    "caution": "确认相框尺寸、花材是否天然、照片排版、定制范围和包装运输方式；天然花材的颜色和形态可能存在差异，长期日晒也可能影响观感。"
   },
   "G057": {
-    "imagePath": "assets/images/G057.webp"
+    "imagePath": "assets/images/G057.webp",
+    "reason": "适合喜欢烘焙、甜品或希望一起动手的人；亲手制作蛋糕或曲奇，完成后还能分享成品。",
+    "caution": "先确认门店、预约时间、体验时长、成品尺寸、包装和是否有额外费用；提前询问食材及过敏原，不适合无法到店或不方便食用甜品的人。"
   },
   "G058": {
-    "imagePath": "assets/images/G058.webp"
+    "imagePath": "assets/images/G058.webp",
+    "reason": "把诗句和日历结合，适合喜欢文学、文创或日常小仪式的人；每天翻阅都能获得一点轻量的陪伴感。",
+    "caution": "确认日历对应年份、起始月份、尺寸、语言和诗歌风格；日历具有明显时效性，避免购买即将过期或年份不匹配的版本。"
   },
   "G059": {
-    "imagePath": "assets/images/G059.webp"
+    "imagePath": "assets/images/G059.webp",
+    "reason": "适合喜欢毛绒潮玩、角色收藏或互动玩具的人，外观和互动设定能增加日常陪伴感。",
+    "caution": "盲盒款式通常具有随机性，可能重复；购买前确认具体系列、手机互动所需App及设备兼容性、供电方式和安全信息，不要为了追隐藏款超出预算。"
   }
 }
