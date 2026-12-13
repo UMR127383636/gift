@@ -264,3 +264,12 @@ h1,h2,h3{font-weight:600;letter-spacing:.015em}
 .grid>.gift-card:hover .gift-image img {
   transform:none !important;
 }
+
+
+/* 实用标签：突出商品原始标签中明确标注为“实用”的礼物。 */
+.grid .tags .tag-practical {
+  background: #f8ece6;
+  border-color: #e5c8b9;
+  color: #87513f;
+  font-weight: 650;
+}
