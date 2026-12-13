@@ -61,3 +61,60 @@
 
 /* 商品原图完整展示，避免首页拼贴放大裁切导致细节模糊。 */
 .keepsakes div{background:#fff}.keepsakes img{image-rendering:auto}
+
+/* 首页推荐卡片：统一高度，按钮底部对齐 */
+[data-page="home"] .discover-section .grid {
+  align-items: stretch;
+}
+
+[data-page="home"] .discover-section .grid > .gift-card {
+  display: flex;
+  flex-direction: column;
+  grid-row: auto;
+  grid-template-rows: none;
+  align-self: stretch;
+}
+
+[data-page="home"] .discover-section .grid > .gift-card > .gift-body {
+  display: flex;
+  flex-direction: column;
+  grid-row: auto;
+  grid-template-rows: none;
+  flex: 1;
+}
+
+[data-page="home"] .discover-section .grid > .gift-card > .gift-body > [data-add-gift] {
+  margin-top: auto;
+  align-self: stretch;
+}
+/* 首页预算快捷入口 */
+[data-page="home"] .home-budget {
+  margin-top: 20px;
+  padding: 20px 24px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+
+[data-page="home"] .home-budget h3 {
+  margin-bottom: 14px;
+  font-size: 16px;
+}
+
+[data-page="home"] .home-budget-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+[data-page="home"] .home-budget-options a {
+  padding: 9px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+}
+
+[data-page="home"] .home-budget-options a:hover {
+  background: var(--ink);
+  color: var(--surface);
+}
