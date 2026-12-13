@@ -432,3 +432,13 @@
   max-height:100%;
   padding:0 !important;
 }
+
+/* 筛选文字可读性：挑礼物与搜索结果共用。 */
+:is([data-page="browse"],[data-page="search"]) .discover-side .discover-side-heading h2{font-size:21px;line-height:1.4}
+:is([data-page="browse"],[data-page="search"]) .discover-side .discover-filter summary{font-size:17px;line-height:1.5;padding-block:10px}
+:is([data-page="browse"],[data-page="search"]) .discover-side .discover-filter summary span{font-size:13px}
+:is([data-page="browse"],[data-page="search"]) .discover-side .discover-options label{font-size:16px;line-height:1.5;min-height:38px;gap:10px}
+:is([data-page="browse"],[data-page="search"]) .discover-side .discover-options label input{width:18px;height:18px}
+:is([data-page="browse"],[data-page="search"]) .discover-side .discover-clear{font-size:14px}
+:is([data-page="browse"],[data-page="search"]) .discover-side .discover-match{font-size:14px}
+:is([data-page="browse"],[data-page="search"]) .discover-side .discover-apply{font-size:16px;min-height:46px}

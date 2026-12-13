@@ -1,4 +1,4 @@
-@import url("./discovery.css");
+@import url("./discovery.css?v=20261213-filter-v2");
 
 /* V3.3 搜索页专属排版，保留现有查询、匹配、排序和候选逻辑。 */
 [data-page="search"] .discover-page-heading{margin-bottom:22px}
@@ -172,3 +172,10 @@
   }
 }
 
+
+/* 排序下拉框：显式设置展开后的 option 字体，避免系统默认小字号。 */
+[data-page="search"] .search-results-section .discover-result-head label{font-size:16px}
+[data-page="search"] .search-results-section .discover-result-head select.input{font-family:var(--font);font-size:18px;line-height:1.5;width:260px;min-width:220px;min-height:52px;padding:10px 34px 10px 14px;color:var(--ink)}
+[data-page="search"] .search-results-section .discover-result-head select.input option{font-family:var(--font);font-size:18px;font-weight:400;color:var(--ink);background:var(--surface)}
+[data-page="search"] .search-selected>strong,[data-page="search"] .search-selected .discover-chip,[data-page="search"] .search-clear-all{font-size:14px}
+@media(max-width:520px){[data-page="search"] .search-results-section .discover-result-head select.input{width:100%;min-width:0}}
