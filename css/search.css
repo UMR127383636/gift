@@ -179,3 +179,20 @@
 [data-page="search"] .search-results-section .discover-result-head select.input option{font-family:var(--font);font-size:18px;font-weight:400;color:var(--ink);background:var(--surface)}
 [data-page="search"] .search-selected>strong,[data-page="search"] .search-selected .discover-chip,[data-page="search"] .search-clear-all{font-size:14px}
 @media(max-width:520px){[data-page="search"] .search-results-section .discover-result-head select.input{width:100%;min-width:0}}
+
+/* 网页自绘排序菜单：不受操作系统原生下拉选项字号影响。 */
+.search-sort{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:600;max-width:100%;min-width:0}
+.search-sort-menu{position:relative;width:260px;max-width:100%;min-width:0}
+.search-sort-menu>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;cursor:pointer;min-height:52px;padding:10px 15px;background:var(--surface);color:var(--ink);border:1px solid #bcaeb9;border-radius:9px;font:500 17px/1.5 var(--font)}
+.search-sort-menu>summary::-webkit-details-marker{display:none}
+.search-sort-menu>summary::marker{content:""}
+.search-sort-arrow{width:10px;height:10px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 3px 4px;flex:none}
+.search-sort-menu[open] .search-sort-arrow{transform:rotate(225deg);margin-bottom:-4px}
+.search-sort-options{position:absolute;top:calc(100% + 6px);right:0;left:0;z-index:30;padding:5px;display:grid;gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:9px;box-shadow:0 8px 24px #3027351f}
+.search-sort-menu:not([open]) .search-sort-options{display:none}
+.search-sort-options>button{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:46px;padding:10px 12px;text-align:left;border:0;border-radius:5px;background:transparent;color:var(--ink);font:400 17px/1.5 var(--font);cursor:pointer}
+.search-sort-options>button:hover,.search-sort-options>button:focus-visible{background:var(--subtle)}
+.search-sort-options>button[aria-pressed="true"]{background:var(--tint);font-weight:600}
+.search-sort-options .sort-check{visibility:hidden;flex:none}
+.search-sort-options>button[aria-pressed="true"] .sort-check{visibility:visible}
+@media(max-width:520px){.search-sort{width:100%;align-items:stretch;flex-direction:column;gap:6px}.search-sort-menu{width:100%}}

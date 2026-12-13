@@ -3,9 +3,15 @@ import {getGifts,getTaxonomy} from '../data.js';
 import {params,url} from '../routes.js';
 import {readQuery,filterPanel,formQuery,searchBox,chips,filterGifts,sortGifts,partialBudget,updateFilterCounts} from '../discovery.js';
 
+const sortOptions=[['','默认顺序'],['price','价格下限从低到高'],['practicality','实用标签优先']];
+function sortMarkup(value){
+    const title=sortOptions.find(([v])=>v===value)?.[1]??sortOptions[0][1];
+    return '<div class="search-sort" data-block="1.2-C02"><span id="sort-label">排序</span><details class="search-sort-menu"><summary aria-labelledby="sort-label sort-current"><span id="sort-current">'+esc(title)+'</span><span class="search-sort-arrow" aria-hidden="true"></span></summary><div class="search-sort-options" role="group" aria-labelledby="sort-label">'+sortOptions.map(([v,l])=>'<button type="button" data-sort-value="'+esc(v)+'" aria-pressed="'+(v===value)+'"><span>'+esc(l)+'</span><span class="sort-check" aria-hidden="true">✓</span></button>').join('')+'</div></details><input type="hidden" name="sort" value="'+esc(value)+'"></div>';
+}
+
 export async function init(){
     const [all,t]=await Promise.all([getGifts(),getTaxonomy()]),initial=readQuery(params(),t),root=$('#page-content');
-    root.innerHTML='<div class="discover-page-heading"><nav class="discover-crumb" aria-label="当前位置"><a href="index.html">首页</a> / <a href="browse.html">挑礼物</a> / <span aria-current="page">搜索与筛选结果</span></nav><p class="discover-kicker">YOUR SEARCH</p><h1>搜索与筛选结果</h1></div><form class="discover-layout search-layout" id="discovery-form"><section class="discover-panel search-query-panel"><h2>搜索礼物</h2>'+searchBox(initial.q)+'</section>'+filterPanel(t,initial,{category:true})+'<div class="discover-main search-results-main"><section class="search-results-section" data-block="1.2-C01"><div class="discover-result-head"><div><h2 aria-live="polite">匹配礼物 <span id="match-count">0</span> 件</h2><p>根据当前关键词与筛选条件展示</p></div><label data-block="1.2-C02">排序 <select name="sort" class="input"><option value="" '+(!initial.sort?'selected':'')+'>默认顺序</option><option value="price" '+(initial.sort==='price'?'selected':'')+'>价格下限从低到高</option><option value="practicality" '+(initial.sort==='practicality'?'selected':'')+'>实用标签优先</option></select></label></div><div class="discover-selected search-selected" id="selected-conditions"></div><p class="discover-sort-note" id="sort-note" hidden></p><div id="result-cards"></div></section></div></form>';
+    root.innerHTML='<div class="discover-page-heading"><nav class="discover-crumb" aria-label="当前位置"><a href="index.html">首页</a> / <a href="browse.html">挑礼物</a> / <span aria-current="page">搜索与筛选结果</span></nav><p class="discover-kicker">YOUR SEARCH</p><h1>搜索与筛选结果</h1></div><form class="discover-layout search-layout" id="discovery-form"><section class="discover-panel search-query-panel"><h2>搜索礼物</h2>'+searchBox(initial.q)+'</section>'+filterPanel(t,initial,{category:true})+'<div class="discover-main search-results-main"><section class="search-results-section" data-block="1.2-C01"><div class="discover-result-head"><div><h2 aria-live="polite">匹配礼物 <span id="match-count">0</span> 件</h2><p>根据当前关键词与筛选条件展示</p></div>'+sortMarkup(initial.sort)+'</div><div class="discover-selected search-selected" id="selected-conditions"></div><p class="discover-sort-note" id="sort-note" hidden></p><div id="result-cards"></div></section></div></form>';
     const form=$('#discovery-form'),results=$('#result-cards');
     function render(q,{record=false,animate=false}={}){
         const matched=filterGifts(all,q,t),sorted=sortGifts(matched,q.sort),selected=chips(t,q),b=t.budgets.find(x=>x.id===q.budget),back=url('search',q);
@@ -18,6 +24,20 @@ export async function init(){
         if(animate&&results.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)results.animate([{opacity:.65,transform:'translateY(3px)'},{opacity:1,transform:'none'}],{duration:180,easing:'ease-out'});
     }
     function apply(){render(formQuery(form,t),{record:true,animate:true});}
+    const sortMenu=form.querySelector('.search-sort-menu'),sortTrigger=sortMenu.querySelector('summary'),sortInput=form.elements.namedItem('sort');
+    sortMenu.addEventListener('click',e=>{
+        const option=e.target.closest('button[data-sort-value]');
+        if(!option)return;
+        const value=option.dataset.sortValue;
+        if(!sortOptions.some(([v])=>v===value))return;
+        sortInput.value=value;
+        $('#sort-current').textContent=sortOptions.find(([v])=>v===value)[1];
+        sortMenu.querySelectorAll('button[data-sort-value]').forEach(b=>b.setAttribute('aria-pressed',String(b===option)));
+        sortMenu.open=false;sortTrigger.focus();apply();
+    });
+    document.addEventListener('click',e=>{if(sortMenu.open&&!sortMenu.contains(e.target))sortMenu.open=false;});
+    sortMenu.addEventListener('keydown',e=>{if(e.key==='Escape'&&sortMenu.open){e.preventDefault();sortMenu.open=false;sortTrigger.focus();}});
+    sortMenu.addEventListener('focusout',e=>{if(e.relatedTarget&&!sortMenu.contains(e.relatedTarget))sortMenu.open=false;});
     form.onsubmit=e=>{e.preventDefault();apply();};
     form.onchange=e=>{if(e.target.name==='sort'||e.target.closest('.discover-filter'))apply();};
     // 历史导航恢复筛选条件；结果更新不重新加载页面。
