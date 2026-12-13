@@ -115,3 +115,60 @@
   padding:0 !important;
   image-rendering:auto;
 }
+
+/* V4.1 搜索页控件尺寸优化：提升搜索输入框与排序选择器的可见性和易用性。 */
+[data-page="search"] .search-query-panel .discover-search .input{
+  min-height:56px;
+  padding:14px 16px 14px 44px;
+  font-size:16px;
+}
+[data-page="search"] .search-query-panel .discover-search .btn{
+  min-height:56px;
+  min-width:108px;
+  padding-inline:20px;
+  font-size:15px;
+}
+[data-page="search"] .search-results-section .discover-result-head label{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:14px;
+  font-weight:600;
+}
+[data-page="search"] .search-results-section .discover-result-head select{
+  width:240px;
+  min-width:220px;
+  min-height:50px;
+  padding:11px 42px 11px 14px;
+  border:1px solid #bcaeb9;
+  border-radius:10px;
+  background-color:var(--surface);
+  color:var(--text);
+  font-size:15px;
+  line-height:1.4;
+}
+[data-page="search"] .search-results-section .discover-result-head select:focus-visible{
+  outline:2px solid var(--primary);
+  outline-offset:2px;
+}
+@media(max-width:520px){
+  [data-page="search"] .search-query-panel .discover-search{
+    align-items:stretch;
+  }
+  [data-page="search"] .search-query-panel .discover-search .input{
+    min-height:52px;
+    font-size:16px;
+  }
+  [data-page="search"] .search-results-section .discover-result-head label{
+    width:100%;
+    align-items:stretch;
+    flex-direction:column;
+    gap:6px;
+  }
+  [data-page="search"] .search-results-section .discover-result-head select{
+    width:100%;
+    min-width:0;
+    min-height:50px;
+  }
+}
+
