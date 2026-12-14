@@ -6,3 +6,7 @@
 [data-page="compare"] .ix-page .ix-table{width:100%;min-width:calc(132px + var(--ix-count,2)*200px);table-layout:fixed}
 [data-page="compare"] .ix-page .ix-table .ix-project-col{width:132px}
 @media(max-width:760px){[data-page="compare"] .ix-page .ix-table{min-width:calc(100px + var(--ix-count,2)*170px)}[data-page="compare"] .ix-page .ix-table .ix-project-col{width:100px}}
+
+[data-page="compare"] .ix-page .ix-remove-comparison{display:block;margin:6px auto 0;font-size:13px;color:var(--accent);min-height:34px}
+[data-page="compare"] .ix-page .ix-remove-comparison:disabled{opacity:.45;cursor:not-allowed}
+[data-page="compare"] .ix-page .ix-table .ix-project-head,[data-page="compare"] .ix-page .ix-table tbody th{position:sticky;left:0;z-index:2;background:var(--surface);box-shadow:2px 0 0 var(--line)}

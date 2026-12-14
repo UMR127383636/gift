@@ -273,3 +273,7 @@ h1,h2,h3{font-weight:600;letter-spacing:.015em}
   color: #87513f;
   font-weight: 650;
 }
+
+[data-add-gift].is-saved-gift{background:var(--mint);color:var(--ink);border-color:#a7b8a9}
+[data-add-gift].is-saved-gift::before{content:'✓';font-size:17px}
+[data-add-gift].is-saved-gift:hover{background:#e4ece1;color:var(--ink)}

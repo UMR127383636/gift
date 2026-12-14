@@ -1,1 +1,5 @@
 @import url("./interaction.css");
+
+.ix-post-expand summary{cursor:pointer;color:var(--accent);font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:5px 0}
+.ix-post-expand p{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.7;margin-top:7px}
+.ix-post-body{min-width:0}.ix-post-foot{margin-top:auto}

@@ -2,6 +2,7 @@ import {$,esc,renderGiftCard} from '../common.js';
 import {getGifts,getTaxonomy} from '../data.js';
 import {url} from '../routes.js';
 import {searchBox,budgetLabel} from '../discovery.js';
+import {getRecentIds,clearRecent} from '../recent.js';
 const quickDecor={"recipient":["<svg class=\"quick-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"9\" cy=\"8\" r=\"3\"/><path d=\"M3 20v-2a6 6 0 0 1 12 0v2M17 5a3 3 0 0 1 0 6M21 20v-2a6 6 0 0 0-4-5.6\"/></svg>","为谁挑选"],"occasion":["<svg class=\"quick-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M7 3v4M17 3v4M3 10h18M8 15h2M14 15h2\"/></svg>","为什么时刻"],"tags":["<svg class=\"quick-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 2 14.6 9.4 22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6z\"/></svg>","从喜好出发"]};
 function quickRow([key,label,values],t,index){
     const [icon,description]=quickDecor[key];
@@ -10,6 +11,7 @@ function quickRow([key,label,values],t,index){
 export async function init(){
     const [g,t]=await Promise.all([getGifts(),getTaxonomy()]);
     const quick=[['recipient','按送礼对象',['朋友','同学','恋人/伴侣','家人/亲戚','老师/长辈','同事','室友']],['occasion','按送礼场合',['生日','纪念日','节日','毕业','乔迁','感谢']],['tags','按 TA 的兴趣',['摄影','咖啡','阅读','音乐','运动','旅行','手作','宠物','美食体验','手游','护肤','数码']]];
+    const recent=getRecentIds().map(id=>g.find(x=>x.id===id)).filter(Boolean);
     const featured=['G050','G054','G056','G052'].map(id=>g.find(x=>x.id===id)).filter(Boolean);
     const photos=['G003','G028','G048'].map(id=>g.find(x=>x.id===id)).filter(x=>x?.imagePath);
     $('#page-content').innerHTML=`
@@ -51,5 +53,7 @@ export async function init(){
       <section class="section discover-section" data-block="0.0-C02">
         <div class="discover-section-head"><h2>小众灵感推荐</h2><a class="discover-text-link" href="browse.html">浏览全部分类 →</a></div>
         <div class="grid">${featured.map(x=>renderGiftCard(x,{returnTo:'index.html'})).join('')}</div>
+        ${recent.length?'<div class="recent-gifts" id="recent-gifts"><div class="discover-section-head"><h2>最近浏览</h2><button type="button" class="btn-text" id="clear-recent">清除记录</button></div><div class="grid">'+recent.map(x=>renderGiftCard(x,{returnTo:'index.html'})).join('')+'</div></div>':''}
       </section>`;
+    $('#clear-recent')?.addEventListener('click',()=>{if(clearRecent())$('#recent-gifts')?.remove();});
 }

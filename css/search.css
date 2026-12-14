@@ -196,3 +196,6 @@
 .search-sort-options .sort-check{visibility:hidden;flex:none}
 .search-sort-options>button[aria-pressed="true"] .sort-check{visibility:visible}
 @media(max-width:520px){.search-sort{width:100%;align-items:stretch;flex-direction:column;gap:6px}.search-sort-menu{width:100%}}
+
+.gift-match-note{display:grid;gap:3px;padding:8px 10px;border-radius:6px;background:var(--subtle);font-size:12px;line-height:1.5;color:var(--muted)}
+.gift-match-note strong{color:var(--accent);font-weight:600}
