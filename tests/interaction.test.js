@@ -8,13 +8,16 @@ import {filterPosts,hotScore} from '../js/post-query.js';
 const memory=new Map();
 globalThis.localStorage={getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,v)};
 globalThis.fetch=async u=>({ok:true,json:async()=>JSON.parse(await readFile(u,'utf8'))});
-test('清单去重、满额、撤销及勾选',async()=>{
+test('收藏和对比不限4件、去重、撤销及勾选',async()=>{
     const l=createList('测试对象','生日');assert.throws(()=>createList('测试对象','生日'));assert.equal(renameList(l.id,'毕业').name,'毕业');
-    for(const id of ['G001','G002','G003','G004'])assert.equal((await addToWishlist(l.id,id)).ok,true);
-    assert.equal((await addToWishlist(l.id,'G001')).code,'DUPLICATE');assert.equal((await addToWishlist(l.id,'G005')).code,'FULL');
-    setSelected(l.id,['G001','G002','G999']);assert.equal(canCompare(l.id),true);removeGift(l.id,'G002');assert.equal(canCompare(l.id),false);
-    assert.equal((await restoreGift(l.id,'G002',1,true)).ok,true);assert.deepEqual(getList(l.id).giftIds,['G001','G002','G003','G004']);assert.equal(canCompare(l.id),true);
-    removeGift(l.id,'G002');await addToWishlist(l.id,'G005');assert.equal((await restoreGift(l.id,'G002',1,true)).code,'FULL');
+    const ids=Array.from({length:59},(_,i)=>'G'+String(i+1).padStart(3,'0'));
+    for(const id of ids)assert.equal((await addToWishlist(l.id,id)).ok,true);
+    assert.equal(getList(l.id).giftIds.length,59);assert.equal((await addToWishlist(l.id,'G001')).code,'DUPLICATE');assert.equal((await addToWishlist(l.id,'G999')).code,'UNKNOWN_GIFT');
+    setSelected(l.id,['G001','G999']);assert.equal(canCompare(l.id),false);
+    for(const n of [2,4,5,59]){setSelected(l.id,ids.slice(0,n));assert.equal(canCompare(l.id),true);assert.equal(getList(l.id).selectedIds.length,n);}
+    removeGift(l.id,'G002');assert.equal(getList(l.id).selectedIds.length,58);
+    assert.equal((await restoreGift(l.id,'G002',1,true)).ok,true);assert.deepEqual(getList(l.id).giftIds,ids);assert.equal(getList(l.id).selectedIds.length,59);
+    setSelected(l.id,[]);assert.equal(canCompare(l.id),false);
 });
 test('评分校验、关联与汇总',async()=>{
     const scores={practicality:4,thoughtfulness:5,value:3};assert.equal(getFeedbackSummary('G050'),null);

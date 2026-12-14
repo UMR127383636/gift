@@ -14,3 +14,5 @@
 data/gifts.json 已导入作业二的59条礼物及全部25个元数据字段，taxonomy.json 已导入分类及受控词表。原有来源、图片和分类核验状态保持不变；补充字段和图片路径见 data/gift-extra.json，59 张图片位于 assets/images。投稿、反馈、点赞和候选清单使用 localStorage，仅本浏览器可见，并非真实多人共享服务。
 
 建议分支 feature/discovery（A）和 feature/interaction（B）。样式集中于 css/theme.css 和 css/common.css，各页面 CSS 仅调整本页布局。
+## 候选清单与对比（最新版本）
+每份清单收藏数量不限（同一礼物不重复保存）。至少勾选2件即可并排对比，不设4件上限；宽表可横向滚动。点击清单图片、名称或“查看详情”进入礼物详情，再查看或发布收礼反馈，返回时保留原清单及勾选。

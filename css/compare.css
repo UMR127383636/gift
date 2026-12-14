@@ -1,1 +1,8 @@
 @import url("./interaction.css");
+
+/* 允许任意数量的候选并排比较，保证每列可读。 */
+[data-page="compare"] .ix-panel{min-width:0}
+[data-page="compare"] .ix-table-scroll{min-width:0;max-width:100%;overflow-x:auto}
+[data-page="compare"] .ix-page .ix-table{width:100%;min-width:calc(132px + var(--ix-count,2)*200px);table-layout:fixed}
+[data-page="compare"] .ix-page .ix-table .ix-project-col{width:132px}
+@media(max-width:760px){[data-page="compare"] .ix-page .ix-table{min-width:calc(100px + var(--ix-count,2)*170px)}[data-page="compare"] .ix-page .ix-table .ix-project-col{width:100px}}

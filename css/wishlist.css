@@ -1,1 +1,9 @@
 @import url("./interaction.css");
+
+/* 收藏数量与对比分离；明确详情入口。 */
+.ix-wishlist-selection,.ix-wishlist-row-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}
+.ix-wishlist-selection .btn{min-height:36px;padding:6px 10px;font-size:13px}
+.ix-wishlist-thumb-link{display:block;justify-self:start;border-radius:6px}
+.ix-wishlist-row-actions .ix-view-detail{min-height:36px;padding:6px 11px;white-space:nowrap;font-size:14px}
+[data-page="wishlist"] .ix-compare-action{position:sticky;bottom:10px;z-index:5;box-shadow:0 4px 18px #30273514}
+@media(max-width:1000px){.ix-wishlist-row-actions{justify-content:flex-start}}
