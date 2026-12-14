@@ -14,3 +14,5 @@
 .ix-wishlist-tools p{grid-column:1/-1}.ix-page .ix-gift-row[hidden],#wishlist-no-match[hidden]{display:none!important}
 .ix-wishlist-row-actions .ix-view-detail{border-color:var(--line);background:var(--surface)}
 @media(max-width:600px){.ix-wishlist-tools{grid-template-columns:1fr}}
+
+.ix-wishlist-row-actions .ix-share-experience{font-size:13px;color:var(--accent);text-decoration:underline;text-underline-offset:2px;min-height:32px;display:inline-flex;align-items:center}.ix-wishlist-row-actions{column-gap:8px;row-gap:4px}

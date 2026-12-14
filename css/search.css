@@ -199,3 +199,8 @@
 
 .gift-match-note{display:grid;gap:3px;padding:8px 10px;border-radius:6px;background:var(--subtle);font-size:12px;line-height:1.5;color:var(--muted)}
 .gift-match-note strong{color:var(--accent);font-weight:600}
+
+/* 搜索卡片有可选匹配说明及双操作入口，保持独立布局避免 subgrid 行数冲突。 */
+.search-results-section .discover-results.grid>.gift-card{grid-row:auto;grid-template-rows:auto;align-content:stretch}
+.search-results-section .discover-results.grid .gift-body{display:flex;flex-direction:column;grid-row:auto;grid-template-rows:none;min-width:0}
+.search-results-section .discover-results.grid .gift-card-actions{margin-top:auto}

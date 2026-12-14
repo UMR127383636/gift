@@ -118,3 +118,5 @@
   background: var(--ink);
   color: var(--surface);
 }
+
+.gift-cover,.cover-copy{overflow:visible}.cover-copy{position:relative;z-index:3}.gift-cover .search-assist-wrap{z-index:50}

@@ -1,7 +1,7 @@
 import {$,esc} from '../common.js';
 import {getGifts,getTaxonomy} from '../data.js';
 import {url,params} from '../routes.js';
-import {readQuery,filterPanel,formQuery,searchBox,filterGifts,updateFilterCounts} from '../discovery.js';
+import {readQuery,filterPanel,formQuery,searchBox,filterGifts,updateFilterCounts} from '../discovery.js?v=20261214-search-v8';
 export async function init(){
     const [g,t]=await Promise.all([getGifts(),getTaxonomy()]),q=readQuery(params(),t),root=$('#page-content');
     const parents=['实物礼物','数字权益','体验服务'];

@@ -3,3 +3,5 @@
 .discover-rating-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px;width:100%}
 .discover-rating-summary>div{display:grid;gap:3px;padding:9px 7px;border:1px solid var(--line);border-radius:8px;background:var(--surface);text-align:center}
 .discover-rating-summary span{font-size:12px;color:var(--muted)}.discover-rating-summary strong{font-size:14px;color:var(--ink)}
+
+.detail-filter-link,.detail-category-link{cursor:pointer;text-decoration:underline;text-underline-offset:3px}.detail-filter-link:hover,.detail-category-link:hover{color:var(--accent)}.detail-price-hint{color:var(--muted);font-size:12px;margin:0 0 12px}.detail-feedback-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.detail-feedback-actions .btn{flex:1 1 130px;white-space:normal;text-align:center}.discover-action[data-block="1.1-C04"]{display:grid;gap:10px;align-items:stretch}.discover-action[data-block="1.1-C04"]>div{min-width:0}.discover-detail-info dd.tags{display:flex;flex-wrap:wrap;gap:6px}

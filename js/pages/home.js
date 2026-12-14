@@ -1,7 +1,7 @@
 import {$,esc,renderGiftCard} from '../common.js';
 import {getGifts,getTaxonomy} from '../data.js';
 import {url} from '../routes.js';
-import {searchBox,budgetLabel} from '../discovery.js';
+import {searchBox,budgetLabel} from '../discovery.js?v=20261214-search-v8';
 import {getRecentIds,clearRecent} from '../recent.js';
 const quickDecor={"recipient":["<svg class=\"quick-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"9\" cy=\"8\" r=\"3\"/><path d=\"M3 20v-2a6 6 0 0 1 12 0v2M17 5a3 3 0 0 1 0 6M21 20v-2a6 6 0 0 0-4-5.6\"/></svg>","为谁挑选"],"occasion":["<svg class=\"quick-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M7 3v4M17 3v4M3 10h18M8 15h2M14 15h2\"/></svg>","为什么时刻"],"tags":["<svg class=\"quick-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 2 14.6 9.4 22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6z\"/></svg>","从喜好出发"]};
 function quickRow([key,label,values],t,index){

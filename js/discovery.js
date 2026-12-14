@@ -1,6 +1,7 @@
 import {budgetMatches} from './data.js';
 import {esc} from './common.js';
 import {url} from './routes.js';
+import {keywordMatches} from './search-terms.js';
 export const budgetLabel=b=>b.max===null?'500元及以上':b.min===0?'50元以下':b.min+'–'+b.max+'元';
 export const groups=[['recipient','收礼对象'],['occasion','适用场合'],['budget','预算区间'],['tags','兴趣标签'],['category','礼物分类']];
 const normalize=s=>String(s??'').normalize('NFKC').toLowerCase().trim();
@@ -12,10 +13,9 @@ export function readQuery(p,t){
     return q;
 }
 export function filterGifts(gifts,q,t){
-    const b=t.budgets.find(x=>x.id===q.budget),words=normalize(q.q).split(/\s+/).filter(Boolean);
+    const b=t.budgets.find(x=>x.id===q.budget);
     return gifts.filter(g=>{
-        const hay=normalize([g.name,g.description,g.reason,...(g.tags??[]),g.custom==='是'?'可定制':''].filter(Boolean).join(' '));
-        return words.every(w=>hay.includes(w))&&(!q.category||g.code===q.category)&&['recipient','occasion','tags'].every(k=>!q[k]?.length||q[k].some(v=>(g[k]??[]).includes(v)))&&(!b||budgetMatches(g,b.min,b.max));
+        return keywordMatches(g,q.q)&&(!q.category||g.code===q.category)&&['recipient','occasion','tags'].every(k=>!q[k]?.length||q[k].some(v=>(g[k]??[]).includes(v)))&&(!b||budgetMatches(g,b.min,b.max));
     });
 }
 export function sortGifts(gifts,sort){
