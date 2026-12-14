@@ -3,7 +3,7 @@ import {getPosts,toggleLike,getLocalUser} from '../posts.js';
 import {params,url} from '../routes.js';
 import {formatDate,breadcrumb,emptyState} from '../interaction-ui.js';
 import {getGifts} from '../data.js';
-import {postTopics,popularTopics,filterTopicPosts,linkedGift} from '../post-query.js?v=20261214-inspiration-v6';
+import {postTopics,MAIN_TOPICS,filterTopicPosts,linkedGift} from '../post-query.js?v=20261214-inspiration-v7';
 export async function init(){
     const p=params(),root=$('#page-content');let gifts=[];try{gifts=await getGifts();}catch(e){console.warn('礼物库暂不可用',e);}
     let mine=p.get('tab')==='mine',sort=p.get('sort')==='latest'?'latest':'hot',topic=p.get('topic')??'',limit=Math.min(10000,Math.max(4,Number.parseInt(p.get('limit'),10)||4));
@@ -12,26 +12,25 @@ export async function init(){
     const list=$('#post-list'),more=$('#more-posts'),topicsEl=$('#post-topics'),uid=getLocalUser();
     function currentUrl(){return url('inspiration',{tab:mine?'mine':null,sort:sort==='latest'?sort:null,topic,limit:limit>4?limit:null});}
     function sync(){history.replaceState(null,'',currentUrl());}
-    function topicButton(t,count=null){return '<button type="button" class="ix-topic-chip" data-topic="'+esc(t)+'" aria-pressed="'+String(t===topic)+'">'+esc(t||'全部')+(count===null?'':' <span>'+count+'</span>')+'</button>';}
+    function topicButton(t){return '<button type="button" class="ix-topic-chip" data-topic="'+esc(t)+'" aria-pressed="'+String(t===topic)+'">'+esc(t||'全部')+'</button>';}
     function update({animate=false}={}){
-        const all=getPosts({mine}),topics=popularTopics(all);
-        if(topic&&!topics.some(x=>x.topic===topic)){topic='';sync();}
-        const wasOpen=topicsEl.querySelector('details')?.open,visible=topics.slice(0,8),rest=topics.slice(8);
-        topicsEl.innerHTML='<div class="ix-topic-row">'+topicButton('',all.length)+visible.map(x=>topicButton(x.topic,x.count)).join('')+'</div>'+(rest.length?'<details class="ix-more-topics" '+(wasOpen||rest.some(x=>x.topic===topic)?'open':'')+'><summary>更多标签</summary><div class="ix-topic-row">'+rest.map(x=>topicButton(x.topic,x.count)).join('')+'</div></details>':'');
+        const all=getPosts({mine});
+        if(topic&&!MAIN_TOPICS.includes(topic)){topic='';sync();}
+        topicsEl.innerHTML='<div class="ix-topic-row">'+['',...MAIN_TOPICS].map(topicButton).join('')+'</div>';
         const posts=filterTopicPosts(all,topic,sort);$('#wall-count').textContent=(topic?'#'+topic+' · ':'')+posts.length+' 条灵感';
         for(const [sel,on] of [['#public-tab',!mine],['#mine-tab',mine]]){const b=$(sel);b.classList.toggle('active',on);b.setAttribute('aria-pressed',on);}
         root.querySelectorAll('[data-sort]').forEach(b=>{const on=b.dataset.sort===sort;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on);});
         list.innerHTML=posts.length?posts.slice(0,limit).map(post=>{
             const editorialPic=post.editorial===true&&/^assets\/images\/G\d{3}\.webp$/.test(post.imagePath??'');
             const pic=editorialPic?'<img src="'+esc(post.imagePath)+'" alt="'+esc(post.name)+'" loading="lazy" decoding="async">':/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(post.imageData??'')?'<img src="'+esc(post.imageData)+'" alt="'+esc(post.name)+'" loading="lazy" decoding="async">':'<span class="ix-photo-empty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1.5"/><path d="m3 17 6-6 4 4 3-3 5 5"/></svg><small>暂无图片</small></span>';
-            const liked=post.likedBy.includes(uid),reason=post.reason??'',related=linkedGift(post,gifts),detail=related?esc(url('detail',{id:related.id,from:currentUrl()})):'',tagLinks=postTopics(post).map(t=>'<button type="button" class="ix-post-tag" data-topic="'+esc(t)+'">#'+esc(t)+'</button>').join('');
+            const liked=post.likedBy.includes(uid),reason=post.reason??'',related=linkedGift(post,gifts),detail=related?esc(url('detail',{id:related.id,from:currentUrl()})):'',tagLinks=postTopics(post).map(t=>'<span class="ix-post-tag">#'+esc(t)+'</span>').join('');
             return '<article class="ix-post"><div class="ix-post-photo">'+(related?'<a class="ix-post-image-link" href="'+detail+'" aria-label="查看'+esc(related.name)+'详情">'+pic+'</a>':pic)+'</div><div class="ix-post-body"><div class="ix-post-byline">'+(post.editorial?'<span class="ix-editorial-label">编辑精选</span>':'')+'<span>'+esc(post.author)+' · '+esc(formatDate(post.createdAt))+'</span></div><h3>'+esc(post.name)+'</h3><strong class="ix-post-price">'+esc(post.price||'未填写参考价格')+'</strong>'+'<div class="ix-post-topic-links">'+tagLinks+'</div>'+'<p class="ix-post-reason">'+esc(reason.length>150?reason.slice(0,150)+'…':reason)+'</p>'+(reason.length>150?'<details class="ix-post-expand"><summary>查看完整推荐理由</summary><p>'+esc(reason)+'</p></details>':'')+'</div><div class="ix-post-foot">'+(related?'<a class="ix-related-link" href="'+detail+'">查看相关礼物 <span aria-hidden="true">→</span></a>':'<span class="ix-sub">灵感分享</span>')+'<button type="button" class="btn btn-secondary ix-like" data-like="'+esc(post.id)+'" aria-pressed="'+liked+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.8 8.5c0 4.3-8.8 10-8.8 10S3.2 12.8 3.2 8.5a4.6 4.6 0 0 1 8.8-1.8 4.6 4.6 0 0 1 8.8 1.8z"/></svg><span>'+(liked?'已点赞':'点赞')+' '+post.likedBy.length+'</span></button></div></article>';
-        }).join(''):'<div class="ix-full">'+emptyState(mine?'还没有符合条件的个人投稿':'暂无符合条件的投稿','试试清除标签，或分享一件值得推荐的礼物。','submit.html','我要投稿')+'</div>';more.hidden=posts.length<=limit;
+        }).join(''):'<div class="ix-full">'+emptyState(mine?'还没有符合条件的个人投稿':'暂无符合条件的投稿','试试切换到全部灵感，或分享一件值得推荐的礼物。','submit.html','我要投稿')+'</div>';more.hidden=posts.length<=limit;
         if(animate&&list.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)list.animate([{opacity:.55,transform:'translateY(5px)'},{opacity:1,transform:'none'}],{duration:200,easing:'ease-out'});
     }
     function switchTab(value){mine=value;topic='';limit=4;sync();update({animate:true});}
     $('#public-tab').onclick=()=>switchTab(false);$('#mine-tab').onclick=()=>switchTab(true);
-    root.addEventListener('click',e=>{const b=e.target.closest('[data-topic]');if(!b)return;topic=topic===b.dataset.topic?'':b.dataset.topic;limit=4;sync();update({animate:true});const next=[...topicsEl.querySelectorAll('[data-topic]')].find(x=>x.dataset.topic===topic);next?.focus({preventScroll:true});});
+    root.addEventListener('click',e=>{const b=e.target.closest('[data-topic]');if(!b)return;topic=b.dataset.topic;limit=4;sync();update({animate:true});const next=[...topicsEl.querySelectorAll('[data-topic]')].find(x=>x.dataset.topic===topic);next?.focus({preventScroll:true});});
     root.querySelectorAll('[data-sort]').forEach(b=>b.onclick=()=>{sort=b.dataset.sort;limit=4;sync();update({animate:true});});
     more.onclick=()=>{limit+=4;sync();update();};list.onclick=e=>{const b=e.target.closest('[data-like]');if(b)try{const id=b.dataset.like;toggleLike(id);update();const next=[...list.querySelectorAll('[data-like]')].find(x=>x.dataset.like===id);if(next){next.focus({preventScroll:true});if(next.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)next.animate([{transform:'scale(.96)'},{transform:'scale(1.06)'},{transform:'none'}],{duration:220});}}catch(e){showToast(e.message);}};
     if(p.has('posted'))sync();update();

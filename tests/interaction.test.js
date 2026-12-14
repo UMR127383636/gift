@@ -4,7 +4,7 @@ import {readFile} from 'node:fs/promises';
 import {createList,renameList,getList,addToWishlist,removeGift,restoreGift,setSelected,canCompare} from '../js/wishlist.js';
 import {submitFeedback,getFeedbacks,getFeedbackSummary} from '../js/feedback.js';
 import {submitPost,getPosts,toggleLike} from '../js/posts.js';
-import {filterPosts,hotScore,postTopics,popularTopics,filterTopicPosts,linkedGift} from '../js/post-query.js';
+import {filterPosts,hotScore,postTopics,popularTopics,filterTopicPosts,linkedGift,MAIN_TOPICS} from '../js/post-query.js';
 const memory=new Map();
 globalThis.localStorage={getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,v)};
 globalThis.fetch=async u=>({ok:true,json:async()=>JSON.parse(await readFile(u,'utf8'))});
@@ -38,3 +38,5 @@ test('灵感主题合并、单标签筛选及唯一礼物关联',()=>{
     const gifts=[{id:'G049',name:'陶艺DIY手作体验'},{id:'G050',name:'定制照片书（纪念相册）'}];
     assert.equal(linkedGift(a,gifts).id,'G049');assert.equal(linkedGift(b,gifts),null);assert.equal(linkedGift(a,[...gifts,{id:'other',name:a.name}]),null);
 });
+
+test('固定主题入口保持简洁',()=>{assert.deepEqual(MAIN_TOPICS,['生日','节日','实用','创意','纪念','手作']);assert.equal(filterTopicPosts([], '创意').length,0);});

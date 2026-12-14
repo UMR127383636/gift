@@ -15,12 +15,9 @@
 .ix-inspiration-toolbar .ix-sort{margin-bottom:8px}
 .ix-inspiration-topics{display:grid;gap:8px}
 .ix-topic-row{display:flex;flex-wrap:wrap;gap:8px}
-.ix-topic-chip{background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:7px 13px;min-height:36px;font:500 14px/1.4 var(--font);cursor:pointer}
-.ix-topic-chip span{font-size:11px;opacity:.75;margin-left:2px}
+.ix-topic-chip{background:transparent;border:1px solid transparent;color:var(--ink);border-radius:7px;padding:7px 16px;min-height:38px;font:500 14px/1.4 var(--font);cursor:pointer}
 .ix-topic-chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
 .ix-topic-chip:hover:not([aria-pressed="true"]){background:var(--subtle)}
-.ix-more-topics summary{cursor:pointer;color:var(--muted);font-size:13px;padding:3px 0}
-.ix-more-topics .ix-topic-row{margin-top:8px}
 .ix-inspiration-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
 .ix-page .ix-inspiration-feed .ix-post-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.5vw,26px)}
 .ix-page .ix-inspiration-feed .ix-post{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface);padding:0;gap:0;box-shadow:none}
@@ -33,8 +30,7 @@
 .ix-page .ix-inspiration-feed .ix-post-body h3{font-size:19px;font-weight:650;line-height:1.45}
 .ix-page .ix-inspiration-feed .ix-post-reason{white-space:pre-wrap;line-height:1.7;font-size:14px}
 .ix-post-topic-links{display:flex;flex-wrap:wrap;gap:5px 10px}
-.ix-post-tag{background:transparent;border:0;padding:1px 0;color:var(--muted);font:400 12px/1.5 var(--font);cursor:pointer}
-.ix-post-tag:hover{color:var(--accent);text-decoration:underline}
+.ix-post-tag{color:var(--muted);font:400 12px/1.5 var(--font)}
 .ix-page .ix-inspiration-feed .ix-post-foot{margin-top:auto;padding:12px 18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}
 .ix-related-link{font-weight:600;font-size:14px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 @media(max-width:680px){.ix-page .ix-inspiration-feed .ix-post-grid{grid-template-columns:1fr}.ix-inspiration-tabs{gap:14px}.ix-inspiration-tabs button{font-size:15px}.ix-inspiration-toolbar{gap:8px}.ix-page .ix-inspiration-wall .ix-inspiration-hero{min-height:180px}}

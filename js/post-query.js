@@ -4,6 +4,7 @@ export function filterPosts(posts,filters,sort='hot',now=Date.now()){return post
 
 // 灵感浏览：将现有四类标签合并为单选主题，不改变原始投稿数据。
 const topicKeys=['recipient','occasion','tags','attributes'];
+export const MAIN_TOPICS=Object.freeze(['生日','节日','实用','创意','纪念','手作']);
 export function postTopics(post){return [...new Set(topicKeys.flatMap(k=>Array.isArray(post[k])?post[k]:[]).filter(x=>typeof x==='string'&&x.trim()))];}
 const topicPriority=['生日','创意','实用','纪念','手作','摄影','节日','定制','居家生活','健身'];
 export function popularTopics(posts){
