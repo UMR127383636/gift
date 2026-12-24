@@ -9,9 +9,9 @@ export function initShell(){
     const from=new URLSearchParams(location.search).get('from')?.split('?')[0];
     const active=['detail','feedback'].includes(page)&&['wishlist.html','compare.html'].includes(from)?'wishlist':nav;
     const header=$('#site-header');header.className='site-header';
-    header.innerHTML='<div class="container header-inner"><a class="brand" href="index.html" aria-label="礼想集首页"><span class="brand-mark" aria-hidden="true"><svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13"/><path d="M12 8H8a3 3 0 1 1 3-3zM12 8h4a3 3 0 1 0-3-3z"/></svg></span><span class="brand-word">礼想集<small>GIFT COLLECTION</small></span></a><nav class="nav" aria-label="全站导航">'+navItems.map(([p,t,icon])=>'<a href="'+url(p)+'" '+(p===active?'class="active" aria-current="'+(p===page?'page':'location')+'"':'')+'>'+icon+'<span>'+t+'</span></a>').join('')+'</nav></div>';
+    header.innerHTML='<div class="container header-inner"><a class="brand" href="index.html" aria-label="礼想集首页"><span class="brand-mark" aria-hidden="true"><svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13"/><path d="M12 8H8a3 3 0 1 1 3-3zM12 8h4a3 3 0 1 0-3-3z"/></svg></span><span class="brand-word">礼想集</span></a><nav class="nav" aria-label="全站导航">'+navItems.map(([p,t,icon])=>'<a href="'+url(p)+'" '+(p===active?'class="active" aria-current="'+(p===page?'page':'location')+'"':'')+'>'+icon+'<span>'+t+'</span></a>').join('')+'</nav></div>';
     const footer=$('#site-footer');footer.className='site-footer';
-    footer.innerHTML='<div class="container footer-inner"><span><strong>礼想集</strong> · 发现灵感，分享送礼想法 · © 2026 礼想集</span><a href="#top">返回顶部 ↑</a></div>';
+    footer.innerHTML='<div class="container footer-inner"><span><strong>礼想集</strong> · 发现灵感，分享送礼想法 · © 2026 礼想集</span><a href="#top">返回顶部</a></div>';
 }
 export function renderGiftCard(g,{returnTo,budgetNote='',scoreNote=''}={}){
     const href=esc(url('detail',{id:g.id,from:returnTo}));
@@ -29,7 +29,7 @@ export function renderGiftCard(g,{returnTo,budgetNote='',scoreNote=''}={}){
         </div>
         <div class="tags">${(g.tags??[]).slice(0,4).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
         <p>${esc(g.reason||g.description)}</p>
-        <button type="button" aria-label="加入候选：${esc(g.name)}" class="btn btn-primary" data-add-gift="${esc(g.id)}">加入候选</button>
+        <button type="button" aria-label="加入候选：${esc(g.name)}" class="btn btn-primary" data-add-gift="${esc(g.id)}"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4-7 4Z"/><path d="M9 10h6m-3-3v6"/></svg>加入候选</button>
       </div>
     </article>`;
 }

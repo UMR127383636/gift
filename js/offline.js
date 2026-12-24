@@ -22,9 +22,9 @@ function initShell(){
     const from=new URLSearchParams(location.search).get('from')?.split('?')[0];
     const active=['detail','feedback'].includes(page)&&['wishlist.html','compare.html'].includes(from)?'wishlist':nav;
     const header=$('#site-header');header.className='site-header';
-    header.innerHTML='<div class="container header-inner"><a class="brand" href="index.html" aria-label="礼想集首页"><span class="brand-mark" aria-hidden="true"><svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13"/><path d="M12 8H8a3 3 0 1 1 3-3zM12 8h4a3 3 0 1 0-3-3z"/></svg></span><span class="brand-word">礼想集<small>GIFT COLLECTION</small></span></a><nav class="nav" aria-label="全站导航">'+navItems.map(([p,t,icon])=>'<a href="'+url(p)+'" '+(p===active?'class="active" aria-current="'+(p===page?'page':'location')+'"':'')+'>'+icon+'<span>'+t+'</span></a>').join('')+'</nav></div>';
+    header.innerHTML='<div class="container header-inner"><a class="brand" href="index.html" aria-label="礼想集首页"><span class="brand-mark" aria-hidden="true"><svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13"/><path d="M12 8H8a3 3 0 1 1 3-3zM12 8h4a3 3 0 1 0-3-3z"/></svg></span><span class="brand-word">礼想集</span></a><nav class="nav" aria-label="全站导航">'+navItems.map(([p,t,icon])=>'<a href="'+url(p)+'" '+(p===active?'class="active" aria-current="'+(p===page?'page':'location')+'"':'')+'>'+icon+'<span>'+t+'</span></a>').join('')+'</nav></div>';
     const footer=$('#site-footer');footer.className='site-footer';
-    footer.innerHTML='<div class="container footer-inner"><span><strong>礼想集</strong> · 发现灵感，分享送礼想法 · © 2026 礼想集</span><a href="#top">返回顶部 ↑</a></div>';
+    footer.innerHTML='<div class="container footer-inner"><span><strong>礼想集</strong> · 发现灵感，分享送礼想法 · © 2026 礼想集</span><a href="#top">返回顶部</a></div>';
 }
 function renderGiftCard(g,{returnTo,budgetNote='',scoreNote=''}={}){
     const href=esc(url('detail',{id:g.id,from:returnTo}));
@@ -42,7 +42,7 @@ function renderGiftCard(g,{returnTo,budgetNote='',scoreNote=''}={}){
         </div>
         <div class="tags">${(g.tags??[]).slice(0,4).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>
         <p>${esc(g.reason||g.description)}</p>
-        <button type="button" aria-label="加入候选：${esc(g.name)}" class="btn btn-primary" data-add-gift="${esc(g.id)}">加入候选</button>
+        <button type="button" aria-label="加入候选：${esc(g.name)}" class="btn btn-primary" data-add-gift="${esc(g.id)}"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4-7 4Z"/><path d="M9 10h6m-3-3v6"/></svg>加入候选</button>
       </div>
     </article>`;
 }
@@ -152,48 +152,46 @@ const {$,esc,renderGiftCard}=modules['common.js'];
 const {getGifts,getTaxonomy}=modules['data.js'];
 const {url}=modules['routes.js'];
 const {searchBox,budgetLabel}=modules['discovery.js'];
-const quickDecor={"recipient":["<svg class=\"quick-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"9\" cy=\"8\" r=\"3\"/><path d=\"M3 20v-2a6 6 0 0 1 12 0v2M17 5a3 3 0 0 1 0 6M21 20v-2a6 6 0 0 0-4-5.6\"/></svg>","为谁挑选"],"occasion":["<svg class=\"quick-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M7 3v4M17 3v4M3 10h18M8 15h2M14 15h2\"/></svg>","送礼的时刻"],"tags":["<svg class=\"quick-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 2 14.6 9.4 22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6z\"/></svg>","从喜好出发"]};
-function quickRow([key,label,values],t,index){
-    const [icon,description]=quickDecor[key];
-    return '<section class="quick-row quick-'+key+'"><div class="quick-heading"><span class="quick-symbol">'+icon+'</span><div><span class="quick-index">0'+(index+1)+' / '+description+'</span><h3>'+esc(label)+'</h3></div></div><div class="discover-quick-tags">'+values.filter(x=>t[key].includes(x)).map(v=>'<a href="'+esc(url('search',{[key]:v}))+'"><span>'+esc(v)+'</span><span class="quick-arrow" aria-hidden="true">↗</span></a>').join('')+'</div></section>';
+const icons={
+    recipient:'<circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 7 0 0 1 14 0m0-15a3.5 3.5 0 0 1 0 7m2 2a6 6 0 0 1 4 6"/>',
+    occasion:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 2 5-4"/>',
+    tags:'<path d="M12 21C7 17 2 14 2 8.5A5.5 5.5 0 0 1 12 5a5.5 5.5 0 0 1 10 3.5C22 14 17 17 12 21Z"/>',
+    budget:'<rect x="2" y="5" width="20" height="15" rx="3"/><path d="M4 5 17 2v3m5 5h-6a2.5 2.5 0 0 0 0 5h6m-5-2.5h.1"/>'
+};
+function quickRow(key,label,items){
+    return `<section class="quick-row quick-${key}">
+      <h3><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[key]}</svg>${esc(label)}</h3>
+      <div class="quick-links">${items.map(([value,text])=>
+          `<a href="${esc(url('search',{[key]:value}))}">${esc(text)}</a>`).join('')}</div>
+    </section>`;
 }
 async function init(){
     const [g,t]=await Promise.all([getGifts(),getTaxonomy()]);
     const quick=[['recipient','按送礼对象',['朋友','同学','恋人/伴侣','家人/亲戚','老师/长辈','同事','室友']],['occasion','按送礼场合',['生日','纪念日','节日','毕业','乔迁','感谢']],['tags','按兴趣标签',['摄影','咖啡','阅读','音乐','运动','旅行','手作','宠物','美食体验','手游','护肤','数码']]];
     const featured=['G050','G054','G056','G052'].map(id=>g.find(x=>x.id===id)).filter(Boolean);
-    const photos=['G003','G028','G048'].map(id=>g.find(x=>x.id===id)).filter(x=>x?.imagePath);
     $('#page-content').innerHTML=`
       <section class="gift-cover" data-block="0.0-C03">
         <div class="cover-copy">
-          <p class="cover-label">礼想集 &nbsp; / &nbsp; 送礼灵感指南</p>
           <h1>为 TA 挑一份<br><em>刚刚好的礼物</em></h1>
           <p>从对方的喜好出发，按场合和预算慢慢挑。</p>
-          <form action="search.html">${searchBox()}</form>
+          <form role="search" action="search.html">${searchBox()}</form>
           <div class="cover-links">
-            <a href="browse.html">开始挑礼物 <span aria-hidden="true">→</span></a>
-            <a href="inspiration.html">逛逛灵感 <span aria-hidden="true">→</span></a>
-            <a href="wishlist.html">候选清单 <span aria-hidden="true">→</span></a>
+            <span>试试搜</span>
+            ${['生日','毕业','咖啡','摄影'].map(q=>`<a href="${esc(url('search',{q}))}">${esc(q)}</a>`).join('')}
           </div>
-        </div>
-        <div class="keepsakes" aria-hidden="true">
-          ${photos.map(x=>`<div><img src="${esc(x.imagePath)}" alt=""></div>`).join('')}
-          <svg viewBox="0 0 500 340" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
-            <path d="M23 78Q4 54 1 57M42 63L36 33M63 55L70 39M458 120q42-9 38 12t-29 6q-10-17 23-15"/>
-            <path d="M273 67C190 9 204 100 273 67C339 9 350 95 273 67Q252 86 251 104M273 67Q282 93 307 100" stroke-width="5"/>
-            <path d="M78 289C34 234 8 304 92 326C130 244 78 257 78 289Z"/>
-          </svg>
         </div>
       </section>
       <section class="discover-section" data-block="0.0-C01">
-        <div class="discover-section-head"><h2>快捷筛选</h2><a class="discover-text-link" href="browse.html">组合筛选 →</a></div>
-        <div class="discover-quick">${quick.map((row,i)=>quickRow(row,t,i)).join('')}</div>
-        <section class="budget-row" aria-label="按预算挑选">
-          <h3>按预算挑选</h3>
-          <div>${t.budgets.map(b=>`<a href="${esc(url('search',{budget:b.id}))}">${esc(budgetLabel(b))}</a>`).join('')}</div>
-        </section>
+        <div class="discover-section-head"><h2>快捷筛选</h2>
+          <a class="more-link" href="browse.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 7h5m5 0h8M3 17h9m5 0h4"/><circle cx="10.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></svg>组合筛选</a>
+        </div>
+        <div class="quick-facets">
+          ${quick.map(([key,label,values])=>quickRow(key,label,values.filter(x=>t[key].includes(x)).map(v=>[v,v]))).join('')}
+          ${quickRow('budget','按预算挑选',t.budgets.map(b=>[b.id,budgetLabel(b)]))}
+        </div>
       </section>
       <section class="section discover-section" data-block="0.0-C02">
-        <div class="discover-section-head"><h2>小众灵感推荐</h2><a class="discover-text-link" href="browse.html">浏览全部分类 →</a></div>
+        <div class="discover-section-head"><h2>小众灵感推荐</h2><a class="more-link" href="browse.html">浏览全部分类</a></div>
         <div class="grid">${featured.map(x=>renderGiftCard(x,{returnTo:'index.html'})).join('')}</div>
       </section>`;
 }
@@ -349,7 +347,45 @@ async function init(){
     document.title=g.name+' | 礼想集';
     const category=url('search',{category:g.code});
     const tags=giftTags(g).map(x=>g.tags?.includes(x)?'<a class="tag" href="'+esc(url('search',{tags:x}))+'">'+esc(x)+'</a>':'<span class="tag">'+esc(x)+'</span>').join('');
-    root.innerHTML='<nav class="discover-crumb" aria-label="当前位置"><a href="index.html">首页</a>'+trail+' / <span aria-current="page">'+esc(g.name)+'</span></nav><a class="discover-text-link discover-back" href="'+esc(back)+'">← '+backLabel+'</a><div class="discover-detail"><div class="discover-main"><section data-block="1.1-C01" class="discover-product"><div class="discover-product-image">'+(g.imagePath?'<img src="'+esc(g.imagePath)+'" alt="'+esc(g.name)+'">':'<span>暂无图片</span>')+'</div><div><a class="discover-text-link category-link" href="'+esc(category)+'">'+esc(g.path)+' →</a><h1>'+esc(g.name)+'</h1><p>'+esc(g.description)+'</p></div></section><section class="discover-panel discover-action" data-block="1.1-C04"><div><h2>想知道实际收礼体验？</h2><p>'+(s?'已有 '+s.count+' 条反馈 · 实用性 '+s.practicality.toFixed(1)+'/5':'暂无评分，欢迎分享你的体验。')+'</p></div><a class="btn btn-secondary" href="'+esc(url('feedback',{id:g.id,from:back}))+'">查看反馈 / 分享体验</a></section></div><div class="discover-main"><section class="discover-panel discover-detail-info" data-block="1.1-C02"><p class="discover-kicker">GIFT DETAILS</p><h2>礼物信息</h2><p class="discover-detail-price">'+esc(priceLabel(g))+'</p><dl><dt>适合对象</dt><dd>'+esc(g.recipient?.join('、')||'暂无')+'</dd><dt>适用场合</dt><dd>'+esc(g.occasion?.join('、')||'暂无')+'</dd><dt>兴趣与属性</dt><dd class="tags">'+tags+'</dd></dl></section><section class="discover-panel discover-detail-info" data-block="1.1-C03"><h2>推荐理由与避雷提醒</h2><h3>推荐理由</h3><p>'+esc(g.reason||'暂无已确认的推荐理由。')+'</p><h3>避雷提醒</h3><p>'+esc(g.caution||'暂无已确认的注意事项。')+'</p></section><section class="discover-panel discover-action" data-block="1.1-C05"><div><h2>加入候选清单</h2><p>按收礼人保存，每单最多4件。</p></div><button class="btn btn-primary" data-add-gift="'+esc(g.id)+'">＋ 加入候选清单</button></section><section class="discover-panel discover-detail-related" data-block="1.1-C06"><div class="discover-section-head"><div><p class="discover-kicker">YOU MAY ALSO LIKE</p><h2>相关推荐</h2></div></div><div class="grid discover-related">'+related.map(x=>renderGiftCard(x,{returnTo:back})).join('')+'</div></section></div></div>';
+    root.innerHTML=`
+      <div class="detail-location">
+        <nav class="discover-crumb" aria-label="当前位置">
+          <a href="index.html">首页</a>${trail} / <span aria-current="page">${esc(g.name)}</span>
+        </nav>
+        <a class="discover-text-link discover-back" href="${esc(back)}">← ${backLabel}</a>
+      </div>
+      <div class="discover-detail">
+        <div class="discover-product-image" data-block="1.1-C01">
+          ${g.imagePath?`<img src="${esc(g.imagePath)}" alt="${esc(g.name)}">`:'<span>暂无图片</span>'}
+        </div>
+        <section class="discover-detail-info" data-block="1.1-C02">
+          <a class="category-link" href="${esc(category)}">${esc(g.path)}</a>
+          <h1>${esc(g.name)}</h1>
+          <p>${esc(g.description)}</p>
+          <p class="discover-detail-price">${esc(priceLabel(g))}</p>
+          <dl>
+            <dt>适合对象</dt><dd>${esc(g.recipient?.join('、')||'暂无')}</dd>
+            <dt>适用场合</dt><dd>${esc(g.occasion?.join('、')||'暂无')}</dd>
+            <dt>兴趣与属性</dt><dd class="tags">${tags}</dd>
+          </dl>
+          <div class="detail-save" data-block="1.1-C05">
+            <button class="btn btn-primary" data-add-gift="${esc(g.id)}">＋ 加入候选清单</button>
+            <p>按收礼人保存，每份清单最多 4 件。</p>
+          </div>
+        </section>
+      </div>
+      <div class="detail-notes" data-block="1.1-C03">
+        <section><h2>推荐理由</h2><p>${esc(g.reason||'暂无已确认的推荐理由。')}</p></section>
+        <section><h2>避雷提醒</h2><p>${esc(g.caution||'暂无已确认的注意事项。')}</p></section>
+      </div>
+      <section class="discover-panel discover-action" data-block="1.1-C04">
+        <div><h2>收礼反馈</h2><p>${s?'已有 '+s.count+' 条反馈 · 实用性 '+s.practicality.toFixed(1)+'/5':'暂无评分，欢迎分享你的体验。'}</p></div>
+        <a class="btn btn-secondary" href="${esc(url('feedback',{id:g.id,from:back}))}">查看反馈 / 分享体验</a>
+      </section>
+      <section class="discover-detail-related" data-block="1.1-C06">
+        <div class="discover-section-head"><h2>相关推荐</h2></div>
+        <div class="grid discover-related">${related.map(x=>renderGiftCard(x,{returnTo:back})).join('')}</div>
+      </section>`;
 }
 
 return {init};
@@ -741,8 +777,52 @@ async function init(){
     if(!canCompare(id)){root.innerHTML=heading+'<section class="ix-panel">'+emptyState('请选择2–4件礼物','返回清单调整勾选，候选记录会保留。',back,'返回候选清单')+'</section>';return;}
     const gifts=await Promise.all(l.giftIds.filter(x=>l.selectedIds.includes(x)).map(getGiftView));
     if(gifts.some(g=>!g)){root.innerHTML=heading+'<section class="ix-panel">'+emptyState('有礼物记录缺失','请返回清单检查记录。',back,'返回候选清单')+'</section>';return;}
-    const rows=[['参考价格',g=>priceLabel(g)],['适用对象',g=>g.recipient?.join('、')],['适用场合',g=>g.occasion?.join('、')],['兴趣与属性',g=>giftTags(g).join(' / ')],['推荐理由',g=>g.reason],['避雷提醒',g=>g.caution]];
-    root.innerHTML=heading+'<div><div class="ix-kicker">Compare</div><h1 class="ix-title">候选对比</h1><p class="ix-sub">'+esc(listTitle(l))+' · 正在比较 '+gifts.length+' 件礼物</p></div><section class="ix-panel ix-stack"><div class="ix-heading"><h2 class="ix-section-title">并排比较</h2><p class="ix-sub" id="compare-scroll-hint" hidden>向右滚动可查看全部礼物 →</p></div><div class="table-wrap ix-table-scroll" tabindex="0" role="region" aria-label="礼物对比表，可横向滚动"><table class="ix-table" style="--ix-count:'+gifts.length+'"><colgroup><col class="ix-project-col">'+gifts.map(()=>'<col>').join('')+'</colgroup><thead><tr class="ix-compare-photos"><th class="ix-project-head" scope="col" rowspan="3">对比项目</th>'+gifts.map(g=>'<td>'+thumb(g)+'</td>').join('')+'</tr><tr class="ix-compare-names">'+gifts.map(g=>'<th scope="col"><a href="'+esc(url('detail',{id:g.id,from:url('compare',{list:id,pending:p.get('pending')})}))+'">'+esc(g.name)+'</a></th>').join('')+'</tr><tr class="ix-compare-prices">'+gifts.map(g=>'<td>'+esc(priceLabel(g))+'</td>').join('')+'</tr></thead><tbody>'+rows.map(([name,get])=>'<tr><th scope="row">'+name+'</th>'+gifts.map(g=>'<td'+(!get(g)?' class="ix-missing"':'')+'>'+esc(get(g)||'暂无已确认内容')+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></section><section class="ix-panel ix-heading"><a class="btn btn-secondary" href="'+esc(back)+'">返回候选清单</a><p class="ix-sub">想更换对比礼物？返回清单调整勾选，候选记录会保留。</p></section>';
+    const from=url('compare',{list:id,pending:p.get('pending')});
+    const rows=[
+        ['适用对象',g=>g.recipient],['适用场合',g=>g.occasion],['兴趣与属性',giftTags],
+        ['推荐理由',g=>g.reason],['避雷提醒',g=>g.caution]
+    ];
+    // 逐项比较多值标签，保留原顺序，不将共有标签标为差异。
+    function row([name,get]){
+        const values=gifts.map(get);
+        const cells=values.map(value=>{
+            if(!value?.length)return '<td class="ix-missing">暂无已确认内容</td>';
+            if(!Array.isArray(value))return `<td>${esc(value)}</td>`;
+            const labels=value.map(tag=>{
+                const shared=values.every(tags=>tags?.includes(tag));
+                return shared?`<span>${esc(tag)}</span>`:`<mark>${esc(tag)}</mark>`;
+            });
+            return `<td><div class="compare-labels">${labels.join('')}</div></td>`;
+        });
+        return `<tr><th scope="row">${name}</th>${cells.join('')}</tr>`;
+    }
+    root.innerHTML=heading+`
+      <div class="ix-heading">
+        <div><h1 class="ix-title">候选对比</h1><p class="ix-sub">${esc(listTitle(l))} · ${gifts.length} 件礼物</p></div>
+        <a class="btn btn-secondary" href="${esc(back)}">返回候选清单</a>
+      </div>
+      <section class="ix-stack">
+        <div class="ix-heading">
+          <p class="compare-key">粉色标出各款礼物之间有差异的标签</p>
+          <p class="ix-sub" id="compare-scroll-hint" hidden>左右滑动可查看其他礼物</p>
+        </div>
+        <div class="table-wrap ix-table-scroll" tabindex="0" role="region" aria-label="礼物对比表，可横向滚动">
+          <table class="ix-table" style="--ix-count:${gifts.length}">
+            <colgroup><col class="ix-project-col">${gifts.map(()=>'<col>').join('')}</colgroup>
+            <thead>
+              <tr class="ix-compare-photos">
+                <th class="ix-project-head" scope="col">对比项目</th>
+                ${gifts.map(g=>`<th scope="col"><a aria-label="${esc(g.name)}" href="${esc(url('detail',{id:g.id,from}))}">${thumb(g)}${esc(g.name)}</a></th>`).join('')}
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="ix-compare-prices"><th scope="row">参考价格</th>${gifts.map(g=>`<td>${esc(priceLabel(g))}</td>`).join('')}</tr>
+              ${rows.map(row).join('')}
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <div><a class="btn btn-secondary" href="${esc(back)}">返回清单调整勾选</a></div>`;
     const wrap=root.querySelector('.ix-table-scroll'),hint=$('#compare-scroll-hint');
     const measure=()=>{hint.hidden=wrap.scrollWidth<=wrap.clientWidth+1;};
     measure();if('ResizeObserver' in window)new ResizeObserver(measure).observe(wrap);

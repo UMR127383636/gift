@@ -447,3 +447,21 @@
   .discover-layout .discover-search .btn{padding-inline:15px}
   .discover-layout .discover-search{min-width:0}
 }
+
+.discover-page-heading h1,.discover-product h1{font-family:var(--editorial);font-weight:700}
+.discover-page-heading{margin-bottom:24px}
+.discover-panel{border-radius:18px}
+.discover-panel h2,.discover-side-heading h2{font-size:1.25rem}
+.discover-layout .discover-side{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;gap:9px}
+.discover-layout .discover-search{gap:10px}
+.discover-layout .discover-search .btn{min-width:86px}
+.discover-layout .discover-search .input{background-color:white;border-color:#ddcbc8;font-size:1rem;min-height:48px}
+.discover-layout .discover-search .btn{min-height:48px}
+.discover-layout .discover-filter summary{font-size:.96rem}
+.discover-layout .discover-options label{font-size:.9rem}
+.discover-layout .discover-clear{font-size:.875rem;color:var(--primary)}
+.discover-layout .discover-filter summary span{color:var(--primary)}
+.discover-layout .discover-match{background:var(--subtle);color:#754549;font-size:.9rem;border-radius:9px}
+@media(min-width:761px){
+  .discover-layout{grid-template-columns:clamp(230px,20vw,270px) minmax(0,1fr)}
+}
