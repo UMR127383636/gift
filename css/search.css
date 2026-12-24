@@ -103,3 +103,21 @@
   }
   .search-results-section .discover-results.grid .gift-body [data-add-gift]{align-self:stretch}
 }
+
+.search-results-section{scroll-margin-top:12px}
+.search-selected[hidden]{display:none}
+.search-results-section .discover-result-head{margin-bottom:16px;flex-wrap:wrap}
+.search-results-section .search-selected{padding:0 0 18px}
+.search-results-section .search-selected .discover-chip{
+  background:#f4e1de;color:#783748;font-size:13px;border-radius:9px;padding:7px 10px
+}
+.search-results-section .search-selected .discover-chip:hover{background:#ebcfcb}
+.recovery-links{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+.search-results-section .discover-results.grid .gift-body h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){
+  .search-query-panel h2{display:none}
+  .search-layout .search-query-panel{grid-template-columns:minmax(0,1fr);padding:0;border:0}
+  [data-page="search"] .discover-page-heading{margin-bottom:16px}
+  .search-results-section .discover-result-head select{width:auto;font-size:14px}
+}
+.search-results-section .score-note{display:block;color:#375d49;font-size:13px;margin-top:4px}

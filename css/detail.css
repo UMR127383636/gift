@@ -1,1 +1,16 @@
 @import url("./discovery.css");
+
+.discover-product .category-link{display:inline-block;margin-bottom:8px;font-size:14px;color:#843f50}
+.discover-detail-info .tags a.tag{
+  display:inline-flex;padding:6px 11px;background:#f5e7e4;color:#753648;
+  border-radius:8px;font-size:13px;text-decoration:underline;text-underline-offset:3px
+}
+.discover-detail-info .tags a.tag:hover{color:white;background:var(--ink)}
+.discover-detail-info dd.tags{gap:8px}
+.discover-detail-info .tags .tag+.tag::before{content:none}
+@media(max-width:760px){
+  .discover-detail{display:flex;flex-direction:column;align-items:stretch}
+  .discover-detail>.discover-main{display:contents}
+  .discover-detail [data-block="1.1-C04"]{order:1}
+  .discover-detail [data-block="1.1-C06"]{order:2}
+}

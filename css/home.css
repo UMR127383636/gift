@@ -58,3 +58,26 @@
   [data-page="home"] .discover-section-head h2{font-size:21px}
   [data-page="home"] .discover-quick{padding:16px}
 }
+
+[data-page="home"] .budget-row{
+  margin-top:14px;display:flex;align-items:center;gap:20px;padding:16px 24px;
+  border-radius:16px;background:#f0e7e4
+}
+.budget-row h3{font-size:15px;white-space:nowrap}
+.budget-row div{display:flex;flex:1;gap:8px;flex-wrap:wrap}
+.budget-row a{
+  flex:1 0 auto;padding:9px 12px;background:var(--surface);text-align:center;
+  border-radius:9px;font-weight:500;font-size:14px
+}
+.budget-row a:is(:hover,:focus-visible){background:var(--ink);color:white}
+@media(max-width:760px){
+  [data-page="home"] .budget-row{padding:16px;align-items:stretch;flex-direction:column;gap:10px}
+  .budget-row a{font-size:13px;padding:11px 8px}
+  .gift-cover .discover-search .input{padding-left:32px}
+  .gift-cover .discover-search-icon{left:8px}
+  .keepsakes{pointer-events:none}
+}
+@media(max-width:380px){
+  .cover-links{flex-wrap:wrap;gap:8px}
+  .gift-cover .discover-search .btn{padding-inline:10px}
+}
