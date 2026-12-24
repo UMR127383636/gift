@@ -19,12 +19,11 @@ export async function init(){
         }).join(''):'<div class="ix-full">'+emptyState(mine?'还没有符合条件的个人投稿':'暂无符合条件的投稿','试试清除标签，或分享一件值得推荐的礼物。','submit.html','我要投稿')+'</div>';more.hidden=posts.length<=limit;
         if(animate&&list.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)list.animate([{opacity:.55,transform:'translateY(5px)'},{opacity:1,transform:'none'}],{duration:200,easing:'ease-out'});
     }
-    function switchTab(value){mine=value;limit=4;if(location.protocol!=='file:')history.replaceState(null,'',url('inspiration',{tab:mine?'mine':null}));update({animate:true});}
+    function switchTab(value){mine=value;limit=4;history.replaceState(null,'',url('inspiration',{tab:mine?'mine':null}));update({animate:true});}
     $('#public-tab').onclick=()=>switchTab(false);$('#mine-tab').onclick=()=>switchTab(true);
     f.onchange=e=>{const d=e.target.closest('[data-picker]');if(d)updatePicker(d);limit=4;update({animate:true});};
     f.onreset=()=>{queueMicrotask(()=>{f.querySelectorAll('[data-picker]').forEach(updatePicker);limit=4;update();});};
     root.querySelectorAll('[data-sort]').forEach(b=>b.onclick=()=>{sort=b.dataset.sort;limit=4;update({animate:true});});
     more.onclick=()=>{limit+=4;update();};list.onclick=e=>{const b=e.target.closest('[data-like]');if(b)try{const id=b.dataset.like;toggleLike(id);update();const next=[...list.querySelectorAll('[data-like]')].find(x=>x.dataset.like===id);if(next){next.focus({preventScroll:true});if(next.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)next.animate([{transform:'scale(.96)'},{transform:'scale(1.06)'},{transform:'none'}],{duration:220});}}catch(e){showToast(e.message);}};
-    if(p.has('posted')&&location.protocol!=='file:')history.replaceState(null,'',url('inspiration',{tab:mine?'mine':null}));
-    update();
+    if(p.has('posted'))history.replaceState(null,'',url('inspiration',{tab:mine?'mine':null}));update();
 }

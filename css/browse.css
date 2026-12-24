@@ -1,14 +1,1 @@
 @import url("./discovery.css");
-
-[data-page="browse"] .browse-query{grid-column:1/-1;background:transparent;padding:0;border:0}
-.browse-query .discover-search{margin:0}
-[data-page="browse"] .discover-category .discover-category-image{border-radius:12px}
-[data-page="browse"] .discover-category:disabled{cursor:default;color:var(--muted)}
-[data-page="browse"] .discover-category:disabled img{opacity:.36;filter:grayscale(1)}
-[data-page="browse"] .discover-category:disabled>span:last-child{display:none}
-[data-page="browse"] .discover-category:not(:disabled):hover .discover-category-image{box-shadow:0 0 0 2px var(--accent)}
-#browse-empty{grid-column:1/-1;color:var(--accent)}
-@media(max-width:760px){
-  [data-page="browse"] .discover-layout{grid-template-columns:minmax(0,1fr);gap:14px}
-  [data-page="browse"] .discover-section-head{flex-wrap:wrap}
-}

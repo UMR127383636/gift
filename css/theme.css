@@ -1,13 +1,14 @@
+/* V4.0 Editorial Minimalism：共享设计变量，原有变量名保持兼容。 */
 :root{
-  --bg:#fffbf8;--surface:#fff;--primary:#862d44;--primary-hover:#6d2036;
-  --accent:#982e48;--text:#382928;--muted:#70605c;--line:#ebdfd9;
-  --tint:#f8e2df;--subtle:#faf3ed;--placeholder:#f7eeea;--backdrop:#32222373;--danger:#9b2440;
-  --coral:#f0c2be;--coral-hover:#ebb4af;--pink:#f9e5e4;--mint:#e5eee7;
-  --yellow:#fff1dc;--lavender:#f9e9e7;--ink:#372624;--soft-mint:#f0f6f1;
-  --max:1360px;--radius:16px;--gap:24px;
+  --bg:#f7f4ef;--surface:#fffdfa;--primary:#302735;--primary-hover:#473a49;
+  --accent:#92565b;--text:#302735;--muted:#6d6765;--line:#e1dbd4;
+  --tint:#ead8d5;--subtle:#f0ece6;--placeholder:#ede8e1;--backdrop:#30273575;--danger:#a32c43;
+  --coral:#c78f8e;--coral-hover:#d5a7a5;--pink:#ead8d5;--mint:#e3e8e1;
+  --yellow:#eee5d4;--lavender:#eae4e9;--ink:#302735;--soft-mint:#f0f2ed;
+  --max:1360px;--radius:10px;--gap:24px;
   --font:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;
-  --display:var(--font);
+  --display:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;
   --editorial:"Songti SC","Noto Serif CJK SC","STSong","SimSun",serif;
-  --shadow:0 6px 22px #56231309;--ease:cubic-bezier(.2,.75,.25,1);
-  --ui-neutral:var(--subtle);--ui-neutral-hover:var(--pink);--ui-border:var(--line);--ui-radius:10px;
+  --shadow:0 3px 16px #30273508;--ease:cubic-bezier(.2,.75,.25,1);
+  --ui-neutral:#f0ece6;--ui-neutral-hover:#eae4e9;--ui-border:#e1dbd4;--ui-radius:6px;
 }
