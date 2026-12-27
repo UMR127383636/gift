@@ -1,4 +1,4 @@
-const load=name=>fetch(new URL('../data/'+name+'.json',import.meta.url),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('数据加载失败：'+name);return r.json();});
+const load = typeof __GIFT_DATA__ !== 'undefined' ? name => Promise.resolve(__GIFT_DATA__[name]) : name => fetch(new URL('../data/'+name+'.json',import.meta.url),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('数据加载失败：'+name);return r.json();});
 let cache;function all(){return cache??=Promise.all([load('gifts'),load('taxonomy'),load('gift-extra')]).catch(e=>{cache=undefined;throw e;});}
 // 统一合并礼物补充信息，供所有页面使用。
 export async function getGifts(){const [g,,x]=await all();return structuredClone(g.map(item=>({...item,imagePath:x[item.id]?.imagePath??null,reason:x[item.id]?.reason??null,caution:x[item.id]?.caution??null})));}

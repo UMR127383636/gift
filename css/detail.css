@@ -8,3 +8,6 @@
 
 /* 详情页直接阅读反馈，发布操作使用次级文字入口。 */
 .detail-feedback{display:grid;gap:12px;min-width:0}.detail-feedback-heading,.detail-feedback-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.detail-feedback-heading span,.detail-feedback-meta time,.detail-feedback-empty{font-size:12px;color:var(--muted)}.detail-feedback .discover-rating-summary{margin:0}.detail-feedback-list{display:grid;gap:12px}.detail-feedback-record{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:6px;min-width:0}.detail-feedback-meta strong{font-size:13px;font-weight:600}.detail-feedback-scores{font-size:12px;color:var(--muted);line-height:1.7}.detail-feedback-text{font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75}.detail-feedback-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:12px}.detail-feedback-links a{font-size:13px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+
+.detail-price-option{display:block;margin:4px 0;font-size:14px;line-height:1.65;color:var(--text)}
+.discover-detail-info .detail-price-hint{margin:6px 0 18px}
