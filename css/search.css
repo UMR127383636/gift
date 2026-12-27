@@ -1,4 +1,4 @@
-@import url("./discovery.css");
+@import url("./discovery.css?v=20261213-filter-v2");
 
 /* V3.3 搜索页专属排版，保留现有查询、匹配、排序和候选逻辑。 */
 [data-page="search"] .discover-page-heading{margin-bottom:22px}
@@ -103,3 +103,104 @@
   }
   .search-results-section .discover-results.grid .gift-body [data-add-gift]{align-self:stretch}
 }
+
+/* 搜索结果图片不再使用 cover 裁切，完整展示商品原图。 */
+.search-results-section .discover-results.grid .gift-image img {
+  object-fit:contain !important;
+  object-position:center;
+  width:100%;
+  height:100%;
+  max-width:100%;
+  max-height:100%;
+  padding:0 !important;
+  image-rendering:auto;
+}
+
+/* V4.1 搜索页控件尺寸优化：提升搜索输入框与排序选择器的可见性和易用性。 */
+[data-page="search"] .search-query-panel .discover-search .input{
+  min-height:56px;
+  padding:14px 16px 14px 44px;
+  font-size:16px;
+}
+[data-page="search"] .search-query-panel .discover-search .btn{
+  min-height:56px;
+  min-width:108px;
+  padding-inline:20px;
+  font-size:15px;
+}
+[data-page="search"] .search-results-section .discover-result-head label{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:14px;
+  font-weight:600;
+}
+[data-page="search"] .search-results-section .discover-result-head select{
+  width:240px;
+  min-width:220px;
+  min-height:50px;
+  padding:11px 42px 11px 14px;
+  border:1px solid #bcaeb9;
+  border-radius:10px;
+  background-color:var(--surface);
+  color:var(--text);
+  font-size:15px;
+  line-height:1.4;
+}
+[data-page="search"] .search-results-section .discover-result-head select:focus-visible{
+  outline:2px solid var(--primary);
+  outline-offset:2px;
+}
+@media(max-width:520px){
+  [data-page="search"] .search-query-panel .discover-search{
+    align-items:stretch;
+  }
+  [data-page="search"] .search-query-panel .discover-search .input{
+    min-height:52px;
+    font-size:16px;
+  }
+  [data-page="search"] .search-results-section .discover-result-head label{
+    width:100%;
+    align-items:stretch;
+    flex-direction:column;
+    gap:6px;
+  }
+  [data-page="search"] .search-results-section .discover-result-head select{
+    width:100%;
+    min-width:0;
+    min-height:50px;
+  }
+}
+
+
+/* 排序下拉框：显式设置展开后的 option 字体，避免系统默认小字号。 */
+[data-page="search"] .search-results-section .discover-result-head label{font-size:16px}
+[data-page="search"] .search-results-section .discover-result-head select.input{font-family:var(--font);font-size:18px;line-height:1.5;width:260px;min-width:220px;min-height:52px;padding:10px 34px 10px 14px;color:var(--ink)}
+[data-page="search"] .search-results-section .discover-result-head select.input option{font-family:var(--font);font-size:18px;font-weight:400;color:var(--ink);background:var(--surface)}
+[data-page="search"] .search-selected>strong,[data-page="search"] .search-selected .discover-chip,[data-page="search"] .search-clear-all{font-size:14px}
+@media(max-width:520px){[data-page="search"] .search-results-section .discover-result-head select.input{width:100%;min-width:0}}
+
+/* 网页自绘排序菜单：不受操作系统原生下拉选项字号影响。 */
+.search-sort{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:600;max-width:100%;min-width:0}
+.search-sort-menu{position:relative;width:260px;max-width:100%;min-width:0}
+.search-sort-menu>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;cursor:pointer;min-height:52px;padding:10px 15px;background:var(--surface);color:var(--ink);border:1px solid #bcaeb9;border-radius:9px;font:500 17px/1.5 var(--font)}
+.search-sort-menu>summary::-webkit-details-marker{display:none}
+.search-sort-menu>summary::marker{content:""}
+.search-sort-arrow{width:10px;height:10px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 3px 4px;flex:none}
+.search-sort-menu[open] .search-sort-arrow{transform:rotate(225deg);margin-bottom:-4px}
+.search-sort-options{position:absolute;top:calc(100% + 6px);right:0;left:0;z-index:30;padding:5px;display:grid;gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:9px;box-shadow:0 8px 24px #3027351f}
+.search-sort-menu:not([open]) .search-sort-options{display:none}
+.search-sort-options>button{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:46px;padding:10px 12px;text-align:left;border:0;border-radius:5px;background:transparent;color:var(--ink);font:400 17px/1.5 var(--font);cursor:pointer}
+.search-sort-options>button:hover,.search-sort-options>button:focus-visible{background:var(--subtle)}
+.search-sort-options>button[aria-pressed="true"]{background:var(--tint);font-weight:600}
+.search-sort-options .sort-check{visibility:hidden;flex:none}
+.search-sort-options>button[aria-pressed="true"] .sort-check{visibility:visible}
+@media(max-width:520px){.search-sort{width:100%;align-items:stretch;flex-direction:column;gap:6px}.search-sort-menu{width:100%}}
+
+.gift-match-note{display:grid;gap:3px;padding:8px 10px;border-radius:6px;background:var(--subtle);font-size:12px;line-height:1.5;color:var(--muted)}
+.gift-match-note strong{color:var(--accent);font-weight:600}
+
+/* 搜索卡片有可选匹配说明及双操作入口，保持独立布局避免 subgrid 行数冲突。 */
+.search-results-section .discover-results.grid>.gift-card{grid-row:auto;grid-template-rows:auto;align-content:stretch}
+.search-results-section .discover-results.grid .gift-body{display:flex;flex-direction:column;grid-row:auto;grid-template-rows:none;min-width:0}
+.search-results-section .discover-results.grid .gift-card-actions{margin-top:auto}

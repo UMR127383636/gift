@@ -1,6 +1,7 @@
 import {budgetMatches} from './data.js';
 import {esc} from './common.js';
 import {url} from './routes.js';
+import {keywordMatches} from './search-terms.js';
 export const budgetLabel=b=>b.max===null?'500元及以上':b.min===0?'50元以下':b.min+'–'+b.max+'元';
 export const groups=[['recipient','收礼对象'],['occasion','适用场合'],['budget','预算区间'],['tags','兴趣标签'],['category','礼物分类']];
 const normalize=s=>String(s??'').normalize('NFKC').toLowerCase().trim();
@@ -12,16 +13,15 @@ export function readQuery(p,t){
     return q;
 }
 export function filterGifts(gifts,q,t){
-    const b=t.budgets.find(x=>x.id===q.budget),words=normalize(q.q).split(/\s+/).filter(Boolean);
+    const b=t.budgets.find(x=>x.id===q.budget);
     return gifts.filter(g=>{
-        const hay=normalize([g.name,g.description,g.reason,...(g.tags??[]),g.custom==='是'?'可定制':''].filter(Boolean).join(' '));
-        return words.every(w=>hay.includes(w))&&(!q.category||g.code===q.category)&&['recipient','occasion','tags'].every(k=>!q[k]?.length||q[k].some(v=>(g[k]??[]).includes(v)))&&(!b||budgetMatches(g,b.min,b.max));
+        return keywordMatches(g,q.q)&&(!q.category||g.code===q.category)&&['recipient','occasion','tags'].every(k=>!q[k]?.length||q[k].some(v=>(g[k]??[]).includes(v)))&&(!b||budgetMatches(g,b.min,b.max));
     });
 }
-export const validScore=v=>typeof v==='number'&&Number.isFinite(v)&&v>=1&&v<=5;
-export function sortGifts(gifts,sort,scores={}){
+export function sortGifts(gifts,sort){
     const price=g=>typeof g.price_min==='number'&&Number.isFinite(g.price_min)?g.price_min:Infinity;
-    return [...gifts].sort((a,b)=>sort==='price'?(price(a)-price(b)||0):sort==='practicality'?((validScore(scores[b.id])?scores[b.id]:-1)-(validScore(scores[a.id])?scores[a.id]:-1)):0);
+    const practical=g=>(g.tags??[]).includes('实用')?1:0;
+    return [...gifts].sort((a,b)=>sort==='price'?(price(a)-price(b)||0):sort==='practicality'?(practical(b)-practical(a)):0);
 }
 export function partialBudget(g,b){return !!b&&budgetMatches(g,b.min,b.max)&&(g.price_min<b.min||(b.max!==null&&g.price_max>=b.max));}
 export function relatedGifts(g,all){return all.filter(x=>x.id!==g.id).map(x=>({x,score:(x.code===g.code?3:0)+(x.tags??[]).filter(v=>(g.tags??[]).includes(v)).length})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,2).map(x=>x.x);}
